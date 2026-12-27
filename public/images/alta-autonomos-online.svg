@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="aa-svg-title aa-svg-desc">
+  <title id="aa-svg-title">Alta de autónomos online paso a paso</title>
+  <desc id="aa-svg-desc">Cuatro pasos para el alta telemática de autónomos: epígrafe IAE, alta AEAT modelo 036 o 037, alta RETA en Seguridad Social y solicitud de bonificaciones.</desc>
+  <rect width="800" height="420" rx="16" fill="#0B434F"/>
+  <rect x="32" y="32" width="736" height="356" rx="12" fill="#FFFFFF" fill-opacity="0.07" stroke="#4D8A96" stroke-width="1.5"/>
+  <rect x="64" y="64" width="220" height="30" rx="6" fill="#0F2942"/>
+  <text x="174" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">ALTA DE AUTÓNOMOS ONLINE</text>
+  <text x="64" y="138" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#FFFFFF">Alta telemática paso a paso sin errores</text>
+  <text x="64" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#DDF1F5">Hacienda (036/037), RETA, tarifa plana y epígrafe IAE correcto</text>
+
+  <!-- 4 Steps -->
+  <rect x="64" y="212" width="152" height="130" rx="10" fill="#FFFFFF"/>
+  <circle cx="94" cy="242" r="16" fill="#0B6E5B"/>
+  <text x="94" y="247" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">1</text>
+  <text x="78" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F2942">Epígrafe IAE</text>
+  <text x="78" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Encuadre fiscal</text>
+
+  <rect x="237" y="212" width="152" height="130" rx="10" fill="#FFFFFF"/>
+  <circle cx="267" cy="242" r="16" fill="#0B6E5B"/>
+  <text x="267" y="247" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">2</text>
+  <text x="251" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F2942">Alta AEAT</text>
+  <text x="251" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Modelo 036 / 037</text>
+
+  <rect x="410" y="212" width="152" height="130" rx="10" fill="#FFFFFF"/>
+  <circle cx="440" cy="242" r="16" fill="#0B6E5B"/>
+  <text x="440" y="247" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">3</text>
+  <text x="424" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F2942">Alta RETA</text>
+  <text x="424" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Seguridad Social</text>
+
+  <rect x="583" y="212" width="152" height="130" rx="10" fill="#FFFFFF"/>
+  <circle cx="613" cy="242" r="16" fill="#0B6E5B"/>
+  <text x="613" y="247" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#FFFFFF">4</text>
+  <text x="597" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#0F2942">Bonificaciones</text>
+  <text x="597" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Tarifa plana y tramos</text>
+</svg>

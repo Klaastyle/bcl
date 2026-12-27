@@ -1,0 +1,13 @@
+# robots.txt limpio para BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P.
+# [WP_EXPORT:ROBOTS] Ajustar dominio definitivo si procede antes de subir a producción.
+
+User-agent: *
+Allow: /
+
+# Bloquear cualquier ruta residual de antiguo CMS o patrones de spam/inyección
+Disallow: /shop/
+Disallow: /menu.aspx
+Disallow: /wp-admin/
+Disallow: /wp-login.php
+
+Sitemap: https://bclassesessoria.com/sitemap.xml

@@ -1,0 +1,23 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="ns-svg-title ns-svg-desc">
+  <title id="ns-svg-title">Servicios de nóminas y seguros sociales para pymes</title>
+  <desc id="ns-svg-desc">Dos bloques de gestión laboral mensual: cálculo de nóminas y retenciones IRPF, y tramitación de seguros sociales RLC y RNT mediante Sistema RED y SILTRA.</desc>
+  <rect width="800" height="420" rx="16" fill="#162F4A"/>
+  <rect x="32" y="32" width="736" height="356" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#42678C" stroke-width="1.5"/>
+  <rect x="64" y="64" width="210" height="30" rx="6" fill="#0B6E5B"/>
+  <text x="169" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">GESTIÓN LABORAL PYMES</text>
+  <text x="64" y="138" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#FFFFFF">Nóminas y seguros sociales sin incidencias</text>
+  <text x="64" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#D5E3F0">Contratos, Sistema RED, SILTRA, convenios colectivos y bajas laborales</text>
+
+  <!-- Two clean blocks -->
+  <rect x="64" y="206" width="320" height="142" rx="10" fill="#FFFFFF"/>
+  <text x="86" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">CICLO MENSUAL DE NÓMINAS</text>
+  <text x="86" y="272" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#0F2942">Cálculo y retenciones IRPF</text>
+  <text x="86" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">Aplicación exacta del convenio vigente,</text>
+  <text x="86" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">pagas extra, finiquitos y remesas SEPA.</text>
+
+  <rect x="416" y="206" width="320" height="142" rx="10" fill="#FFFFFF"/>
+  <text x="438" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">SEGURIDAD SOCIAL Y CUMPLIMIENTO</text>
+  <text x="438" y="272" font-family="Georgia, serif" font-size="20" font-weight="700" fill="#0F2942">RLC / RNT y Sistema RED</text>
+  <text x="438" y="302" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">Altas, bajas, partes IT, bonificaciones</text>
+  <text x="438" y="324" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">y modelos 111 / 190 ante la AEAT.</text>
+</svg>

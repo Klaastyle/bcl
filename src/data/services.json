@@ -1,0 +1,93 @@
+{
+  "_wp_export_notes": "[WP_EXPORT:HOME_SERVICES] Sustituye o amplía los textos de cada área con los bloques definitivos exportados de Elementor tras la limpieza del hosting.",
+  "services": [
+    {
+      "id": "fiscal",
+      "badgeEs": "Área Fiscal",
+      "badgeCa": "Àrea Fiscal",
+      "titleEs": "Asesoría Fiscal y Planificación Tributaria",
+      "titleCa": "Assessoria Fiscal i Planificació Tributària",
+      "descriptionEs": "Gestión integral de obligaciones fiscales para sociedades y autónomos: IVA, IRPF, Impuesto sobre Sociedades, declaraciones informativas y planificación preventiva ante inspecciones.",
+      "descriptionCa": "Gestió integral d'obligacions fiscals per a societats i autònoms: IVA, IRPF, Impost sobre Societats, declaracions informatives i planificació preventiva davant inspeccions.",
+      "highlightsEs": [
+        "Liquidaciones trimestrales y resúmenes anuales (AEAT)",
+        "Optimización fiscal dentro del marco normativo vigente",
+        "Representación y atención de requerimientos tributarios"
+      ],
+      "highlightsCa": [
+        "Liquidacions trimestrals i resums anuals (AEAT)",
+        "Optimització fiscal dins del marc normatiu vigent",
+        "Representació i atenció de requeriments tributaris"
+      ],
+      "relatedUrl": "/alta-de-autonomos-online-paso-a-paso-con-seguridad/",
+      "relatedLinkTextEs": "Consultar guía de alta de autónomos online",
+      "relatedLinkTextCa": "Consultar guia d'alta d'autònoms en línia"
+    },
+    {
+      "id": "contable",
+      "badgeEs": "Área Contable y Financiera",
+      "badgeCa": "Àrea Comptable i Financera",
+      "titleEs": "Asesoría Contable y Consultoría Financiera",
+      "titleCa": "Assessoria Comptable i Consultoria Financera",
+      "descriptionEs": "Contabilidad rigurosa adaptada al Plan General Contable, cierres periódicos, cuentas anuales y análisis económico-financiero para tomar decisiones con visibilidad real.",
+      "descriptionCa": "Comptabilitat rigorosa adaptada al Pla General Comptable, tancaments periòdics, comptes anuals i anàlisi economicofinancera per prendre decisions amb visibilitat real.",
+      "highlightsEs": [
+        "Libros oficiales, balances de situación y cuentas de resultados",
+        "Control de tesorería, márgenes y punto de equilibrio",
+        "Depósito de cuentas anuales y legalización de libros"
+      ],
+      "highlightsCa": [
+        "Llibres oficials, balanços de situació i comptes de resultats",
+        "Control de tresoreria, marges i punt d'equilibri",
+        "Dipòsit de comptes anuals i legalització de llibres"
+      ],
+      "relatedUrl": "/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/",
+      "relatedLinkTextEs": "Explorar consultoría financiera para pymes",
+      "relatedLinkTextCa": "Explorar consultoria financera per a pimes"
+    },
+    {
+      "id": "laboral",
+      "badgeEs": "Área Laboral",
+      "badgeCa": "Àrea Laboral",
+      "titleEs": "Asesoría Laboral, Nóminas y Seguros Sociales",
+      "titleCa": "Assessoria Laboral, Nòmines i Assegurances Socials",
+      "descriptionEs": "Administración completa de personal: confección mensual de nóminas, contratación, Sistema RED, cotizaciones a la Seguridad Social, convenios colectivos y gestión de bajas.",
+      "descriptionCa": "Administració completa de personal: confecció mensual de nòmines, contractació, Sistema RED, cotitzacions a la Seguretat Social, convenis col·lectius i gestió de baixes.",
+      "highlightsEs": [
+        "Elaboración puntual de nóminas, finiquitos y modelos 111/190",
+        "Altas, bajas y variaciones de trabajadores en Seguridad Social",
+        "Asesoramiento en contratación, bonificaciones y normativa laboral"
+      ],
+      "highlightsCa": [
+        "Elaboració puntual de nòmines, quitançes i models 111/190",
+        "Altes, baixes i variacions de treballadors a la Seguretat Social",
+        "Assessorament en contractació, bonificacions i normativa laboral"
+      ],
+      "relatedUrl": "/servicios-de-nominas-y-seguros-sociales-para-pymes/",
+      "relatedLinkTextEs": "Ver servicio de nóminas y seguros sociales",
+      "relatedLinkTextCa": "Veure servei de nòmines i assegurances socials"
+    },
+    {
+      "id": "mercantil",
+      "badgeEs": "Área Mercantil",
+      "badgeCa": "Àrea Mercantil",
+      "titleEs": "Asesoramiento Mercantil y Societario",
+      "titleCa": "Assessorament Mercantil i Societari",
+      "descriptionEs": "Acompañamiento jurídico-societario en todo el ciclo de vida de la empresa: constitución de sociedades, pactos de socios, modificaciones estatutarias y trámites ante el Registro Mercantil.",
+      "descriptionCa": "Acompanyament juridicosocietari en tot el cicle de vida de l'empresa: constitució de societats, pactes de socis, modificacions estatutàries i tràmits davant el Registre Mercantil.",
+      "highlightsEs": [
+        "Constitución de S.L., S.L.P. y transformaciones societarias",
+        "Redacción de actas, ampliaciones de capital y cambios de órgano",
+        "Coordinación con notarías y Registro Mercantil"
+      ],
+      "highlightsCa": [
+        "Constitució d'S.L., S.L.P. i transformacions societàries",
+        "Redacció d'actes, ampliacions de capital i canvis d'òrgan",
+        "Coordinació amb notaries i Registre Mercantil"
+      ],
+      "relatedUrl": "/contacto/",
+      "relatedLinkTextEs": "Solicitar consulta de asesoramiento mercantil",
+      "relatedLinkTextCa": "Sol·licitar consulta d'assessorament mercantil"
+    }
+  ]
+}

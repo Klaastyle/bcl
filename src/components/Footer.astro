@@ -1,0 +1,155 @@
+---
+import site from '../data/site.json';
+
+const currentYear = new Date().getFullYear();
+---
+
+<!-- [WP_EXPORT:FOOTER_CORPORATIVO] Verificar razón social, NIF, Registro Mercantil y enlaces legales definitivos tras la migración de WordPress/Elementor. -->
+<footer class="surface-dark mt-16 border-t-4 border-teal-700 bg-navy-950 text-white">
+  <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
+      <!-- Brand column -->
+      <div class="space-y-4">
+        <div class="flex items-center gap-3">
+          <span
+            aria-hidden="true"
+            class="flex h-10 w-10 items-center justify-center rounded-lg bg-teal-700 font-serif text-base font-bold text-white"
+          >
+            BCL
+          </span>
+          <div>
+            <p class="font-serif text-base font-bold text-white">BCL Assessoria</p>
+            <p class="text-xs text-slate-200">{site.legalName}</p>
+          </div>
+        </div>
+        <p class="text-sm leading-relaxed text-slate-200" data-lang-block="es">
+          Despacho profesional especializado en asesoría fiscal, contable, laboral y mercantil para pymes y autónomos.
+        </p>
+        <p class="text-sm leading-relaxed text-slate-200" data-lang-block="ca" hidden>
+          Despatx professional especialitzat en assessoria fiscal, comptable, laboral i mercantil per a pimes i autònoms.
+        </p>
+      </div>
+
+      <!-- Navigation column -->
+      <nav aria-label="Navegación corporativa del pie de página">
+        <h2 class="mb-4 font-serif text-base font-bold text-white">
+          <span data-lang-block="es">Navegación</span>
+          <span data-lang-block="ca" hidden>Navegació</span>
+        </h2>
+        <ul class="space-y-2.5 text-sm text-slate-200">
+          <li>
+            <a href="/" class="underline-offset-4 hover:text-white hover:underline">
+              <span data-lang-block="es">Inicio de BCL Assessoria</span>
+              <span data-lang-block="ca" hidden>Inici de BCL Assessoria</span>
+            </a>
+          </li>
+          <li>
+            <a href="/#servicios" class="underline-offset-4 hover:text-white hover:underline">
+              <span data-lang-block="es">Servicios de asesoría integral</span>
+              <span data-lang-block="ca" hidden>Serveis d'assessoria integral</span>
+            </a>
+          </li>
+          <li>
+            <a href="/blog/" class="underline-offset-4 hover:text-white hover:underline">
+              <span data-lang-block="es">Blog y guías empresariales</span>
+              <span data-lang-block="ca" hidden>Blog i guies empresarials</span>
+            </a>
+          </li>
+          <li>
+            <a href="/contacto/" class="underline-offset-4 hover:text-white hover:underline">
+              <span data-lang-block="es">Formulario y datos de contacto</span>
+              <span data-lang-block="ca" hidden>Formulari i dades de contacte</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Featured guides column -->
+      <nav aria-label="Guías destacadas del pie de página">
+        <h2 class="mb-4 font-serif text-base font-bold text-white">
+          <span data-lang-block="es">Guías destacadas</span>
+          <span data-lang-block="ca" hidden>Guies destacades</span>
+        </h2>
+        <ul class="space-y-2.5 text-sm text-slate-200">
+          <li>
+            <a
+              href="/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/"
+              class="underline-offset-4 hover:text-white hover:underline"
+            >
+              <span data-lang-block="es">Consultoría financiera para pymes</span>
+              <span data-lang-block="ca" hidden>Consultoria financera per a pimes</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="/asesoria-contable-para-autonomos-clave-para-fortalecer-tu-negocio/"
+              class="underline-offset-4 hover:text-white hover:underline"
+            >
+              <span data-lang-block="es">Asesoría contable para autónomos</span>
+              <span data-lang-block="ca" hidden>Assessoria comptable per a autònoms</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="/alta-de-autonomos-online-paso-a-paso-con-seguridad/"
+              class="underline-offset-4 hover:text-white hover:underline"
+            >
+              <span data-lang-block="es">Alta de autónomos online paso a paso</span>
+              <span data-lang-block="ca" hidden>Alta d'autònoms en línia pas a pas</span>
+            </a>
+          </li>
+          <li>
+            <a
+              href="/servicios-de-nominas-y-seguros-sociales-para-pymes/"
+              class="underline-offset-4 hover:text-white hover:underline"
+            >
+              <span data-lang-block="es">Nóminas y seguros sociales para pymes</span>
+              <span data-lang-block="ca" hidden>Nòmines i assegurances socials per a pimes</span>
+            </a>
+          </li>
+        </ul>
+      </nav>
+
+      <!-- Contact column -->
+      <div>
+        <h2 class="mb-4 font-serif text-base font-bold text-white">
+          <span data-lang-block="es">Contacto y despacho</span>
+          <span data-lang-block="ca" hidden>Contacte i despatx</span>
+        </h2>
+        <address class="space-y-2 text-sm not-italic text-slate-200">
+          <p>{site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province})</p>
+          <p>
+            <span class="font-semibold text-white">Tel.: </span>
+            <a href={site.contact.phoneHref} class="underline underline-offset-4 hover:text-white">
+              {site.contact.phoneDisplay}
+            </a>
+          </p>
+          <p>
+            <span class="font-semibold text-white">Email: </span>
+            <a href={`mailto:${site.contact.email}`} class="underline underline-offset-4 hover:text-white">
+              {site.contact.email}
+            </a>
+          </p>
+        </address>
+      </div>
+    </div>
+
+    <div class="mt-10 flex flex-col gap-3 border-t border-slate-600 pt-6 text-xs text-slate-200 sm:flex-row sm:items-center sm:justify-between">
+      <p>
+        © {currentYear} {site.legalName}.{' '}
+        <span data-lang-block="es">Todos los derechos reservados.</span>
+        <span data-lang-block="ca" hidden>Tots els drets reservats.</span>
+      </p>
+      <nav aria-label="Enlaces legales del pie de página" class="flex flex-wrap gap-5">
+        <a href="/contacto/#aviso-legal" class="underline underline-offset-4 hover:text-white">
+          <span data-lang-block="es">Aviso legal (LSSI-CE)</span>
+          <span data-lang-block="ca" hidden>Avís legal (LSSI-CE)</span>
+        </a>
+        <a href="/contacto/#politica-privacidad" class="underline underline-offset-4 hover:text-white">
+          <span data-lang-block="es">Política de privacidad (RGPD)</span>
+          <span data-lang-block="ca" hidden>Política de privacitat (RGPD)</span>
+        </a>
+      </nav>
+    </div>
+  </div>
+</footer>

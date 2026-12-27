@@ -1,0 +1,27 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="ac-svg-title ac-svg-desc">
+  <title id="ac-svg-title">Asesoría contable para autónomos</title>
+  <desc id="ac-svg-desc">Flujo contable en tres fases para autónomos: registro de ingresos y gastos, presentación de IVA e IRPF, y análisis de cierre y ahorro.</desc>
+  <rect width="800" height="420" rx="16" fill="#12304C"/>
+  <rect x="32" y="32" width="736" height="356" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#3B6186" stroke-width="1.5"/>
+  <rect x="64" y="64" width="200" height="30" rx="6" fill="#0B6E5B"/>
+  <text x="164" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">ASESORÍA CONTABLE</text>
+  <text x="64" y="138" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#FFFFFF">Contabilidad ordenada para autónomos</text>
+  <text x="64" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#D5E3F0">Libros registro, gastos deducibles y presentaciones trimestrales al día</text>
+
+  <!-- Ledger graphic -->
+  <rect x="64" y="206" width="672" height="142" rx="10" fill="#FFFFFF"/>
+  <rect x="88" y="228" width="184" height="98" rx="8" fill="#F3F7FA" stroke="#D5DFE9"/>
+  <text x="104" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">01 · REGISTRO</text>
+  <text x="104" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F2942">Ingresos y gastos</text>
+  <text x="104" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Facturación clasificada</text>
+
+  <rect x="308" y="228" width="184" height="98" rx="8" fill="#F3F7FA" stroke="#D5DFE9"/>
+  <text x="324" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">02 · IMPUESTOS</text>
+  <text x="324" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F2942">IVA e IRPF</text>
+  <text x="324" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Modelos 303, 130 y 390</text>
+
+  <rect x="528" y="228" width="184" height="98" rx="8" fill="#F3F7FA" stroke="#D5DFE9"/>
+  <text x="544" y="258" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">03 · DECISIONES</text>
+  <text x="544" y="284" font-family="Segoe UI, Arial, sans-serif" font-size="15" font-weight="700" fill="#0F2942">Cierre y ahorro</text>
+  <text x="544" y="308" font-family="Segoe UI, Arial, sans-serif" font-size="12" fill="#334155">Rentabilidad real neta</text>
+</svg>

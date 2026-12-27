@@ -1,0 +1,192 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+
+const articles = (await getCollection('articles')).sort((a, b) =>
+  b.data.publishedAt.localeCompare(a.data.publishedAt)
+);
+
+const categories = [
+  { slug: 'all', labelEs: 'Todas las categorías', labelCa: 'Totes les categories' },
+  { slug: 'finanzas', labelEs: 'Finanzas', labelCa: 'Finances' },
+  { slug: 'contabilidad', labelEs: 'Contabilidad', labelCa: 'Comptabilitat' },
+  { slug: 'autonomos', labelEs: 'Autónomos', labelCa: 'Autònoms' },
+  { slug: 'laboral', labelEs: 'Laboral', labelCa: 'Laboral' },
+];
+
+const breadcrumbs = [
+  { labelEs: 'Inicio', labelCa: 'Inici', href: '/' },
+  { labelEs: 'Blog y Guías', labelCa: 'Blog i Guies' },
+];
+---
+
+<BaseLayout
+  title="Blog y guías de asesoría fiscal, contable y laboral | BCL Assessoria"
+  description="Artículos prácticos sobre consultoría financiera para pymes, contabilidad de autónomos, alta online y gestión de nóminas elaborados por BCL Assessoria."
+  canonicalPath="/blog/"
+  breadcrumbs={breadcrumbs}
+>
+  <!-- [WP_EXPORT:BLOG_INDEX] Ajustar introducción del blog o añadir nuevas entradas limpias en src/content/articles/. -->
+  <section aria-labelledby="blog-page-heading" class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
+    <header class="max-w-3xl space-y-4">
+      <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
+        <span data-lang-block="es">Publicaciones y recursos</span>
+        <span data-lang-block="ca" hidden>Publicacions i recursos</span>
+      </p>
+      <h1 id="blog-page-heading" class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+        <span data-lang-block="es">Blog y guías de asesoría empresarial</span>
+        <span data-lang-block="ca" hidden>Blog i guies d'assessoria empresarial</span>
+      </h1>
+      <p class="text-base text-ink-700" data-lang-block="es">
+        Contenido técnico claro y actualizado para pymes y trabajadores autónomos sobre fiscalidad, contabilidad, finanzas y gestión laboral.
+      </p>
+      <p class="text-base text-ink-700" data-lang-block="ca" hidden>
+        Contingut tècnic clar i actualitzat per a pimes i treballadors autònoms sobre fiscalitat, comptabilitat, finances i gestió laboral.
+      </p>
+    </header>
+
+    <!-- Category filters -->
+    <section aria-labelledby="blog-filter-heading" class="mt-8 rounded-xl border border-border-subtle bg-navy-50 p-4">
+      <h2 id="blog-filter-heading" class="text-sm font-bold text-navy-900">
+        <span data-lang-block="es">Filtrar artículos por categoría</span>
+        <span data-lang-block="ca" hidden>Filtrar articles per categoria</span>
+      </h2>
+      <div
+        role="group"
+        aria-label="Filtros por categoría del blog"
+        class="mt-3 flex flex-wrap gap-2.5"
+      >
+        {categories.map((cat, idx) => (
+          <button
+            type="button"
+            data-filter-category={cat.slug}
+            aria-pressed={idx === 0 ? 'true' : 'false'}
+            class="filter-btn cursor-pointer rounded-lg border px-4 py-2 text-sm font-bold transition"
+          >
+            <span data-lang-block="es">{cat.labelEs}</span>
+            <span data-lang-block="ca" hidden>{cat.labelCa}</span>
+          </button>
+        ))}
+      </div>
+      <p id="blog-filter-status" aria-live="polite" class="mt-3 text-sm font-medium text-ink-700">
+        <span data-lang-block="es">Mostrando {articles.length} artículos publicados.</span>
+        <span data-lang-block="ca" hidden>Mostrant {articles.length} articles publicats.</span>
+      </p>
+    </section>
+
+    <!-- Article grid -->
+    <section aria-labelledby="blog-articles-heading" class="mt-10">
+      <h2 id="blog-articles-heading" class="sr-only">
+        <span data-lang-block="es">Listado de artículos publicados</span>
+        <span data-lang-block="ca" hidden>Llistat d'articles publicats</span>
+      </h2>
+
+      <div id="articles-grid" class="grid gap-8 md:grid-cols-2">
+        {articles.map((article) => (
+          <article
+            data-article-card
+            data-category={article.data.categorySlug}
+            class="flex flex-col overflow-hidden rounded-xl border border-border-subtle bg-white shadow-xs transition hover:border-navy-700 hover:shadow-md"
+          >
+            <img
+              src={article.data.image}
+              alt={article.data.imageAlt}
+              data-alt-es={article.data.imageAlt}
+              data-alt-ca={article.data.imageAltCa}
+              width="800"
+              height="420"
+              class="h-52 w-full object-cover"
+            />
+            <div class="flex flex-1 flex-col justify-between p-6">
+              <div>
+                <div class="flex flex-wrap items-center gap-3 text-xs font-semibold text-ink-600">
+                  <span class="rounded-md bg-teal-100 px-2.5 py-1 font-bold text-teal-800">
+                    <span data-lang-block="es">{article.data.category}</span>
+                    <span data-lang-block="ca" hidden>{article.data.categoryCa}</span>
+                  </span>
+                  <time datetime={article.data.publishedAt}>{article.data.publishedAt}</time>
+                  <span>· {article.data.readingMinutes} min</span>
+                </div>
+
+                <h3 class="mt-3 font-serif text-xl font-bold text-navy-900">
+                  <span data-lang-block="es">{article.data.title}</span>
+                  <span data-lang-block="ca" hidden>{article.data.titleCa}</span>
+                </h3>
+
+                <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="es">
+                  {article.data.description}
+                </p>
+                <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="ca" hidden>
+                  {article.data.descriptionCa}
+                </p>
+              </div>
+
+              <div class="mt-6 border-t border-border-subtle pt-4">
+                <a
+                  href={`/${article.data.slug}/`}
+                  class="inline-flex items-center gap-2 text-sm font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900"
+                >
+                  <span data-lang-block="es">Leer artículo: {article.data.title}</span>
+                  <span data-lang-block="ca" hidden>Llegir article: {article.data.titleCa}</span>
+                </a>
+              </div>
+            </div>
+          </article>
+        ))}
+      </div>
+    </section>
+  </section>
+</BaseLayout>
+
+<style>
+  .filter-btn[aria-pressed="true"] {
+    background-color: #0f2942;
+    border-color: #0f2942;
+    color: #ffffff;
+  }
+  .filter-btn[aria-pressed="false"] {
+    background-color: #ffffff;
+    border-color: #475569;
+    color: #102030;
+  }
+  .filter-btn[aria-pressed="false"]:hover {
+    border-color: #0f2942;
+    background-color: #e7eef5;
+  }
+</style>
+
+<script is:inline>
+  (function () {
+    var buttons = document.querySelectorAll('[data-filter-category]');
+    var cards = document.querySelectorAll('[data-article-card]');
+    var status = document.getElementById('blog-filter-status');
+
+    function updateStatus(count) {
+      if (!status) return;
+      var lang = document.documentElement.getAttribute('data-lang') === 'ca' ? 'ca' : 'es';
+      var esHidden = lang === 'ca' ? ' hidden' : '';
+      var caHidden = lang === 'es' ? ' hidden' : '';
+      status.innerHTML =
+        '<span data-lang-block="es"' + esHidden + '>Mostrando ' + count + (count === 1 ? ' artículo publicado.' : ' artículos publicados.') + '</span>' +
+        '<span data-lang-block="ca"' + caHidden + '>Mostrant ' + count + (count === 1 ? ' article publicat.' : ' articles publicats.') + '</span>';
+    }
+
+    buttons.forEach(function (button) {
+      button.addEventListener('click', function () {
+        var selected = button.getAttribute('data-filter-category');
+        buttons.forEach(function (btn) {
+          btn.setAttribute('aria-pressed', btn === button ? 'true' : 'false');
+        });
+
+        var visibleCount = 0;
+        cards.forEach(function (card) {
+          var matches = selected === 'all' || card.getAttribute('data-category') === selected;
+          card.hidden = !matches;
+          if (matches) visibleCount += 1;
+        });
+
+        updateStatus(visibleCount);
+      });
+    });
+  })();
+</script>

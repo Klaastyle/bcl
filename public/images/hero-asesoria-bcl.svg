@@ -1,0 +1,56 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 640 460" width="640" height="460" role="img" aria-labelledby="hero-svg-title hero-svg-desc">
+  <title id="hero-svg-title">Gestión integral 360 grados de BCL Assessoria</title>
+  <desc id="hero-svg-desc">Gráfico de evolución trimestral del control financiero y los cuatro pilares del despacho: asesoría fiscal, contable, laboral y derecho mercantil para pymes y autónomos.</desc>
+  <defs>
+    <linearGradient id="bgCard" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#0F2942"/>
+      <stop offset="100%" stop-color="#1A3B5C"/>
+    </linearGradient>
+  </defs>
+  <rect width="640" height="460" rx="20" fill="url(#bgCard)"/>
+  <rect x="24" y="24" width="592" height="412" rx="14" fill="none" stroke="#355B82" stroke-width="1.5"/>
+
+  <!-- Top header bar -->
+  <rect x="48" y="48" width="164" height="32" rx="6" fill="#0B6E5B"/>
+  <text x="130" y="69" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">GESTIÓN INTEGRAL 360°</text>
+  <text x="592" y="69" text-anchor="end" font-family="Georgia, serif" font-size="14" font-weight="700" fill="#CBD8E6">BCL · S.L.P.</text>
+
+  <!-- Chart Panel -->
+  <rect x="48" y="100" width="330" height="200" rx="12" fill="#FFFFFF" fill-opacity="0.07" stroke="#4D7399" stroke-width="1"/>
+  <text x="70" y="128" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">Evolución de control financiero y fiscal</text>
+  <line x1="70" y1="262" x2="356" y2="262" stroke="#6B8EAE" stroke-width="1.5"/>
+  <rect x="86" y="214" width="34" height="48" rx="4" fill="#3B82A6"/>
+  <rect x="142" y="192" width="34" height="70" rx="4" fill="#2E9D87"/>
+  <rect x="198" y="170" width="34" height="92" rx="4" fill="#3B82A6"/>
+  <rect x="254" y="148" width="34" height="114" rx="4" fill="#0F9D82"/>
+  <rect x="310" y="132" width="34" height="130" rx="4" fill="#52C4AD"/>
+  <text x="103" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#D5E3F0">T1</text>
+  <text x="159" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#D5E3F0">T2</text>
+  <text x="215" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#D5E3F0">T3</text>
+  <text x="271" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#D5E3F0">T4</text>
+  <text x="327" y="280" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="11" fill="#D5E3F0">Anual</text>
+
+  <!-- Right 4 pillars -->
+  <rect x="398" y="100" width="194" height="44" rx="8" fill="#FFFFFF"/>
+  <circle cx="420" cy="122" r="8" fill="#0B6E5B"/>
+  <text x="438" y="127" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F2942">Asesoría Fiscal</text>
+
+  <rect x="398" y="152" width="194" height="44" rx="8" fill="#FFFFFF"/>
+  <circle cx="420" cy="174" r="8" fill="#1A3B5C"/>
+  <text x="438" y="179" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F2942">Asesoría Contable</text>
+
+  <rect x="398" y="204" width="194" height="44" rx="8" fill="#FFFFFF"/>
+  <circle cx="420" cy="226" r="8" fill="#0B6E5B"/>
+  <text x="438" y="231" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F2942">Gestión Laboral</text>
+
+  <rect x="398" y="256" width="194" height="44" rx="8" fill="#FFFFFF"/>
+  <circle cx="420" cy="278" r="8" fill="#1A3B5C"/>
+  <text x="438" y="283" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#0F2942">Derecho Mercantil</text>
+
+  <!-- Bottom summary metrics -->
+  <rect x="48" y="322" width="544" height="90" rx="12" fill="#091A2B" stroke="#2D5174" stroke-width="1"/>
+  <text x="74" y="356" font-family="Georgia, serif" font-size="22" font-weight="700" fill="#FFFFFF">Pymes y Autónomos</text>
+  <text x="74" y="384" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#CBD8E6">Planificación tributaria, nóminas, cierres contables y acompañamiento cercano.</text>
+  <rect x="466" y="346" width="104" height="40" rx="8" fill="#0B6E5B"/>
+  <text x="518" y="371" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">ES · CAT</text>
+</svg>

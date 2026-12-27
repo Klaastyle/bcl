@@ -1,0 +1,209 @@
+---
+import '../styles/global.css';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import Breadcrumbs, { type BreadcrumbItem } from '../components/Breadcrumbs.astro';
+import site from '../data/site.json';
+
+interface Props {
+  title: string;
+  description: string;
+  canonicalPath: string;
+  ogType?: 'website' | 'article';
+  ogImage?: string;
+  breadcrumbs: BreadcrumbItem[];
+  articleMeta?: {
+    publishedTime: string;
+    modifiedTime: string;
+    section: string;
+  };
+}
+
+const {
+  title,
+  description,
+  canonicalPath,
+  ogType = 'website',
+  ogImage = site.defaultOgImage,
+  breadcrumbs,
+  articleMeta,
+} = Astro.props;
+
+const baseUrl = (Astro.site?.toString() || site.canonicalUrl).replace(/\/$/, '');
+const normalizedPath = canonicalPath.endsWith('/') ? canonicalPath : `${canonicalPath}/`;
+const canonicalUrl = `${baseUrl}${normalizedPath === '/' ? '/' : normalizedPath}`;
+const absoluteOgImage = ogImage.startsWith('http') ? ogImage : `${baseUrl}${ogImage}`;
+
+const breadcrumbJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'BreadcrumbList',
+  itemListElement: breadcrumbs.map((crumb, idx) => ({
+    '@type': 'ListItem',
+    position: idx + 1,
+    name: crumb.labelEs,
+    item: crumb.href ? `${baseUrl}${crumb.href}` : canonicalUrl,
+  })),
+};
+
+const organizationJsonLd = {
+  '@context': 'https://schema.org',
+  '@type': 'AccountingService',
+  name: site.legalName,
+  alternateName: site.brandName,
+  url: `${baseUrl}/`,
+  telephone: site.contact.phoneDisplay,
+  email: site.contact.email,
+  address: {
+    '@type': 'PostalAddress',
+    streetAddress: site.contact.streetAddress,
+    postalCode: site.contact.postalCode,
+    addressLocality: site.contact.city,
+    addressRegion: site.contact.province,
+    addressCountry: 'ES',
+  },
+  availableLanguage: ['es', 'ca'],
+};
+
+const articleJsonLd = articleMeta
+  ? {
+      '@context': 'https://schema.org',
+      '@type': 'Article',
+      headline: title,
+      description,
+      image: absoluteOgImage,
+      datePublished: articleMeta.publishedTime,
+      dateModified: articleMeta.modifiedTime,
+      articleSection: articleMeta.section,
+      inLanguage: 'es-ES',
+      mainEntityOfPage: canonicalUrl,
+      author: {
+        '@type': 'Organization',
+        name: site.legalName,
+      },
+      publisher: {
+        '@type': 'Organization',
+        name: site.legalName,
+      },
+    }
+  : null;
+---
+
+<!doctype html>
+<html lang="es" data-lang="es">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>{title}</title>
+    <meta name="description" content={description} />
+    <meta name="robots" content="index, follow" />
+    <link rel="canonical" href={canonicalUrl} />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+
+    <!-- Open Graph -->
+    <meta property="og:site_name" content={site.legalName} />
+    <meta property="og:type" content={ogType} />
+    <meta property="og:title" content={title} />
+    <meta property="og:description" content={description} />
+    <meta property="og:url" content={canonicalUrl} />
+    <meta property="og:image" content={absoluteOgImage} />
+    <meta property="og:locale" content="es_ES" />
+    <meta property="og:locale:alternate" content="ca_ES" />
+    {articleMeta && (
+      <>
+        <meta property="article:published_time" content={articleMeta.publishedTime} />
+        <meta property="article:modified_time" content={articleMeta.modifiedTime} />
+        <meta property="article:section" content={articleMeta.section} />
+      </>
+    )}
+
+    <!-- Twitter / X Card -->
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content={title} />
+    <meta name="twitter:description" content={description} />
+    <meta name="twitter:image" content={absoluteOgImage} />
+
+    <!-- Structured Data (JSON-LD) -->
+    <script type="application/ld+json" set:html={JSON.stringify(organizationJsonLd)} />
+    <script type="application/ld+json" set:html={JSON.stringify(breadcrumbJsonLd)} />
+    {articleJsonLd && (
+      <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
+    )}
+
+    <!-- Prevent flash of wrong language when user prefers Catalan -->
+    <script is:inline>
+      (function () {
+        try {
+          var saved = localStorage.getItem('bcl_lang');
+          if (saved === 'ca' || saved === 'es') {
+            document.documentElement.setAttribute('data-lang', saved);
+            document.documentElement.setAttribute('lang', saved);
+          }
+        } catch (e) {}
+      })();
+    </script>
+  </head>
+  <body class="bg-surface text-ink-900">
+    <a href="#main-content" class="skip-link">
+      <span data-lang-block="es">Saltar al contenido principal</span>
+      <span data-lang-block="ca" hidden>Saltar al contingut principal</span>
+    </a>
+
+    <Header currentPath={normalizedPath} />
+    <Breadcrumbs items={breadcrumbs} />
+
+    <main id="main-content" tabindex="-1">
+      <slot />
+    </main>
+
+    <Footer />
+
+    <!-- Bilingual switcher (syncs HTML hidden attribute + alt text) + mobile menu -->
+    <script is:inline>
+      (function () {
+        function applyLang(lang) {
+          var safeLang = lang === 'ca' ? 'ca' : 'es';
+          document.documentElement.setAttribute('data-lang', safeLang);
+          document.documentElement.setAttribute('lang', safeLang);
+          try {
+            localStorage.setItem('bcl_lang', safeLang);
+          } catch (e) {}
+
+          document.querySelectorAll('[data-lang-block]').forEach(function (el) {
+            var blockLang = el.getAttribute('data-lang-block');
+            el.hidden = blockLang !== safeLang;
+          });
+
+          document.querySelectorAll('img[data-alt-es][data-alt-ca]').forEach(function (img) {
+            var nextAlt = img.getAttribute(safeLang === 'ca' ? 'data-alt-ca' : 'data-alt-es');
+            if (nextAlt) img.setAttribute('alt', nextAlt);
+          });
+
+          document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+            btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === safeLang ? 'true' : 'false');
+          });
+          window.dispatchEvent(new CustomEvent('bcl:lang-change', { detail: { lang: safeLang } }));
+        }
+
+        var initialLang = document.documentElement.getAttribute('data-lang') || 'es';
+        applyLang(initialLang);
+
+        document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
+          btn.addEventListener('click', function () {
+            applyLang(btn.getAttribute('data-set-lang'));
+          });
+        });
+
+        var toggle = document.getElementById('mobile-menu-toggle');
+        var drawer = document.getElementById('mobile-menu');
+        if (toggle && drawer) {
+          toggle.addEventListener('click', function () {
+            var expanded = toggle.getAttribute('aria-expanded') === 'true';
+            toggle.setAttribute('aria-expanded', expanded ? 'false' : 'true');
+            toggle.setAttribute('aria-label', expanded ? 'Abrir menú de navegación' : 'Cerrar menú de navegación');
+            drawer.hidden = expanded;
+          });
+        }
+      })();
+    </script>
+  </body>
+</html>

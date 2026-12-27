@@ -1,0 +1,26 @@
+{
+  "name": "bcl-assessoria-web",
+  "type": "module",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Sitio web corporativo limpio para BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P. (ES/CA)",
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build && node scripts/validate-and-sitemap.mjs",
+    "build:only": "astro build",
+    "preview": "astro preview",
+    "validate": "node scripts/validate-and-sitemap.mjs --validate-only",
+    "sitemap": "node scripts/validate-and-sitemap.mjs --sitemap-only",
+    "audit:wcag": "node scripts/audit-wcag.mjs",
+    "check": "astro check && npm run build && npm run audit:wcag"
+  },
+  "dependencies": {
+    "@tailwindcss/vite": "^4.1.11",
+    "astro": "^5.12.0",
+    "tailwindcss": "^4.1.11"
+  },
+  "devDependencies": {
+    "@astrojs/check": "^0.9.4",
+    "typescript": "^5.8.3"
+  }
+}

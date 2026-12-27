@@ -1,0 +1,29 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 420" width="800" height="420" role="img" aria-labelledby="cf-svg-title cf-svg-desc">
+  <title id="cf-svg-title">Consultoría financiera para pymes</title>
+  <desc id="cf-svg-desc">Tres pilares del diagnóstico económico para pymes: liquidez y tesorería, rentabilidad y márgenes, y estrategia de financiación.</desc>
+  <rect width="800" height="420" rx="16" fill="#0F2942"/>
+  <rect x="32" y="32" width="736" height="356" rx="12" fill="#FFFFFF" fill-opacity="0.06" stroke="#3B6186" stroke-width="1.5"/>
+  <rect x="64" y="64" width="210" height="30" rx="6" fill="#0B6E5B"/>
+  <text x="169" y="84" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="13" font-weight="700" fill="#FFFFFF">CONSULTORÍA FINANCIERA</text>
+  <text x="64" y="138" font-family="Georgia, serif" font-size="28" font-weight="700" fill="#FFFFFF">Diagnóstico y salud económica</text>
+  <text x="64" y="168" font-family="Segoe UI, Arial, sans-serif" font-size="16" fill="#D5E3F0">Tesorería, márgenes, financiación y cuadro de mando para pymes</text>
+
+  <!-- 3 KPI cards -->
+  <rect x="64" y="206" width="208" height="142" rx="10" fill="#FFFFFF"/>
+  <text x="84" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">LIQUIDEZ Y TESORERÍA</text>
+  <text x="84" y="276" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#0F2942">Flujo de caja</text>
+  <text x="84" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">Previsión a 12 meses</text>
+  <text x="84" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">y control de cobros.</text>
+
+  <rect x="296" y="206" width="208" height="142" rx="10" fill="#FFFFFF"/>
+  <text x="316" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">RENTABILIDAD</text>
+  <text x="316" y="276" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#0F2942">Márgenes</text>
+  <text x="316" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">Análisis de costes fijos</text>
+  <text x="316" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">y punto de equilibrio.</text>
+
+  <rect x="528" y="206" width="208" height="142" rx="10" fill="#FFFFFF"/>
+  <text x="548" y="238" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#0B6E5B">ESTRATEGIA</text>
+  <text x="548" y="276" font-family="Georgia, serif" font-size="24" font-weight="700" fill="#0F2942">Financiación</text>
+  <text x="548" y="306" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">Banca, subvenciones</text>
+  <text x="548" y="326" font-family="Segoe UI, Arial, sans-serif" font-size="13" fill="#334155">y reestructuración.</text>
+</svg>

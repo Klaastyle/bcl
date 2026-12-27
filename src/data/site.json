@@ -1,0 +1,57 @@
+{
+  "_wp_export_notes": "[WP_EXPORT:SITE_CONFIG] Verifica los datos societarios, NIF, dominio canónico (bclassesessoria.com vs bclassessoria.com), teléfonos, horarios y textos legales desde el backup limpio de WordPress/Elementor.",
+  "brandName": "BCL Assessoria",
+  "legalName": "BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P.",
+  "canonicalUrl": "https://bclassesessoria.com",
+  "defaultOgImage": "/images/og-default.svg",
+  "languages": ["es", "ca"],
+  "defaultLanguage": "es",
+  "contact": {
+    "_wp_export_marker": "[WP_EXPORT:CONTACT_DETAILS] Confirmar dirección fiscal, NIF, teléfono fijo/móvil, correo corporativo y horario exacto.",
+    "streetAddress": "Carrer Major, 6",
+    "postalCode": "08460",
+    "city": "Santa Maria de Palautordera",
+    "province": "Barcelona",
+    "country": "España",
+    "phoneDisplay": "+34 938 56 26 03",
+    "phoneHref": "tel:+34938562603",
+    "email": "info@bclassessoria.com",
+    "nifPlaceholder": "[WP_EXPORT:NIF_EMPRESA]",
+    "registryPlaceholder": "[WP_EXPORT:DATOS_REGISTRO_MERCANTIL_BARCELONA]",
+    "schedule": {
+      "es": "Lunes a jueves de 9:00 a 14:00 y de 16:00 a 19:00 · Viernes de 9:00 a 14:00",
+      "ca": "De dilluns a dijous de 9:00 a 14:00 i de 16:00 a 19:00 · Divendres de 9:00 a 14:00"
+    }
+  },
+  "navigation": [
+    {
+      "href": "/",
+      "labelEs": "Inicio",
+      "labelCa": "Inici"
+    },
+    {
+      "href": "/#servicios",
+      "labelEs": "Servicios",
+      "labelCa": "Serveis"
+    },
+    {
+      "href": "/blog/",
+      "labelEs": "Blog y Guías",
+      "labelCa": "Blog i Guies"
+    },
+    {
+      "href": "/contacto/",
+      "labelEs": "Contacto",
+      "labelCa": "Contacte"
+    }
+  ],
+  "allowedRoutes": [
+    "/",
+    "/blog/",
+    "/contacto/",
+    "/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/",
+    "/asesoria-contable-para-autonomos-clave-para-fortalecer-tu-negocio/",
+    "/alta-de-autonomos-online-paso-a-paso-con-seguridad/",
+    "/servicios-de-nominas-y-seguros-sociales-para-pymes/"
+  ]
+}
