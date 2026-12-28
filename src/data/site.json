@@ -38,7 +38,7 @@
       "labelEn": "Home"
     },
     {
-      "href": "/#servicios",
+      "href": "/servicios/",
       "labelEs": "Servicios",
       "labelCa": "Serveis",
       "labelEn": "Services"
@@ -67,6 +67,7 @@
   ],
   "allowedRoutes": [
     "/",
+    "/servicios/",
     "/blog/",
     "/contacto/",
     "/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/",

@@ -36,6 +36,7 @@ const EXCEL_SAMPLE_ROUTES = [
 ];
 
 const LEGAL_ROUTES = [
+  '/servicios/',
   '/aviso-legal/',
   '/politica-de-privacidad/',
   '/politica-de-cookies/',
