@@ -1,0 +1,114 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
+
+const breadcrumbs = [
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: 'Política de cookies', labelCa: 'Política de cookies', labelEn: 'Cookie policy' },
+];
+---
+
+<BaseLayout
+  title="Política de cookies | BCL Assessorament i Gestió Integral, S.L.P."
+  description="Información detallada sobre el uso de cookies técnicas y de preferencias en BCL Assessoria conforme al artículo 22.2 de la LSSI-CE y la Guía de Cookies de la AEPD."
+  canonicalPath="/politica-de-cookies/"
+  breadcrumbs={breadcrumbs}
+>
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <header class="space-y-3 border-b border-border-subtle pb-6">
+      <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
+        <span data-lang-block="es">Art. 22.2 LSSI-CE · Guía sobre el uso de cookies (AEPD)</span>
+        <span data-lang-block="ca" hidden>Art. 22.2 LSSI-CE · Guia sobre l'ús de cookies (AEPD)</span>
+        <span data-lang-block="en" hidden>Art. 22.2 LSSI-CE · Spanish AEPD Cookie Guidelines</span>
+      </p>
+      <h1 class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+        <span data-lang-block="es">Política de cookies</span>
+        <span data-lang-block="ca" hidden>Política de cookies</span>
+        <span data-lang-block="en" hidden>Cookie policy</span>
+      </h1>
+    </header>
+
+    <div class="mt-6 rounded-xl border border-border-subtle bg-navy-50 p-5 sm:flex sm:items-center sm:justify-between sm:gap-4">
+      <p class="text-sm font-medium text-navy-900">
+        <span data-lang-block="es">Puedes modificar o revocar tu consentimiento de cookies en cualquier momento:</span>
+        <span data-lang-block="ca" hidden>Pots modificar o revocar el teu consentiment de cookies en qualsevol moment:</span>
+        <span data-lang-block="en" hidden>You can modify or withdraw your cookie consent at any time:</span>
+      </p>
+      <button
+        type="button"
+        data-open-cookie-settings
+        class="mt-3 shrink-0 cursor-pointer rounded-lg bg-teal-700 px-4 py-2.5 text-sm font-bold text-white transition hover:bg-teal-800 sm:mt-0"
+      >
+        <span data-lang-block="es">Abrir panel de configuración de cookies</span>
+        <span data-lang-block="ca" hidden>Obrir panell de configuració de cookies</span>
+        <span data-lang-block="en" hidden>Open cookie settings panel</span>
+      </button>
+    </div>
+
+    <div class="article-prose mt-8">
+      <h2>
+        <span data-lang-block="es">1. ¿Qué son las cookies?</span>
+        <span data-lang-block="ca" hidden>1. Què són les cookies?</span>
+        <span data-lang-block="en" hidden>1. What are cookies?</span>
+      </h2>
+      <p data-lang-block="es">
+        Las cookies y tecnologías similares de almacenamiento local son pequeños archivos que el navegador guarda al visitar un sitio web para garantizar su funcionamiento seguro, recordar preferencias como el idioma seleccionado o, si el usuario lo autoriza expresamente, obtener métricas agregadas de navegación.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Les cookies i tecnologies similars d'emmagatzematge local són petits fitxers que el navegador desa per garantir el funcionament segur del web, recordar preferències d'idioma o, només amb consentiment exprés, obtenir mètriques agregades.
+      </p>
+      <p data-lang-block="en" hidden>
+        Cookies and similar browser storage technologies are small files saved on your device to ensure secure site operation, remember your preferred language, or—only with your explicit consent—measure aggregate site usage.
+      </p>
+
+      <h2>
+        <span data-lang-block="es">2. Tipos de cookies utilizadas en este sitio</span>
+        <span data-lang-block="ca" hidden>2. Tipus de cookies utilitzades en aquest lloc</span>
+        <span data-lang-block="en" hidden>2. Types of cookies used on this site</span>
+      </h2>
+
+      <div class="my-6 overflow-x-auto rounded-xl border border-border-subtle">
+        <table class="w-full border-collapse text-left text-sm">
+          <caption class="sr-only">Listado de cookies y almacenamiento local utilizados por BCL Assessoria</caption>
+          <thead class="bg-navy-900 text-white">
+            <tr>
+              <th scope="col" class="px-4 py-3 font-bold">Nombre</th>
+              <th scope="col" class="px-4 py-3 font-bold">Categoría</th>
+              <th scope="col" class="px-4 py-3 font-bold">Finalidad</th>
+              <th scope="col" class="px-4 py-3 font-bold">Duración</th>
+            </tr>
+          </thead>
+          <tbody class="divide-y divide-border-subtle bg-white text-ink-700">
+            <tr>
+              <td class="px-4 py-3 font-mono text-xs font-bold text-navy-900">bcl_cookie_consent</td>
+              <td class="px-4 py-3">Técnica (necesaria)</td>
+              <td class="px-4 py-3">Registra la elección de consentimiento de cookies del usuario.</td>
+              <td class="px-4 py-3">6 meses</td>
+            </tr>
+            <tr>
+              <td class="px-4 py-3 font-mono text-xs font-bold text-navy-900">bcl_lang</td>
+              <td class="px-4 py-3">Preferencias</td>
+              <td class="px-4 py-3">Recuerda el idioma elegido (Español, Català o English).</td>
+              <td class="px-4 py-3">Persistente (localStorage)</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+
+      <h2>
+        <span data-lang-block="es">3. Cómo desactivar o eliminar cookies desde el navegador</span>
+        <span data-lang-block="ca" hidden>3. Com desactivar o eliminar cookies des del navegador</span>
+        <span data-lang-block="en" hidden>3. How to manage or delete cookies in your browser</span>
+      </h2>
+      <p data-lang-block="es">
+        Además de nuestro panel de configuración, puedes permitir, bloquear o eliminar las cookies desde los ajustes de tu navegador (Chrome, Edge, Firefox o Safari). Para cualquier duda relacionada con privacidad, escríbenos a <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.
+      </p>
+      <p data-lang-block="ca" hidden>
+        A més del nostre panell de configuració, pots permetre, bloquejar o eliminar cookies des dels ajustos del navegador. Per a qualsevol dubte, escriu-nos a <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.
+      </p>
+      <p data-lang-block="en" hidden>
+        In addition to our cookie settings panel, you can block or delete cookies in your browser settings (Chrome, Edge, Firefox, or Safari). For any privacy questions, email <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

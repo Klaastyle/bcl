@@ -1,0 +1,94 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
+
+const breadcrumbs = [
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: 'Política de privacidad', labelCa: 'Política de privacitat', labelEn: 'Privacy policy' },
+];
+---
+
+<BaseLayout
+  title="Política de privacidad (RGPD) | BCL Assessorament i Gestió Integral, S.L.P."
+  description="Información sobre el tratamiento de datos personales conforme al RGPD (UE 2016/679) y LOPDGDD (Ley Orgánica 3/2018) en BCL Assessoria."
+  canonicalPath="/politica-de-privacidad/"
+  breadcrumbs={breadcrumbs}
+>
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <header class="space-y-3 border-b border-border-subtle pb-6">
+      <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
+        <span data-lang-block="es">Protección de datos · RGPD (UE) 2016/679 y LOPDGDD 3/2018</span>
+        <span data-lang-block="ca" hidden>Protecció de dades · RGPD (UE) 2016/679 i LOPDGDD 3/2018</span>
+        <span data-lang-block="en" hidden>Data protection · GDPR (EU) 2016/679 & Spanish LOPDGDD 3/2018</span>
+      </p>
+      <h1 class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+        <span data-lang-block="es">Política de privacidad</span>
+        <span data-lang-block="ca" hidden>Política de privacitat</span>
+        <span data-lang-block="en" hidden>Privacy policy</span>
+      </h1>
+    </header>
+
+    <div class="article-prose mt-8">
+      <h2>
+        <span data-lang-block="es">1. Responsable del tratamiento</span>
+        <span data-lang-block="ca" hidden>1. Responsable del tractament</span>
+        <span data-lang-block="en" hidden>1. Data controller</span>
+      </h2>
+      <ul>
+        <li><strong>Responsable:</strong> {site.legalName}</li>
+        <li><strong>NIF:</strong> {site.contact.nif}</li>
+        <li><strong>Dirección postal:</strong> {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province})</li>
+        <li><strong>Correo electrónico de privacidad:</strong> <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a></li>
+        <li><strong>Teléfono:</strong> <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a></li>
+      </ul>
+
+      <h2>
+        <span data-lang-block="es">2. Finalidad y base jurídica del tratamiento</span>
+        <span data-lang-block="ca" hidden>2. Finalitat i base jurídica del tractament</span>
+        <span data-lang-block="en" hidden>2. Purpose and legal basis of processing</span>
+      </h2>
+      <p data-lang-block="es">
+        Los datos personales recogidos mediante los formularios de contacto del sitio web o por correo electrónico se tratan exclusivamente para atender consultas, elaborar presupuestos de servicios de asesoría fiscal, contable, laboral o mercantil y gestionar la relación precontractual o contractual con los clientes.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Les dades personals recollides mitjançant els formularis de contacte o per correu electrònic es tracten exclusivament per atendre consultes, elaborar pressupostos d'assessoria i gestionar la relació precontractual o contractual.
+      </p>
+      <p data-lang-block="en" hidden>
+        Personal data collected through website contact forms or email is processed solely to respond to inquiries, prepare advisory proposals, and manage pre-contractual or client relationships.
+      </p>
+      <ul>
+        <li><strong>Base jurídica:</strong> Consentimiento expreso del interesado (art. 6.1.a RGPD) y aplicación de medidas precontractuales o ejecución de contrato (art. 6.1.b RGPD).</li>
+      </ul>
+
+      <h2>
+        <span data-lang-block="es">3. Conservación y destinatarios</span>
+        <span data-lang-block="ca" hidden>3. Conservació i destinataris</span>
+        <span data-lang-block="en" hidden>3. Retention and recipients</span>
+      </h2>
+      <p data-lang-block="es">
+        Los datos se conservarán durante el tiempo estrictamente necesario para atender la solicitud y, en su caso, durante los plazos legales exigidos en materia fiscal, mercantil y laboral. No se cederán datos a terceros salvo obligación legal (Agencia Tributaria, Seguridad Social o administraciones competentes).
+      </p>
+      <p data-lang-block="ca" hidden>
+        Les dades es conservaran durant el temps estrictament necessari per atendre la sol·licitud i els terminis legals exigits. No se cediran dades a tercers llevat d'obligació legal.
+      </p>
+      <p data-lang-block="en" hidden>
+        Data is retained only for as long as necessary to handle your inquiry and comply with statutory Spanish tax and commercial retention periods. Data is never sold and is only disclosed when legally required.
+      </p>
+
+      <h2>
+        <span data-lang-block="es">4. Derechos de las personas interesadas</span>
+        <span data-lang-block="ca" hidden>4. Drets de les persones interessades</span>
+        <span data-lang-block="en" hidden>4. Your GDPR rights</span>
+      </h2>
+      <p data-lang-block="es">
+        Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación del tratamiento y portabilidad enviando un correo electrónico a <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>. Asimismo, tienes derecho a presentar una reclamación ante la Agencia Española de Protección de Datos (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">AEPD — www.aepd.es</a>).
+      </p>
+      <p data-lang-block="ca" hidden>
+        Pots exercir els teus drets d'accés, rectificació, supressió, oposició, limitació i portabilitat escrivint a <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>, o presentar una reclamació davant l'Agència Espanyola de Protecció de Dades (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">AEPD — www.aepd.es</a>).
+      </p>
+      <p data-lang-block="en" hidden>
+        You may exercise your rights of access, rectification, erasure, objection, restriction, and portability by writing to <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>, or lodge a complaint with the Spanish Data Protection Agency (<a href="https://www.aepd.es" target="_blank" rel="noopener noreferrer">AEPD — www.aepd.es</a>).
+      </p>
+    </div>
+  </article>
+</BaseLayout>

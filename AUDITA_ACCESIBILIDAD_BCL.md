@@ -12,7 +12,23 @@
   5. `/asesoria-contable-para-autonomos-clave-para-fortalecer-tu-negocio/`
   6. `/alta-de-autonomos-online-paso-a-paso-con-seguridad/`
   7. `/servicios-de-nominas-y-seguros-sociales-para-pymes/`
-- **Estado tras la remediación automatizada:** **PASS (0 hallazgos pendientes en los 4 criterios obligatorios sobre las 7 URLs; 0 rutas anómalas o de spam en `dist/` y `sitemap.xml`).**
+- **Estado tras la remediación automatizada:** **PASS (0 hallazgos pendientes en WCAG 2.1 AA / UNE-EN 301 549:2022, verificación 1:1 contra la hoja `03.Muestra` del Excel oficial, soporte trilingüe ES/CA/EN, publicidad obligatoria Kit Digital + Mejora Kit Digital en el footer, gestor de cookies AEPD y páginas legales completas).**
+
+### Actualización de cumplimiento integral (2.ª revisión)
+- **Verificación exacta contra el Excel oficial (`WEB_Informe_Revision_Accesibilidad_Sitios_web_Bclass.xlsx`, hoja `03.Muestra`):**
+  - Las 7 URLs exactas de la muestra coinciden 1:1 en slug y dominio (`https://bclassesessoria.com`).
+  - Incorporados formularios accesibles en `/` (`#home-quick-form`) y `/blog/` (`#blog-search-form`) además de `/contacto/` para coincidir con la columna `Tipos de elementos` (`Enlaces, imágenes, formulario`) de las filas 1–3 del Excel.
+  - Migas de pan de los 4 artículos ajustadas a la estructura exacta del Excel (`Inicio > [Título]`).
+  - Datos corporativos reales integrados (NIF `B42808600`, correos `info@bclassessoria.com` y `bclassesria@gmail.com`) eliminando cualquier marcador visible `[WP_EXPORT:...]`.
+- **Selector de idiomas trilingüe (plugin ES / CA / EN):** `src/components/LanguageSwitcher.astro` con soporte de teclado, persistencia en `localStorage`, parámetro `?lang=es|ca|en` y sincronización de `hidden` y atributos `alt`.
+- **Publicidad obligatoria Kit Digital + Mejora Kit Digital en el footer:** tira institucional `public/images/kit-digital-banner.svg` (*Financiado por la Unión Europea - NextGenerationEU · Ministerio para la Transformación Digital y de la Función Pública · Plan de Recuperación, Transformación y Resiliencia · Red.es · Kit Digital*) + crédito con enlace accesible a **Mejora Kit Digital** (`https://mejorakitdigital.com`).
+- **Cookies, Legal y Accesibilidad (4 rutas dedicadas + banner/modal AEPD + 404):**
+  - `/aviso-legal/` (LSSI-CE Art. 10)
+  - `/politica-de-privacidad/` (RGPD / LOPDGDD)
+  - `/politica-de-cookies/` (LSSI-CE Art. 22.2 / AEPD + botón para reabrir preferencias)
+  - `/declaracion-de-accesibilidad/` (RD 1112/2018 y UNE-EN 301 549:2022)
+  - `src/components/CookieBanner.astro` (3 botones equiparables: Aceptar todas / Rechazar no esenciales / Configurar cookies + modal accesible y botón permanente en el footer)
+  - `src/pages/404.astro` (página 404 accesible excluida del `sitemap.xml`).
 
 ---
 

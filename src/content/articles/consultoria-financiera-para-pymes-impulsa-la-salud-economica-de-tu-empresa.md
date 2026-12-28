@@ -2,11 +2,14 @@
 slug: "consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa"
 title: "Consultoría financiera para pymes: impulsa la salud económica de tu empresa"
 titleCa: "Consultoria financera per a pimes: impulsa la salut econòmica de la teva empresa"
+titleEn: "Financial Consulting for SMEs: Strengthen Your Company's Financial Health"
 seoTitle: "Consultoría financiera para pymes | BCL Assessoria"
 description: "Descubre cómo la consultoría financiera para pymes mejora la liquidez, los márgenes y la planificación estratégica de tu empresa con BCL Assessorament i Gestió Integral."
 descriptionCa: "Descobreix com la consultoria financera per a pimes millora la liquiditat, els marges i la planificació estratègica de la teva empresa amb BCL Assessorament i Gestió Integral."
+descriptionEn: "Discover how financial consulting for SMEs improves liquidity, profit margins, and strategic planning for your business with BCL Assessorament i Gestió Integral."
 category: "Finanzas"
 categoryCa: "Finances"
+categoryEn: "Finance"
 categorySlug: "finanzas"
 publishedAt: "2026-02-10"
 updatedAt: "2026-03-15"
@@ -14,11 +17,16 @@ readingMinutes: 6
 image: "/images/consultoria-financiera-pymes.svg"
 imageAlt: "Esquema de los tres pilares de la consultoría financiera para pymes: liquidez y tesorería, rentabilidad y márgenes, y estrategia de financiación"
 imageAltCa: "Esquema dels tres pilars de la consultoria financera per a pimes: liquiditat i tresoreria, rendibilitat i marges, i estratègia de finançament"
+imageAltEn: "Diagram of the three pillars of SME financial consulting: liquidity and cash flow, profitability and margins, and financing strategy"
 wpExportSection: "WP_EXPORT:ARTICLE_CONSULTORIA_FINANCIERA"
 summaryCa:
   - "Una diagnosi economicofinancera periòdica permet anticipar tensions de tresoreria abans que afectin l'operativa diària."
   - "Analitzem marges per línia de negoci, estructura de costos fixos i necessitats de finançament bancari o públic."
   - "Construïm un quadre de comandament mensual entenedor perquè la direcció prengui decisions basades en dades reals."
+summaryEn:
+  - "Periodic financial diagnostics help anticipate cash-flow bottlenecks before they impact day-to-day operations."
+  - "We analyze margins per business line, fixed-cost structures, and bank or public financing options."
+  - "We build a clear monthly management dashboard so leadership can make data-driven decisions."
 keyTakeawaysEs:
   - "Presupuesto anual y previsión de tesorería a 12 meses para evitar tensiones de liquidez."
   - "Revisión de márgenes por producto o servicio y cálculo del punto de equilibrio real."
@@ -27,6 +35,10 @@ keyTakeawaysCa:
   - "Pressupost anual i previsió de tresoreria a 12 mesos per evitar tensions de liquiditat."
   - "Revisió de marges per producte o servei i càlcul del punt d'equilibri real."
   - "Estratègia de finançament, negociació bancària i seguiment de ràtios financeres."
+keyTakeawaysEn:
+  - "Annual budget and 12-month cash-flow forecasting to prevent liquidity pressure."
+  - "Margin review per product or service and accurate break-even calculation."
+  - "Financing strategy, bank negotiation support, and ongoing KPI monitoring."
 ---
 
 <!-- [WP_EXPORT:ARTICLE_CONSULTORIA_FINANCIERA] Pegar aquí el contenido definitivo exportado desde WordPress/Elementor para /consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/ tras auditar y limpiar el backup. Mantener un único H1 (renderizado por la plantilla) y usar solo H2 y H3 en el cuerpo. -->

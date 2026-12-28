@@ -181,11 +181,18 @@
   color: var(--color-navy-900);
 }
 
-/* Language visibility helpers for bilingual ES/CA support */
-html[data-lang="es"] [data-lang-block="ca"] {
+/* Language visibility helpers for trilingual ES/CA/EN support */
+html[data-lang="es"] [data-lang-block="ca"],
+html[data-lang="es"] [data-lang-block="en"] {
   display: none !important;
 }
 
-html[data-lang="ca"] [data-lang-block="es"] {
+html[data-lang="ca"] [data-lang-block="es"],
+html[data-lang="ca"] [data-lang-block="en"] {
+  display: none !important;
+}
+
+html[data-lang="en"] [data-lang-block="es"],
+html[data-lang="en"] [data-lang-block="ca"] {
   display: none !important;
 }

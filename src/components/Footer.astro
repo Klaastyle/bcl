@@ -2,9 +2,15 @@
 import site from '../data/site.json';
 
 const currentYear = new Date().getFullYear();
+
+const kdAltEs =
+  'Logotipos oficiales de cofinanciación del Programa Kit Digital: Financiado por la Unión Europea NextGenerationEU, Ministerio para la Transformación Digital y de la Función Pública, Plan de Recuperación, Transformación y Resiliencia y Red.es';
+const kdAltCa =
+  'Logotips oficials de cofinançament del Programa Kit Digital: Finançat per la Unió Europea NextGenerationEU, Ministeri per a la Transformació Digital i de la Funció Pública, Pla de Recuperació, Transformació i Resiliència i Red.es';
+const kdAltEn =
+  'Official Kit Digital Program co-funding logos: Funded by the European Union NextGenerationEU, Ministry for Digital Transformation and Public Service, Recovery, Transformation and Resilience Plan, and Red.es';
 ---
 
-<!-- [WP_EXPORT:FOOTER_CORPORATIVO] Verificar razón social, NIF, Registro Mercantil y enlaces legales definitivos tras la migración de WordPress/Elementor. -->
 <footer class="surface-dark mt-16 border-t-4 border-teal-700 bg-navy-950 text-white">
   <div class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
     <div class="grid gap-10 md:grid-cols-2 lg:grid-cols-4">
@@ -28,6 +34,10 @@ const currentYear = new Date().getFullYear();
         <p class="text-sm leading-relaxed text-slate-200" data-lang-block="ca" hidden>
           Despatx professional especialitzat en assessoria fiscal, comptable, laboral i mercantil per a pimes i autònoms.
         </p>
+        <p class="text-sm leading-relaxed text-slate-200" data-lang-block="en" hidden>
+          Professional advisory firm specializing in tax, accounting, payroll, and corporate law for SMEs and self-employed professionals.
+        </p>
+        <p class="text-xs font-semibold text-slate-200">NIF: {site.contact.nif}</p>
       </div>
 
       <!-- Navigation column -->
@@ -35,30 +45,35 @@ const currentYear = new Date().getFullYear();
         <h2 class="mb-4 font-serif text-base font-bold text-white">
           <span data-lang-block="es">Navegación</span>
           <span data-lang-block="ca" hidden>Navegació</span>
+          <span data-lang-block="en" hidden>Navigation</span>
         </h2>
         <ul class="space-y-2.5 text-sm text-slate-200">
           <li>
             <a href="/" class="underline-offset-4 hover:text-white hover:underline">
               <span data-lang-block="es">Inicio de BCL Assessoria</span>
               <span data-lang-block="ca" hidden>Inici de BCL Assessoria</span>
+              <span data-lang-block="en" hidden>BCL Assessoria Home</span>
             </a>
           </li>
           <li>
             <a href="/#servicios" class="underline-offset-4 hover:text-white hover:underline">
               <span data-lang-block="es">Servicios de asesoría integral</span>
               <span data-lang-block="ca" hidden>Serveis d'assessoria integral</span>
+              <span data-lang-block="en" hidden>Comprehensive advisory services</span>
             </a>
           </li>
           <li>
             <a href="/blog/" class="underline-offset-4 hover:text-white hover:underline">
               <span data-lang-block="es">Blog y guías empresariales</span>
               <span data-lang-block="ca" hidden>Blog i guies empresarials</span>
+              <span data-lang-block="en" hidden>Business blog and guides</span>
             </a>
           </li>
           <li>
             <a href="/contacto/" class="underline-offset-4 hover:text-white hover:underline">
               <span data-lang-block="es">Formulario y datos de contacto</span>
               <span data-lang-block="ca" hidden>Formulari i dades de contacte</span>
+              <span data-lang-block="en" hidden>Contact form and office details</span>
             </a>
           </li>
         </ul>
@@ -69,6 +84,7 @@ const currentYear = new Date().getFullYear();
         <h2 class="mb-4 font-serif text-base font-bold text-white">
           <span data-lang-block="es">Guías destacadas</span>
           <span data-lang-block="ca" hidden>Guies destacades</span>
+          <span data-lang-block="en" hidden>Featured guides</span>
         </h2>
         <ul class="space-y-2.5 text-sm text-slate-200">
           <li>
@@ -78,6 +94,7 @@ const currentYear = new Date().getFullYear();
             >
               <span data-lang-block="es">Consultoría financiera para pymes</span>
               <span data-lang-block="ca" hidden>Consultoria financera per a pimes</span>
+              <span data-lang-block="en" hidden>Financial consulting for SMEs</span>
             </a>
           </li>
           <li>
@@ -87,6 +104,7 @@ const currentYear = new Date().getFullYear();
             >
               <span data-lang-block="es">Asesoría contable para autónomos</span>
               <span data-lang-block="ca" hidden>Assessoria comptable per a autònoms</span>
+              <span data-lang-block="en" hidden>Accounting advisory for self-employed</span>
             </a>
           </li>
           <li>
@@ -96,6 +114,7 @@ const currentYear = new Date().getFullYear();
             >
               <span data-lang-block="es">Alta de autónomos online paso a paso</span>
               <span data-lang-block="ca" hidden>Alta d'autònoms en línia pas a pas</span>
+              <span data-lang-block="en" hidden>Online self-employed registration guide</span>
             </a>
           </li>
           <li>
@@ -105,6 +124,7 @@ const currentYear = new Date().getFullYear();
             >
               <span data-lang-block="es">Nóminas y seguros sociales para pymes</span>
               <span data-lang-block="ca" hidden>Nòmines i assegurances socials per a pimes</span>
+              <span data-lang-block="en" hidden>Payroll and Social Security for SMEs</span>
             </a>
           </li>
         </ul>
@@ -115,6 +135,7 @@ const currentYear = new Date().getFullYear();
         <h2 class="mb-4 font-serif text-base font-bold text-white">
           <span data-lang-block="es">Contacto y despacho</span>
           <span data-lang-block="ca" hidden>Contacte i despatx</span>
+          <span data-lang-block="en" hidden>Contact & Office</span>
         </h2>
         <address class="space-y-2 text-sm not-italic text-slate-200">
           <p>{site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province})</p>
@@ -134,21 +155,105 @@ const currentYear = new Date().getFullYear();
       </div>
     </div>
 
-    <div class="mt-10 flex flex-col gap-3 border-t border-slate-600 pt-6 text-xs text-slate-200 sm:flex-row sm:items-center sm:justify-between">
+    <!-- Publicidad obligatoria Kit Digital + Agente Digitalizador Mejora Kit Digital -->
+    <!-- [WP_EXPORT:KIT_DIGITAL_LOGOS] Puedes sustituir /images/kit-digital-banner.svg por la tira oficial descargada de Sede Electrónica de Red.es manteniendo el atributo alt. -->
+    <section
+      aria-labelledby="kit-digital-footer-heading"
+      class="mt-10 rounded-2xl border border-slate-600 bg-navy-900 p-5 sm:p-6"
+    >
+      <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+        <div class="space-y-1.5">
+          <h2 id="kit-digital-footer-heading" class="text-xs font-extrabold tracking-wider text-teal-100 uppercase">
+            <span data-lang-block="es">Programa Kit Digital · Financiación Europea NextGenerationEU</span>
+            <span data-lang-block="ca" hidden>Programa Kit Digital · Finançament Europeu NextGenerationEU</span>
+            <span data-lang-block="en" hidden>Kit Digital Program · European Union NextGenerationEU Funding</span>
+          </h2>
+          <p class="text-xs leading-relaxed text-slate-200" data-lang-block="es">
+            Proyecto financiado por la Unión Europea – NextGenerationEU en el marco del Plan de Recuperación, Transformación y Resiliencia, a través de Red.es, entidad adscrita al Ministerio para la Transformación Digital y de la Función Pública.
+          </p>
+          <p class="text-xs leading-relaxed text-slate-200" data-lang-block="ca" hidden>
+            Projecte finançat per la Unió Europea – NextGenerationEU en el marc del Pla de Recuperació, Transformació i Resiliència, a través de Red.es, entitat adscrita al Ministeri per a la Transformació Digital i de la Funció Pública.
+          </p>
+          <p class="text-xs leading-relaxed text-slate-200" data-lang-block="en" hidden>
+            Project funded by the European Union – NextGenerationEU under Spain's Recovery, Transformation and Resilience Plan through Red.es, Ministry for Digital Transformation and Public Service.
+          </p>
+        </div>
+
+        <div class="shrink-0 rounded-xl border border-teal-100/40 bg-navy-950 px-4 py-3 text-xs text-slate-200">
+          <p class="font-bold text-white">
+            <span data-lang-block="es">Digitalización y mejora web por:</span>
+            <span data-lang-block="ca" hidden>Digitalització i millora web per:</span>
+            <span data-lang-block="en" hidden>Digitalization & web improvement by:</span>
+          </p>
+          <a
+            href={site.kitDigital.partnerUrl}
+            target="_blank"
+            rel="noopener noreferrer"
+            class="mt-1 inline-flex items-center gap-1.5 text-sm font-extrabold text-teal-100 underline underline-offset-4 hover:text-white"
+          >
+            <span>{site.kitDigital.partnerName}</span>
+            <span class="sr-only" data-lang-block="es"> (se abre en una nueva pestaña)</span>
+            <span class="sr-only" data-lang-block="ca" hidden> (s'obre en una pestanya nova)</span>
+            <span class="sr-only" data-lang-block="en" hidden> (opens in a new tab)</span>
+            <span aria-hidden="true">↗</span>
+          </a>
+        </div>
+      </div>
+
+      <div class="mt-4">
+        <img
+          src={site.kitDigital.bannerImage}
+          alt={kdAltEs}
+          data-alt-es={kdAltEs}
+          data-alt-ca={kdAltCa}
+          data-alt-en={kdAltEn}
+          width="1120"
+          height="140"
+          loading="lazy"
+          class="h-auto w-full rounded-xl bg-white"
+        />
+      </div>
+    </section>
+
+    <!-- Bottom bar: copyright, legal pages & cookie settings trigger -->
+    <div class="mt-8 flex flex-col gap-4 border-t border-slate-600 pt-6 text-xs text-slate-200 lg:flex-row lg:items-center lg:justify-between">
       <p>
         © {currentYear} {site.legalName}.{' '}
         <span data-lang-block="es">Todos los derechos reservados.</span>
         <span data-lang-block="ca" hidden>Tots els drets reservats.</span>
+        <span data-lang-block="en" hidden>All rights reserved.</span>
       </p>
-      <nav aria-label="Enlaces legales del pie de página" class="flex flex-wrap gap-5">
-        <a href="/contacto/#aviso-legal" class="underline underline-offset-4 hover:text-white">
-          <span data-lang-block="es">Aviso legal (LSSI-CE)</span>
-          <span data-lang-block="ca" hidden>Avís legal (LSSI-CE)</span>
+
+      <nav aria-label="Enlaces legales, cookies y accesibilidad" class="flex flex-wrap items-center gap-x-5 gap-y-2">
+        <a href="/aviso-legal/" class="underline underline-offset-4 hover:text-white">
+          <span data-lang-block="es">Aviso legal</span>
+          <span data-lang-block="ca" hidden>Avís legal</span>
+          <span data-lang-block="en" hidden>Legal notice</span>
         </a>
-        <a href="/contacto/#politica-privacidad" class="underline underline-offset-4 hover:text-white">
-          <span data-lang-block="es">Política de privacidad (RGPD)</span>
-          <span data-lang-block="ca" hidden>Política de privacitat (RGPD)</span>
+        <a href="/politica-de-privacidad/" class="underline underline-offset-4 hover:text-white">
+          <span data-lang-block="es">Política de privacidad</span>
+          <span data-lang-block="ca" hidden>Política de privacitat</span>
+          <span data-lang-block="en" hidden>Privacy policy</span>
         </a>
+        <a href="/politica-de-cookies/" class="underline underline-offset-4 hover:text-white">
+          <span data-lang-block="es">Política de cookies</span>
+          <span data-lang-block="ca" hidden>Política de cookies</span>
+          <span data-lang-block="en" hidden>Cookie policy</span>
+        </a>
+        <a href="/declaracion-de-accesibilidad/" class="underline underline-offset-4 hover:text-white">
+          <span data-lang-block="es">Declaración de accesibilidad</span>
+          <span data-lang-block="ca" hidden>Declaració d'accessibilitat</span>
+          <span data-lang-block="en" hidden>Accessibility statement</span>
+        </a>
+        <button
+          type="button"
+          data-open-cookie-settings
+          class="cursor-pointer font-bold text-teal-100 underline underline-offset-4 hover:text-white"
+        >
+          <span data-lang-block="es">Configurar cookies</span>
+          <span data-lang-block="ca" hidden>Configurar cookies</span>
+          <span data-lang-block="en" hidden>Cookie settings</span>
+        </button>
       </nav>
     </div>
   </div>

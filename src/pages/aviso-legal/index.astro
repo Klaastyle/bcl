@@ -1,0 +1,116 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
+
+const breadcrumbs = [
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: 'Aviso legal', labelCa: 'Avís legal', labelEn: 'Legal notice' },
+];
+---
+
+<BaseLayout
+  title="Aviso legal (LSSI-CE) | BCL Assessorament i Gestió Integral, S.L.P."
+  description="Aviso legal e información identificativa conforme a la Ley 34/2002 (LSSI-CE) de BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P."
+  canonicalPath="/aviso-legal/"
+  breadcrumbs={breadcrumbs}
+>
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <header class="space-y-3 border-b border-border-subtle pb-6">
+      <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
+        <span data-lang-block="es">Información legal obligatoria · Ley 34/2002 (LSSI-CE)</span>
+        <span data-lang-block="ca" hidden>Informació legal obligatòria · Llei 34/2002 (LSSI-CE)</span>
+        <span data-lang-block="en" hidden>Mandatory legal information · Spanish Law 34/2002 (LSSI-CE)</span>
+      </p>
+      <h1 class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+        <span data-lang-block="es">Aviso legal</span>
+        <span data-lang-block="ca" hidden>Avís legal</span>
+        <span data-lang-block="en" hidden>Legal notice</span>
+      </h1>
+    </header>
+
+    <div class="article-prose mt-8">
+      <h2>
+        <span data-lang-block="es">1. Datos identificativos del titular</span>
+        <span data-lang-block="ca" hidden>1. Dades identificatives del titular</span>
+        <span data-lang-block="en" hidden>1. Corporate identification details</span>
+      </h2>
+      <p data-lang-block="es">
+        En cumplimiento del deber de información establecido en el artículo 10 de la Ley 34/2002, de 11 de julio, de Servicios de la Sociedad de la Información y de Comercio Electrónico (LSSI-CE), se facilitan los datos del titular del sitio web <strong>{site.canonicalUrl}</strong>:
+      </p>
+      <p data-lang-block="ca" hidden>
+        En compliment del deure d'informació establert a l'article 10 de la Llei 34/2002, d'11 de juliol, de Serveis de la Societat de la Informació i de Comerç Electrònic (LSSI-CE), es faciliten les dades del titular del lloc web <strong>{site.canonicalUrl}</strong>:
+      </p>
+      <p data-lang-block="en" hidden>
+        In accordance with Article 10 of Spanish Law 34/2002 on Information Society Services and Electronic Commerce (LSSI-CE), the owner of <strong>{site.canonicalUrl}</strong> is identified below:
+      </p>
+
+      <ul>
+        <li><strong>Razón social / Denominación:</strong> {site.legalName}</li>
+        <li><strong>NIF / CIF:</strong> {site.contact.nif}</li>
+        <li><strong>Domicilio social:</strong> {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}), {site.contact.country}</li>
+        <li><strong>Datos registrales:</strong> {site.contact.registry}</li>
+        <li><strong>Teléfono:</strong> <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a></li>
+        <li><strong>Correo electrónico:</strong> <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> · <a href={`mailto:${site.contact.supportEmail}`}>{site.contact.supportEmail}</a></li>
+      </ul>
+
+      <h2>
+        <span data-lang-block="es">2. Objeto y condiciones de uso</span>
+        <span data-lang-block="ca" hidden>2. Objecte i condicions d'ús</span>
+        <span data-lang-block="en" hidden>2. Purpose and terms of use</span>
+      </h2>
+      <p data-lang-block="es">
+        El presente sitio web tiene por objeto informar sobre los servicios profesionales de asesoría fiscal, contable, laboral y mercantil ofrecidos por {site.legalName} a empresas, autónomos y particulares. El acceso y navegación atribuyen la condición de usuario y suponen la aceptación de las presentes condiciones.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Aquest lloc web té per objecte informar sobre els serveis professionals d'assessoria fiscal, comptable, laboral i mercantil oferts per {site.legalName} a empreses, autònoms i particulars. L'accés i la navegació atribueixen la condició d'usuari i suposen l'acceptació d'aquestes condicions.
+      </p>
+      <p data-lang-block="en" hidden>
+        This website provides information about the tax, accounting, labor, and corporate advisory services offered by {site.legalName} to businesses, self-employed professionals, and individuals. Accessing and browsing this site implies acceptance of these terms.
+      </p>
+
+      <h2>
+        <span data-lang-block="es">3. Propiedad intelectual e industrial</span>
+        <span data-lang-block="ca" hidden>3. Propietat intel·lectual i industrial</span>
+        <span data-lang-block="en" hidden>3. Intellectual and industrial property</span>
+      </h2>
+      <p data-lang-block="es">
+        Todos los contenidos, textos, diseños, gráficos, logotipos y estructura del sitio web son titularidad de {site.legalName} o disponen de licencia legítima de uso. Queda prohibida su reproducción, distribución o transformación sin autorización expresa, salvo los logotipos institucionales del programa Kit Digital / NextGenerationEU, que pertenecen a sus respectivos organismos públicos.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Tots els continguts, textos, dissenys, gràfics, logotips i estructura del lloc web són titularitat de {site.legalName} o disposen de llicència legítima d'ús. Queda prohibida la seva reproducció, distribució o transformació sense autorització expressa.
+      </p>
+      <p data-lang-block="en" hidden>
+        All content, text, graphics, logos, and site architecture are owned by {site.legalName} or used under valid license. Reproduction, distribution, or modification without prior authorization is prohibited.
+      </p>
+
+      <h2>
+        <span data-lang-block="es">4. Responsabilidad y legislación aplicable</span>
+        <span data-lang-block="ca" hidden>4. Responsabilitat i legislació aplicable</span>
+        <span data-lang-block="en" hidden>4. Liability and governing law</span>
+      </h2>
+      <p data-lang-block="es">
+        Los artículos publicados en el blog tienen carácter meramente informativo y no sustituyen el asesoramiento profesional individualizado. La relación entre {site.legalName} y los usuarios se rige por la normativa española vigente, sometiéndose a los juzgados y tribunales competentes de la provincia de Barcelona.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Els articles publicats al blog tenen caràcter merament informatiu i no substitueixen l'assessorament professional individualitzat. La relació es regeix per la normativa espanyola vigent i pels jutjats i tribunals competents de la província de Barcelona.
+      </p>
+      <p data-lang-block="en" hidden>
+        Articles published on our blog are for general informational purposes only and do not constitute individualized legal or tax advice. This notice is governed by Spanish law under the jurisdiction of the courts of Barcelona.
+      </p>
+
+      <p>
+        <a href="/politica-de-privacidad/">
+          <span data-lang-block="es">Consultar la Política de privacidad</span>
+          <span data-lang-block="ca" hidden>Consultar la Política de privacitat</span>
+          <span data-lang-block="en" hidden>Read our Privacy Policy</span>
+        </a>
+        {' · '}
+        <a href="/politica-de-cookies/">
+          <span data-lang-block="es">Consultar la Política de cookies</span>
+          <span data-lang-block="ca" hidden>Consultar la Política de cookies</span>
+          <span data-lang-block="en" hidden>Read our Cookie Policy</span>
+        </a>
+      </p>
+    </div>
+  </article>
+</BaseLayout>

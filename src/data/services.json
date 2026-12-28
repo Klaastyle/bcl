@@ -1,14 +1,17 @@
 {
-  "_wp_export_notes": "[WP_EXPORT:HOME_SERVICES] Sustituye o amplía los textos de cada área con los bloques definitivos exportados de Elementor tras la limpieza del hosting.",
+  "_wp_export_notes": "[WP_EXPORT:HOME_SERVICES] Áreas principales de asesoramiento integral de BCL Assessoria en español, catalán e inglés.",
   "services": [
     {
       "id": "fiscal",
       "badgeEs": "Área Fiscal",
       "badgeCa": "Àrea Fiscal",
+      "badgeEn": "Tax Advisory",
       "titleEs": "Asesoría Fiscal y Planificación Tributaria",
       "titleCa": "Assessoria Fiscal i Planificació Tributària",
+      "titleEn": "Tax Advisory and Tax Planning",
       "descriptionEs": "Gestión integral de obligaciones fiscales para sociedades y autónomos: IVA, IRPF, Impuesto sobre Sociedades, declaraciones informativas y planificación preventiva ante inspecciones.",
       "descriptionCa": "Gestió integral d'obligacions fiscals per a societats i autònoms: IVA, IRPF, Impost sobre Societats, declaracions informatives i planificació preventiva davant inspeccions.",
+      "descriptionEn": "Comprehensive tax compliance for companies and self-employed professionals: VAT, Personal Income Tax, Corporate Tax, informative filings, and proactive tax planning.",
       "highlightsEs": [
         "Liquidaciones trimestrales y resúmenes anuales (AEAT)",
         "Optimización fiscal dentro del marco normativo vigente",
@@ -19,18 +22,27 @@
         "Optimització fiscal dins del marc normatiu vigent",
         "Representació i atenció de requeriments tributaris"
       ],
+      "highlightsEn": [
+        "Quarterly tax filings and annual summaries before the Spanish Tax Agency (AEAT)",
+        "Lawful tax optimization tailored to your business structure",
+        "Representation and response to tax authority inquiries"
+      ],
       "relatedUrl": "/alta-de-autonomos-online-paso-a-paso-con-seguridad/",
       "relatedLinkTextEs": "Consultar guía de alta de autónomos online",
-      "relatedLinkTextCa": "Consultar guia d'alta d'autònoms en línia"
+      "relatedLinkTextCa": "Consultar guia d'alta d'autònoms en línia",
+      "relatedLinkTextEn": "Read online self-employed registration guide"
     },
     {
       "id": "contable",
       "badgeEs": "Área Contable y Financiera",
       "badgeCa": "Àrea Comptable i Financera",
+      "badgeEn": "Accounting & Finance",
       "titleEs": "Asesoría Contable y Consultoría Financiera",
       "titleCa": "Assessoria Comptable i Consultoria Financera",
+      "titleEn": "Accounting Advisory and Financial Consulting",
       "descriptionEs": "Contabilidad rigurosa adaptada al Plan General Contable, cierres periódicos, cuentas anuales y análisis económico-financiero para tomar decisiones con visibilidad real.",
       "descriptionCa": "Comptabilitat rigorosa adaptada al Pla General Comptable, tancaments periòdics, comptes anuals i anàlisi economicofinancera per prendre decisions amb visibilitat real.",
+      "descriptionEn": "Accurate bookkeeping aligned with Spanish GAAP, periodic closings, annual accounts, and financial consulting to support clear management decisions.",
       "highlightsEs": [
         "Libros oficiales, balances de situación y cuentas de resultados",
         "Control de tesorería, márgenes y punto de equilibrio",
@@ -41,18 +53,27 @@
         "Control de tresoreria, marges i punt d'equilibri",
         "Dipòsit de comptes anuals i legalització de llibres"
       ],
+      "highlightsEn": [
+        "Official accounting ledgers, balance sheets, and profit & loss statements",
+        "Cash flow forecasting, margin analysis, and break-even tracking",
+        "Filing of annual accounts and statutory book legalization"
+      ],
       "relatedUrl": "/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/",
       "relatedLinkTextEs": "Explorar consultoría financiera para pymes",
-      "relatedLinkTextCa": "Explorar consultoria financera per a pimes"
+      "relatedLinkTextCa": "Explorar consultoria financera per a pimes",
+      "relatedLinkTextEn": "Explore financial consulting for SMEs"
     },
     {
       "id": "laboral",
       "badgeEs": "Área Laboral",
       "badgeCa": "Àrea Laboral",
+      "badgeEn": "Labor & Payroll",
       "titleEs": "Asesoría Laboral, Nóminas y Seguros Sociales",
       "titleCa": "Assessoria Laboral, Nòmines i Assegurances Socials",
+      "titleEn": "Labor Advisory, Payroll and Social Security",
       "descriptionEs": "Administración completa de personal: confección mensual de nóminas, contratación, Sistema RED, cotizaciones a la Seguridad Social, convenios colectivos y gestión de bajas.",
       "descriptionCa": "Administració completa de personal: confecció mensual de nòmines, contractació, Sistema RED, cotitzacions a la Seguretat Social, convenis col·lectius i gestió de baixes.",
+      "descriptionEn": "End-to-end workforce administration: monthly payroll processing, employment contracts, Sistema RED, Social Security contributions, collective agreements, and sick leave management.",
       "highlightsEs": [
         "Elaboración puntual de nóminas, finiquitos y modelos 111/190",
         "Altas, bajas y variaciones de trabajadores en Seguridad Social",
@@ -63,18 +84,27 @@
         "Altes, baixes i variacions de treballadors a la Seguretat Social",
         "Assessorament en contractació, bonificacions i normativa laboral"
       ],
+      "highlightsEn": [
+        "Accurate monthly payslips, final settlements, and tax forms 111/190",
+        "Employee onboarding, offboarding, and Social Security updates",
+        "Guidance on hiring incentives and Spanish labor regulations"
+      ],
       "relatedUrl": "/servicios-de-nominas-y-seguros-sociales-para-pymes/",
       "relatedLinkTextEs": "Ver servicio de nóminas y seguros sociales",
-      "relatedLinkTextCa": "Veure servei de nòmines i assegurances socials"
+      "relatedLinkTextCa": "Veure servei de nòmines i assegurances socials",
+      "relatedLinkTextEn": "View payroll and social security services"
     },
     {
       "id": "mercantil",
       "badgeEs": "Área Mercantil",
       "badgeCa": "Àrea Mercantil",
+      "badgeEn": "Corporate Law",
       "titleEs": "Asesoramiento Mercantil y Societario",
       "titleCa": "Assessorament Mercantil i Societari",
+      "titleEn": "Corporate and Commercial Advisory",
       "descriptionEs": "Acompañamiento jurídico-societario en todo el ciclo de vida de la empresa: constitución de sociedades, pactos de socios, modificaciones estatutarias y trámites ante el Registro Mercantil.",
       "descriptionCa": "Acompanyament juridicosocietari en tot el cicle de vida de l'empresa: constitució de societats, pactes de socis, modificacions estatutàries i tràmits davant el Registre Mercantil.",
+      "descriptionEn": "Corporate legal support across the full company lifecycle: company incorporation, shareholder agreements, bylaw amendments, and Commercial Registry filings.",
       "highlightsEs": [
         "Constitución de S.L., S.L.P. y transformaciones societarias",
         "Redacción de actas, ampliaciones de capital y cambios de órgano",
@@ -85,9 +115,15 @@
         "Redacció d'actes, ampliacions de capital i canvis d'òrgan",
         "Coordinació amb notaries i Registre Mercantil"
       ],
+      "highlightsEn": [
+        "Formation of S.L. / S.L.P. entities and corporate restructurings",
+        "Corporate minutes, capital increases, and board governance changes",
+        "Full coordination with notaries and the Commercial Registry"
+      ],
       "relatedUrl": "/contacto/",
       "relatedLinkTextEs": "Solicitar consulta de asesoramiento mercantil",
-      "relatedLinkTextCa": "Sol·licitar consulta d'assessorament mercantil"
+      "relatedLinkTextCa": "Sol·licitar consulta d'assessorament mercantil",
+      "relatedLinkTextEn": "Request corporate law consultation"
     }
   ]
 }

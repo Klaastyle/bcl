@@ -1,0 +1,65 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1120 140" width="1120" height="140" role="img" aria-labelledby="kd-banner-title kd-banner-desc">
+  <title id="kd-banner-title">Financiado por la Unión Europea - NextGenerationEU · Plan de Recuperación, Transformación y Resiliencia · Gobierno de España · Red.es · Kit Digital</title>
+  <desc id="kd-banner-desc">Tira institucional obligatoria del programa Kit Digital con el emblema de la Unión Europea NextGenerationEU, Ministerio para la Transformación Digital y de la Función Pública, Plan de Recuperación, Transformación y Resiliencia y Red.es.</desc>
+
+  <rect width="1120" height="140" rx="12" fill="#FFFFFF" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 1. EU Emblem + Financiado por la Unión Europea NextGenerationEU -->
+  <g transform="translate(24, 30)">
+    <rect x="0" y="6" width="102" height="68" rx="3" fill="#003399"/>
+    <!-- 12 stars circle centered at (51, 40), radius 22 -->
+    <g fill="#FFCC00" transform="translate(51, 40)">
+      <circle cx="0" cy="-22" r="2.6"/>
+      <circle cx="11" cy="-19.05" r="2.6"/>
+      <circle cx="19.05" cy="-11" r="2.6"/>
+      <circle cx="22" cy="0" r="2.6"/>
+      <circle cx="19.05" cy="11" r="2.6"/>
+      <circle cx="11" cy="19.05" r="2.6"/>
+      <circle cx="0" cy="22" r="2.6"/>
+      <circle cx="-11" cy="19.05" r="2.6"/>
+      <circle cx="-19.05" cy="11" r="2.6"/>
+      <circle cx="-22" cy="0" r="2.6"/>
+      <circle cx="-19.05" cy="-11" r="2.6"/>
+      <circle cx="-11" cy="-19.05" r="2.6"/>
+    </g>
+    <text x="116" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#003399">Financiado por</text>
+    <text x="116" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="700" fill="#003399">la Unión Europea</text>
+    <text x="116" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="14" font-weight="800" fill="#0F2942">NextGenerationEU</text>
+  </g>
+
+  <line x1="292" y1="26" x2="292" y2="114" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 2. Gobierno de España / Ministerio -->
+  <g transform="translate(314, 28)">
+    <rect x="0" y="10" width="8" height="64" rx="2" fill="#AA151B"/>
+    <rect x="0" y="28" width="8" height="28" fill="#F1BF00"/>
+    <text x="20" y="28" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="800" fill="#0F2942" letter-spacing="0.4">GOBIERNO DE ESPAÑA</text>
+    <text x="20" y="48" font-family="Segoe UI, Arial, sans-serif" font-size="11.5" font-weight="700" fill="#334155">MINISTERIO</text>
+    <text x="20" y="63" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">PARA LA TRANSFORMACIÓN DIGITAL</text>
+    <text x="20" y="77" font-family="Segoe UI, Arial, sans-serif" font-size="11" font-weight="600" fill="#334155">Y DE LA FUNCIÓN PÚBLICA</text>
+  </g>
+
+  <line x1="590" y1="26" x2="590" y2="114" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 3. Plan de Recuperación, Transformación y Resiliencia -->
+  <g transform="translate(612, 30)">
+    <circle cx="24" cy="40" r="22" fill="none" stroke="#003399" stroke-width="5"/>
+    <path d="M24 18 A22 22 0 0 1 46 40" fill="none" stroke="#E11D48" stroke-width="5"/>
+    <path d="M46 40 A22 22 0 0 1 24 62" fill="none" stroke="#D97706" stroke-width="5"/>
+    <path d="M24 62 A22 22 0 0 1 2 40" fill="none" stroke="#0B6E5B" stroke-width="5"/>
+    <text x="60" y="29" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F2942">Plan de Recuperación,</text>
+    <text x="60" y="49" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F2942">Transformación</text>
+    <text x="60" y="69" font-family="Segoe UI, Arial, sans-serif" font-size="13.5" font-weight="800" fill="#0F2942">y Resiliencia</text>
+  </g>
+
+  <line x1="852" y1="26" x2="852" y2="114" stroke="#CBD5E1" stroke-width="1.5"/>
+
+  <!-- 4. Red.es + Kit Digital / Acelera pyme -->
+  <g transform="translate(874, 28)">
+    <rect x="0" y="10" width="96" height="36" rx="6" fill="#0F2942"/>
+    <text x="48" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="19" font-weight="800" fill="#FFFFFF">Red.es</text>
+    <rect x="108" y="10" width="114" height="36" rx="6" fill="#0B6E5B"/>
+    <text x="165" y="34" text-anchor="middle" font-family="Segoe UI, Arial, sans-serif" font-size="16" font-weight="800" fill="#FFFFFF">KIT DIGITAL</text>
+    <text x="0" y="72" font-family="Segoe UI, Arial, sans-serif" font-size="12" font-weight="700" fill="#334155">Acelera pyme · Programa Kit Digital</text>
+  </g>
+</svg>

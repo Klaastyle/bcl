@@ -2,11 +2,14 @@
 slug: "servicios-de-nominas-y-seguros-sociales-para-pymes"
 title: "Servicios de nóminas y seguros sociales para pymes"
 titleCa: "Serveis de nòmines i assegurances socials per a pimes"
+titleEn: "Payroll and Social Security Services for SMEs"
 seoTitle: "Servicios de nóminas y seguros sociales para pymes | BCL Assessoria"
 description: "Externaliza la gestión de nóminas, contratos, seguros sociales (RLC/RNT) y Sistema RED para tu pyme con el equipo laboral de BCL Assessorament i Gestió Integral."
 descriptionCa: "Externalitza la gestió de nòmines, contractes, assegurances socials (RLC/RNT) i Sistema RED per a la teva pime amb l'equip laboral de BCL Assessorament i Gestió Integral."
+descriptionEn: "Outsource monthly payroll, employment contracts, Social Security filings (RLC/RNT), and Sistema RED compliance for your SME with BCL Assessorament i Gestió Integral."
 category: "Laboral"
 categoryCa: "Laboral"
+categoryEn: "Payroll & HR"
 categorySlug: "laboral"
 publishedAt: "2026-03-04"
 updatedAt: "2026-03-22"
@@ -14,11 +17,16 @@ readingMinutes: 5
 image: "/images/nominas-seguros-sociales.svg"
 imageAlt: "Resumen de los servicios laborales para pymes: ciclo mensual de cálculo de nóminas e IRPF, y gestión de seguros sociales RLC, RNT y Sistema RED"
 imageAltCa: "Resum dels serveis laborals per a pimes: cicle mensual de càlcul de nòmines i IRPF, i gestió d'assegurances socials RLC, RNT i Sistema RED"
+imageAltEn: "Overview of SME labor services: monthly payroll and IRPF calculation cycle, plus RLC/RNT Social Security and Sistema RED filings"
 wpExportSection: "WP_EXPORT:ARTICLE_NOMINAS_SEGUROS_SOCIALES"
 summaryCa:
   - "El càlcul mensual de nòmines requereix actualització constant dels convenis col·lectius, taules salarials i tipus de retenció d'IRPF."
   - "Gestionem altes, baixes, variacions de contracte, comunicats d'IT i liquidacions de Seguretat Social (RLC/RNT) mitjançant SILTRA i Sistema RED."
   - "Garantim puntualitat, confidencialitat i suport laboral continu per evitar recàrrecs i sancions."
+summaryEn:
+  - "Accurate monthly payroll requires constant tracking of collective bargaining agreements, salary tables, and IRPF withholding rates."
+  - "We handle onboarding, offboarding, contract changes, sick leaves, and Social Security settlements (RLC/RNT) via SILTRA and Sistema RED."
+  - "We guarantee punctual delivery, confidentiality, and continuous labor compliance to prevent surcharges and fines."
 keyTakeawaysEs:
   - "Confección mensual de nóminas conforme al convenio colectivo aplicable y cálculo exacto de IRPF."
   - "Envío y confirmación de seguros sociales (RLC y RNT) vía SILTRA y gestión integral en Sistema RED."
@@ -27,6 +35,10 @@ keyTakeawaysCa:
   - "Confecció mensual de nòmines conforme al conveni col·lectiu aplicable i càlcul exacte d'IRPF."
   - "Enviament i confirmació d'assegurances socials (RLC i RNT) via SILTRA i gestió integral a Sistema RED."
   - "Control d'incidències: contractacions, baixes mèdiques (IT), vacances, quitançes i models 111/190."
+keyTakeawaysEn:
+  - "Monthly payroll calculation aligned with the applicable collective agreement and exact IRPF withholding."
+  - "Submission and reconciliation of Social Security filings (RLC and RNT) via SILTRA and Sistema RED."
+  - "Full HR administration: contracts, sick leave (IT), vacation, settlements, and tax forms 111/190."
 ---
 
 <!-- [WP_EXPORT:ARTICLE_NOMINAS_SEGUROS_SOCIALES] Pegar aquí el contenido definitivo exportado desde WordPress/Elementor para /servicios-de-nominas-y-seguros-sociales-para-pymes/ tras auditar el backup limpio. Mantener solo H2 y H3. -->

@@ -17,10 +17,10 @@ const relatedArticles = allArticles
   .filter((item) => item.data.slug !== article.data.slug)
   .slice(0, 3);
 
+// Exact breadcrumb structure matching Excel 03.Muestra (Inicio > [Título])
 const breadcrumbs = [
-  { labelEs: 'Inicio', labelCa: 'Inici', href: '/' },
-  { labelEs: 'Blog y Guías', labelCa: 'Blog i Guies', href: '/blog/' },
-  { labelEs: article.data.title, labelCa: article.data.titleCa },
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: article.data.title, labelCa: article.data.titleCa, labelEn: article.data.titleEn },
 ];
 ---
 
@@ -38,27 +38,30 @@ const breadcrumbs = [
   }}
 >
   <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
-    <!-- [${article.data.wpExportSection}] Cabecera y cuerpo de artículo replicado con ruta exacta limpia. -->
     <header class="space-y-5">
       <div class="flex flex-wrap items-center gap-3 text-sm font-semibold text-ink-600">
         <span class="rounded-md bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800 uppercase">
           <span data-lang-block="es">{article.data.category}</span>
           <span data-lang-block="ca" hidden>{article.data.categoryCa}</span>
+          <span data-lang-block="en" hidden>{article.data.categoryEn}</span>
         </span>
         <time datetime={article.data.publishedAt}>
           <span data-lang-block="es">Publicado: {article.data.publishedAt}</span>
           <span data-lang-block="ca" hidden>Publicat: {article.data.publishedAt}</span>
+          <span data-lang-block="en" hidden>Published: {article.data.publishedAt}</span>
         </time>
         <span aria-hidden="true">·</span>
         <span>
           <span data-lang-block="es">Lectura: {article.data.readingMinutes} min</span>
           <span data-lang-block="ca" hidden>Lectura: {article.data.readingMinutes} min</span>
+          <span data-lang-block="en" hidden>Reading time: {article.data.readingMinutes} min</span>
         </span>
       </div>
 
       <h1 class="font-serif text-3xl font-bold leading-tight text-navy-900 sm:text-4xl">
         <span data-lang-block="es">{article.data.title}</span>
         <span data-lang-block="ca" hidden>{article.data.titleCa}</span>
+        <span data-lang-block="en" hidden>{article.data.titleEn}</span>
       </h1>
 
       <p class="text-lg leading-relaxed text-ink-700" data-lang-block="es">
@@ -67,6 +70,9 @@ const breadcrumbs = [
       <p class="text-lg leading-relaxed text-ink-700" data-lang-block="ca" hidden>
         {article.data.descriptionCa}
       </p>
+      <p class="text-lg leading-relaxed text-ink-700" data-lang-block="en" hidden>
+        {article.data.descriptionEn}
+      </p>
 
       <figure class="pt-2">
         <img
@@ -74,6 +80,7 @@ const breadcrumbs = [
           alt={article.data.imageAlt}
           data-alt-es={article.data.imageAlt}
           data-alt-ca={article.data.imageAltCa}
+          data-alt-en={article.data.imageAltEn}
           width="800"
           height="420"
           class="w-full rounded-2xl border border-border-subtle shadow-sm"
@@ -81,6 +88,7 @@ const breadcrumbs = [
         <figcaption class="mt-2.5 text-xs text-ink-600">
           <span data-lang-block="es">Infografía resumen de BCL Assessoria — Área de {article.data.category}.</span>
           <span data-lang-block="ca" hidden>Infografia resum de BCL Assessoria — Àrea de {article.data.categoryCa}.</span>
+          <span data-lang-block="en" hidden>Summary infographic by BCL Assessoria — {article.data.categoryEn} practice area.</span>
         </figcaption>
       </figure>
     </header>
@@ -90,6 +98,7 @@ const breadcrumbs = [
       <h2 id="puntos-clave-heading" class="font-serif text-xl font-bold text-navy-900">
         <span data-lang-block="es">Puntos clave de esta guía</span>
         <span data-lang-block="ca" hidden>Punts clau d'aquesta guia</span>
+        <span data-lang-block="en" hidden>Key takeaways of this guide</span>
       </h2>
       <ul class="mt-4 space-y-2.5 text-sm text-ink-700" data-lang-block="es">
         {article.data.keyTakeawaysEs.map((point) => (
@@ -107,9 +116,17 @@ const breadcrumbs = [
           </li>
         ))}
       </ul>
+      <ul class="mt-4 space-y-2.5 text-sm text-ink-700" data-lang-block="en" hidden>
+        {article.data.keyTakeawaysEn.map((point) => (
+          <li class="flex items-start gap-2.5">
+            <span aria-hidden="true" class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-teal-700"></span>
+            <span>{point}</span>
+          </li>
+        ))}
+      </ul>
     </section>
 
-    <!-- Catalan executive summary shown when user toggles to CA -->
+    <!-- Catalan executive summary -->
     <section
       aria-labelledby="resum-ca-heading"
       data-lang-block="ca"
@@ -125,7 +142,27 @@ const breadcrumbs = [
         ))}
       </ul>
       <p class="mt-3 text-xs text-ink-600">
-        A continuació pots consultar el desenvolupament tècnic complet en castellà (pendent de traducció íntegra opcional al marcador <code>{article.data.wpExportSection}</code>).
+        A continuació pots consultar el desenvolupament tècnic detallat de la guia.
+      </p>
+    </section>
+
+    <!-- English executive summary -->
+    <section
+      aria-labelledby="summary-en-heading"
+      data-lang-block="en"
+      hidden
+      class="mt-8 rounded-xl border-l-4 border-teal-700 bg-teal-50 p-6"
+    >
+      <h2 id="summary-en-heading" class="font-serif text-xl font-bold text-navy-900">
+        Executive summary in English
+      </h2>
+      <ul class="mt-3 list-disc space-y-2 pl-5 text-sm text-ink-700">
+        {article.data.summaryEn.map((line) => (
+          <li>{line}</li>
+        ))}
+      </ul>
+      <p class="mt-3 text-xs text-ink-600">
+        Below you can read the full Spanish technical reference guide or contact our bilingual advisors for assistance in English.
       </p>
     </section>
 
@@ -139,12 +176,16 @@ const breadcrumbs = [
       <h2 id="article-cta-heading" class="font-serif text-2xl font-bold text-white">
         <span data-lang-block="es">¿Necesitas apoyo profesional en esta área?</span>
         <span data-lang-block="ca" hidden>Necessites suport professional en aquesta àrea?</span>
+        <span data-lang-block="en" hidden>Need professional advisory in this area?</span>
       </h2>
       <p class="mt-2 text-sm leading-relaxed text-slate-200" data-lang-block="es">
         Nuestro equipo de economistas y asesores laborales analiza tu caso concreto y te ofrece una solución práctica sin compromiso.
       </p>
       <p class="mt-2 text-sm leading-relaxed text-slate-200" data-lang-block="ca" hidden>
         El nostre equip d'economistes i assessors laborals analitza el teu cas concret i t'ofereix una solució pràctica sense compromís.
+      </p>
+      <p class="mt-2 text-sm leading-relaxed text-slate-200" data-lang-block="en" hidden>
+        Our team of economists and labor advisors reviews your specific case and provides a practical, no-obligation proposal.
       </p>
       <div class="mt-5 flex flex-wrap gap-4">
         <a
@@ -153,6 +194,7 @@ const breadcrumbs = [
         >
           <span data-lang-block="es">Solicitar valoración con BCL Assessoria</span>
           <span data-lang-block="ca" hidden>Sol·licitar valoració amb BCL Assessoria</span>
+          <span data-lang-block="en" hidden>Request assessment from BCL Assessoria</span>
         </a>
         <a
           href="/blog/"
@@ -160,6 +202,7 @@ const breadcrumbs = [
         >
           <span data-lang-block="es">Volver al listado del blog</span>
           <span data-lang-block="ca" hidden>Tornar al llistat del blog</span>
+          <span data-lang-block="en" hidden>Back to all blog guides</span>
         </a>
       </div>
     </section>
@@ -169,6 +212,7 @@ const breadcrumbs = [
       <h2 id="related-heading" class="font-serif text-2xl font-bold text-navy-900">
         <span data-lang-block="es">Otras guías relacionadas de BCL Assessoria</span>
         <span data-lang-block="ca" hidden>Altres guies relacionades de BCL Assessoria</span>
+        <span data-lang-block="en" hidden>Related guides from BCL Assessoria</span>
       </h2>
       <div class="mt-6 grid gap-5 sm:grid-cols-3">
         {relatedArticles.map((related) => (
@@ -177,10 +221,12 @@ const breadcrumbs = [
               <span class="inline-block rounded bg-navy-100 px-2 py-0.5 text-xs font-bold text-navy-900">
                 <span data-lang-block="es">{related.data.category}</span>
                 <span data-lang-block="ca" hidden>{related.data.categoryCa}</span>
+                <span data-lang-block="en" hidden>{related.data.categoryEn}</span>
               </span>
               <h3 class="mt-3 font-serif text-base font-bold text-navy-900">
                 <span data-lang-block="es">{related.data.title}</span>
                 <span data-lang-block="ca" hidden>{related.data.titleCa}</span>
+                <span data-lang-block="en" hidden>{related.data.titleEn}</span>
               </h3>
             </div>
             <div class="mt-4 border-t border-border-subtle pt-3">
@@ -190,6 +236,7 @@ const breadcrumbs = [
               >
                 <span data-lang-block="es">Leer guía: {related.data.title}</span>
                 <span data-lang-block="ca" hidden>Llegir guia: {related.data.titleCa}</span>
+                <span data-lang-block="en" hidden>Read guide: {related.data.titleEn}</span>
               </a>
             </div>
           </div>

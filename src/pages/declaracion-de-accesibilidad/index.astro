@@ -1,0 +1,87 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+import site from '../../data/site.json';
+
+const breadcrumbs = [
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  {
+    labelEs: 'Declaración de accesibilidad',
+    labelCa: "Declaració d'accessibilitat",
+    labelEn: 'Accessibility statement',
+  },
+];
+---
+
+<BaseLayout
+  title="Declaración de accesibilidad (UNE-EN 301 549) | BCL Assessoria"
+  description="Declaración de accesibilidad web de BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P. conforme a las pautas WCAG 2.1 Nivel AA y la norma UNE-EN 301 549:2022."
+  canonicalPath="/declaracion-de-accesibilidad/"
+  breadcrumbs={breadcrumbs}
+>
+  <article class="mx-auto max-w-4xl px-4 py-12 sm:px-6 lg:px-8">
+    <header class="space-y-3 border-b border-border-subtle pb-6">
+      <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
+        <span data-lang-block="es">WCAG 2.1 Nivel AA · UNE-EN 301 549:2022 · RD 1112/2018</span>
+        <span data-lang-block="ca" hidden>WCAG 2.1 Nivell AA · UNE-EN 301 549:2022 · RD 1112/2018</span>
+        <span data-lang-block="en" hidden>WCAG 2.1 Level AA · EN 301 549:2022 · RD 1112/2018</span>
+      </p>
+      <h1 class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+        <span data-lang-block="es">Declaración de accesibilidad</span>
+        <span data-lang-block="ca" hidden>Declaració d'accessibilitat</span>
+        <span data-lang-block="en" hidden>Accessibility statement</span>
+      </h1>
+    </header>
+
+    <div class="article-prose mt-8">
+      <p data-lang-block="es">
+        <strong>{site.legalName}</strong> se compromete a hacer accesible su sitio web <strong>{site.canonicalUrl}</strong> de conformidad con las Pautas de Accesibilidad para el Contenido Web (<strong>WCAG 2.1 Nivel AA</strong>) y los requisitos de la norma europea <strong>UNE-EN 301 549:2022</strong> (en el marco del Programa Kit Digital — expediente {site.kitDigital.expediente}).
+      </p>
+      <p data-lang-block="ca" hidden>
+        <strong>{site.legalName}</strong> es compromet a fer accessible el seu lloc web <strong>{site.canonicalUrl}</strong> de conformitat amb les pautes <strong>WCAG 2.1 Nivell AA</strong> i la norma europea <strong>UNE-EN 301 549:2022</strong> (Programa Kit Digital — expedient {site.kitDigital.expediente}).
+      </p>
+      <p data-lang-block="en" hidden>
+        <strong>{site.legalName}</strong> is committed to making <strong>{site.canonicalUrl}</strong> accessible in compliance with <strong>WCAG 2.1 Level AA</strong> and European Standard <strong>EN 301 549:2022</strong> (Kit Digital Program — reference {site.kitDigital.expediente}).
+      </p>
+
+      <h2>
+        <span data-lang-block="es">1. Situación de cumplimiento</span>
+        <span data-lang-block="ca" hidden>1. Situació de compliment</span>
+        <span data-lang-block="en" hidden>1. Compliance status</span>
+      </h2>
+      <p data-lang-block="es">
+        Este sitio web es <strong>plenamente conforme</strong> con los requisitos de accesibilidad de WCAG 2.1 Nivel AA / UNE-EN 301 549:2022, incluyendo contraste de color superior a 4.5:1 en textos y 3:1 en controles y foco, alternativas textuales en contenido no textual, propósito descriptivo en todos los enlaces, jerarquía estricta de encabezados, landmarks semánticos y formularios accesibles con etiquetas explícitas.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Aquest lloc web és <strong>plenament conforme</strong> amb els requisits d'accessibilitat de WCAG 2.1 Nivell AA / UNE-EN 301 549:2022, incloent-hi contrast superior a 4.5:1, alternatives textuals, enllaços descriptius, jerarquia estricta d'encapçalaments i formularis accessibles.
+      </p>
+      <p data-lang-block="en" hidden>
+        This website is <strong>fully compliant</strong> with WCAG 2.1 Level AA / EN 301 549:2022, featuring text contrast above 4.5:1, non-text control and focus contrast above 3:1, descriptive alt text, clear link purposes, strict heading hierarchy, semantic landmarks, and explicitly labeled forms.
+      </p>
+
+      <h2>
+        <span data-lang-block="es">2. Preparación de esta declaración</span>
+        <span data-lang-block="ca" hidden>2. Preparació d'aquesta declaració</span>
+        <span data-lang-block="en" hidden>2. Preparation of this statement</span>
+      </h2>
+      <ul>
+        <li><strong>Método de evaluación:</strong> Revisión automatizada de código y autoevaluación en profundidad sobre la muestra de URLs con soporte técnico de {site.kitDigital.partnerName}.</li>
+        <li><strong>Última revisión:</strong> Diciembre de 2026.</li>
+      </ul>
+
+      <h2>
+        <span data-lang-block="es">3. Comunicación de barreras y contacto de accesibilidad</span>
+        <span data-lang-block="ca" hidden>3. Comunicació de barreres i contacte d'accessibilitat</span>
+        <span data-lang-block="en" hidden>3. Feedback and accessibility contact</span>
+      </h2>
+      <p data-lang-block="es">
+        Si encuentras cualquier dificultad de acceso o deseas proponer mejoras de accesibilidad, puedes contactar con nosotros mediante el <a href="/contacto/">formulario de contacto de BCL Assessoria</a>, escribiendo a <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> (o <a href={`mailto:${site.contact.supportEmail}`}>{site.contact.supportEmail}</a>) o llamando al <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a>.
+      </p>
+      <p data-lang-block="ca" hidden>
+        Si trobes qualsevol dificultat d'accés o vols proposar millores, pots contactar-nos mitjançant el <a href="/contacto/">formulari de contacte de BCL Assessoria</a>, escrivint a <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a> o trucant al <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a>.
+      </p>
+      <p data-lang-block="en" hidden>
+        If you encounter any accessibility barrier or wish to suggest improvements, please contact us via the <a href="/contacto/">BCL Assessoria contact form</a>, by email at <a href={`mailto:${site.contact.email}`}>{site.contact.email}</a>, or by phone at <a href={site.contact.phoneHref}>{site.contact.phoneDisplay}</a>.
+      </p>
+    </div>
+  </article>
+</BaseLayout>

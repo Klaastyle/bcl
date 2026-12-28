@@ -1,0 +1,279 @@
+---
+---
+
+<!-- Banner de consentimiento de cookies (RGPD / LSSI-CE / Guía AEPD + WCAG 2.1 AA) -->
+<aside
+  id="bcl-cookie-banner"
+  aria-label="Aviso y gestión de cookies"
+  hidden
+  class="fixed inset-x-0 bottom-0 z-50 border-t-2 border-navy-900 bg-white shadow-2xl"
+>
+  <div class="mx-auto max-w-6xl px-4 py-5 sm:px-6 lg:px-8">
+    <div class="flex flex-col gap-4 lg:flex-row lg:items-center lg:justify-between">
+      <div class="max-w-3xl space-y-1.5">
+        <p class="text-sm font-bold text-navy-900">
+          <span data-lang-block="es">Uso de cookies y privacidad</span>
+          <span data-lang-block="ca" hidden>Ús de cookies i privacitat</span>
+          <span data-lang-block="en" hidden>Cookies and privacy preferences</span>
+        </p>
+        <p class="text-xs leading-relaxed text-ink-700 sm:text-sm" data-lang-block="es">
+          Utilizamos cookies técnicas necesarias para el funcionamiento del sitio web y, solo si nos das tu consentimiento, preferencias de idioma y analítica agregada. Consulta nuestra{' '}
+          <a href="/politica-de-cookies/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+            Política de cookies
+          </a>.
+        </p>
+        <p class="text-xs leading-relaxed text-ink-700 sm:text-sm" data-lang-block="ca" hidden>
+          Utilitzem cookies tècniques necessàries per al funcionament del lloc web i, només amb el teu consentiment, preferències d'idioma i analítica agregada. Consulta la nostra{' '}
+          <a href="/politica-de-cookies/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+            Política de cookies
+          </a>.
+        </p>
+        <p class="text-xs leading-relaxed text-ink-700 sm:text-sm" data-lang-block="en" hidden>
+          We use strictly necessary technical cookies for site operation and, only with your consent, language preference and aggregate analytics cookies. Read our{' '}
+          <a href="/politica-de-cookies/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+            Cookie Policy
+          </a>.
+        </p>
+      </div>
+
+      <div class="flex flex-wrap items-center gap-2.5">
+        <button
+          type="button"
+          id="cookie-accept-all"
+          class="cursor-pointer rounded-lg bg-teal-700 px-4 py-2.5 text-xs font-bold text-white transition hover:bg-teal-800 sm:text-sm"
+        >
+          <span data-lang-block="es">Aceptar todas</span>
+          <span data-lang-block="ca" hidden>Acceptar totes</span>
+          <span data-lang-block="en" hidden>Accept all</span>
+        </button>
+        <button
+          type="button"
+          id="cookie-reject-all"
+          class="cursor-pointer rounded-lg border-2 border-navy-900 bg-white px-4 py-2.5 text-xs font-bold text-navy-900 transition hover:bg-navy-50 sm:text-sm"
+        >
+          <span data-lang-block="es">Rechazar no esenciales</span>
+          <span data-lang-block="ca" hidden>Rebutjar no essencials</span>
+          <span data-lang-block="en" hidden>Reject non-essential</span>
+        </button>
+        <button
+          type="button"
+          id="cookie-open-settings"
+          class="cursor-pointer rounded-lg border-2 border-slate-600 bg-navy-50 px-4 py-2.5 text-xs font-bold text-navy-900 transition hover:border-navy-900 hover:bg-navy-100 sm:text-sm"
+        >
+          <span data-lang-block="es">Configurar cookies</span>
+          <span data-lang-block="ca" hidden>Configurar cookies</span>
+          <span data-lang-block="en" hidden>Cookie settings</span>
+        </button>
+      </div>
+    </div>
+  </div>
+</aside>
+
+<!-- Panel modal accesible de preferencias de cookies -->
+<div
+  id="bcl-cookie-modal"
+  role="dialog"
+  aria-modal="true"
+  aria-labelledby="cookie-modal-title"
+  hidden
+  class="fixed inset-0 z-50 flex items-center justify-center bg-navy-950/70 p-4"
+>
+  <div class="w-full max-w-lg rounded-2xl border border-slate-600 bg-white p-6 shadow-2xl">
+    <div class="flex items-start justify-between gap-4">
+      <h2 id="cookie-modal-title" class="font-serif text-xl font-bold text-navy-900">
+        <span data-lang-block="es">Preferencias de cookies</span>
+        <span data-lang-block="ca" hidden>Preferències de cookies</span>
+        <span data-lang-block="en" hidden>Cookie preferences</span>
+      </h2>
+      <button
+        type="button"
+        id="cookie-modal-close"
+        aria-label="Cerrar panel de preferencias de cookies"
+        class="cursor-pointer rounded-lg border border-slate-600 px-2.5 py-1 text-sm font-bold text-navy-900 hover:bg-navy-50"
+      >
+        ✕
+      </button>
+    </div>
+
+    <p class="mt-2 text-sm text-ink-700" data-lang-block="es">
+      Puedes activar o desactivar las categorías opcionales. Las cookies técnicas permanecen activas porque son imprescindibles para el funcionamiento seguro del sitio.
+    </p>
+    <p class="mt-2 text-sm text-ink-700" data-lang-block="ca" hidden>
+      Pots activar o desactivar les categories opcionals. Les cookies tècniques romanen actives perquè són imprescindibles per al funcionament segur del lloc.
+    </p>
+    <p class="mt-2 text-sm text-ink-700" data-lang-block="en" hidden>
+      You can enable or disable optional categories below. Strictly necessary cookies remain active because they are essential for secure site functionality.
+    </p>
+
+    <div class="mt-5 space-y-4">
+      <div class="rounded-lg border border-slate-600 bg-navy-50 p-3.5">
+        <div class="flex items-start gap-3">
+          <input
+            id="cookie-cat-necessary"
+            type="checkbox"
+            checked
+            disabled
+            class="mt-1 h-4 w-4 rounded border-slate-600"
+          />
+          <label for="cookie-cat-necessary" class="text-sm text-navy-900">
+            <strong class="block">
+              <span data-lang-block="es">Cookies técnicas necesarias (siempre activas)</span>
+              <span data-lang-block="ca" hidden>Cookies tècniques necessàries (sempre actives)</span>
+              <span data-lang-block="en" hidden>Strictly necessary cookies (always active)</span>
+            </strong>
+            <span class="text-xs text-ink-700" data-lang-block="es">Seguridad, accesibilidad y registro del consentimiento de cookies.</span>
+            <span class="text-xs text-ink-700" data-lang-block="ca" hidden>Seguretat, accessibilitat i registre del consentiment de cookies.</span>
+            <span class="text-xs text-ink-700" data-lang-block="en" hidden>Security, accessibility, and saving your cookie consent choice.</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="rounded-lg border border-slate-600 bg-white p-3.5">
+        <div class="flex items-start gap-3">
+          <input
+            id="cookie-cat-preferences"
+            type="checkbox"
+            checked
+            class="mt-1 h-4 w-4 rounded border-slate-600"
+          />
+          <label for="cookie-cat-preferences" class="text-sm text-navy-900">
+            <strong class="block">
+              <span data-lang-block="es">Cookies de preferencias (idioma ES/CA/EN)</span>
+              <span data-lang-block="ca" hidden>Cookies de preferències (idioma ES/CA/EN)</span>
+              <span data-lang-block="en" hidden>Preference cookies (ES/CA/EN language)</span>
+            </strong>
+            <span class="text-xs text-ink-700" data-lang-block="es">Recuerdan el idioma seleccionado entre visitas.</span>
+            <span class="text-xs text-ink-700" data-lang-block="ca" hidden>Recorden l'idioma seleccionat entre visites.</span>
+            <span class="text-xs text-ink-700" data-lang-block="en" hidden>Remember your chosen interface language across visits.</span>
+          </label>
+        </div>
+      </div>
+
+      <div class="rounded-lg border border-slate-600 bg-white p-3.5">
+        <div class="flex items-start gap-3">
+          <input
+            id="cookie-cat-analytics"
+            type="checkbox"
+            class="mt-1 h-4 w-4 rounded border-slate-600"
+          />
+          <label for="cookie-cat-analytics" class="text-sm text-navy-900">
+            <strong class="block">
+              <span data-lang-block="es">Cookies analíticas opcionales</span>
+              <span data-lang-block="ca" hidden>Cookies analítiques opcionals</span>
+              <span data-lang-block="en" hidden>Optional analytics cookies</span>
+            </strong>
+            <span class="text-xs text-ink-700" data-lang-block="es">Medición estadística anónima de uso para mejorar contenidos (desactivadas por defecto).</span>
+            <span class="text-xs text-ink-700" data-lang-block="ca" hidden>Mesurament estadístic anònim d'ús per millorar continguts (desactivades per defecte).</span>
+            <span class="text-xs text-ink-700" data-lang-block="en" hidden>Anonymous aggregate usage statistics to improve content (disabled by default).</span>
+          </label>
+        </div>
+      </div>
+    </div>
+
+    <div class="mt-6 flex flex-wrap justify-end gap-3">
+      <button
+        type="button"
+        id="cookie-save-preferences"
+        class="cursor-pointer rounded-lg bg-teal-700 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-teal-800"
+      >
+        <span data-lang-block="es">Guardar preferencias</span>
+        <span data-lang-block="ca" hidden>Desar preferències</span>
+        <span data-lang-block="en" hidden>Save preferences</span>
+      </button>
+    </div>
+  </div>
+</div>
+
+<script is:inline>
+  (function () {
+    var STORAGE_KEY = 'bcl_cookie_consent_v1';
+    var banner = document.getElementById('bcl-cookie-banner');
+    var modal = document.getElementById('bcl-cookie-modal');
+    var prefCheck = document.getElementById('cookie-cat-preferences');
+    var analyticsCheck = document.getElementById('cookie-cat-analytics');
+    var lastFocused = null;
+
+    function readConsent() {
+      try {
+        var raw = localStorage.getItem(STORAGE_KEY);
+        return raw ? JSON.parse(raw) : null;
+      } catch (e) {
+        return null;
+      }
+    }
+
+    function saveConsent(consent) {
+      var payload = {
+        necessary: true,
+        preferences: Boolean(consent.preferences),
+        analytics: Boolean(consent.analytics),
+        updatedAt: new Date().toISOString(),
+      };
+      try {
+        localStorage.setItem(STORAGE_KEY, JSON.stringify(payload));
+        document.cookie = 'bcl_cookie_consent=' + encodeURIComponent(JSON.stringify(payload)) + '; path=/; max-age=15552000; SameSite=Lax';
+      } catch (e) {}
+      if (banner) banner.hidden = true;
+      closeModal();
+      window.dispatchEvent(new CustomEvent('bcl:cookie-consent', { detail: payload }));
+    }
+
+    function openModal() {
+      if (!modal) return;
+      lastFocused = document.activeElement;
+      var current = readConsent();
+      if (current) {
+        if (prefCheck) prefCheck.checked = Boolean(current.preferences);
+        if (analyticsCheck) analyticsCheck.checked = Boolean(current.analytics);
+      }
+      modal.hidden = false;
+      var closeBtn = document.getElementById('cookie-modal-close');
+      if (closeBtn) closeBtn.focus();
+    }
+
+    function closeModal() {
+      if (!modal) return;
+      modal.hidden = true;
+      if (lastFocused && typeof lastFocused.focus === 'function') {
+        lastFocused.focus();
+      }
+    }
+
+    window.bclOpenCookieSettings = openModal;
+
+    if (!readConsent() && banner) {
+      banner.hidden = false;
+    }
+
+    var acceptBtn = document.getElementById('cookie-accept-all');
+    var rejectBtn = document.getElementById('cookie-reject-all');
+    var openBtn = document.getElementById('cookie-open-settings');
+    var closeBtn = document.getElementById('cookie-modal-close');
+    var saveBtn = document.getElementById('cookie-save-preferences');
+
+    if (acceptBtn) acceptBtn.addEventListener('click', function () {
+      saveConsent({ preferences: true, analytics: true });
+    });
+    if (rejectBtn) rejectBtn.addEventListener('click', function () {
+      saveConsent({ preferences: false, analytics: false });
+    });
+    if (openBtn) openBtn.addEventListener('click', openModal);
+    if (closeBtn) closeBtn.addEventListener('click', closeModal);
+    if (saveBtn) saveBtn.addEventListener('click', function () {
+      saveConsent({
+        preferences: prefCheck ? prefCheck.checked : false,
+        analytics: analyticsCheck ? analyticsCheck.checked : false,
+      });
+    });
+
+    document.querySelectorAll('[data-open-cookie-settings]').forEach(function (el) {
+      el.addEventListener('click', openModal);
+    });
+
+    document.addEventListener('keydown', function (ev) {
+      if (ev.key === 'Escape' && modal && !modal.hidden) {
+        closeModal();
+      }
+    });
+  })();
+</script>

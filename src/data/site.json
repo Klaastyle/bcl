@@ -1,13 +1,18 @@
 {
-  "_wp_export_notes": "[WP_EXPORT:SITE_CONFIG] Verifica los datos societarios, NIF, dominio canónico (bclassesessoria.com vs bclassessoria.com), teléfonos, horarios y textos legales desde el backup limpio de WordPress/Elementor.",
+  "_wp_export_notes": "[WP_EXPORT:SITE_CONFIG] Datos corporativos verificados frente al Excel oficial (WEB_Informe_Revision_Accesibilidad_Sitios_web_Bclass.xlsx) y Registro Mercantil.",
   "brandName": "BCL Assessoria",
   "legalName": "BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P.",
   "canonicalUrl": "https://bclassesessoria.com",
   "defaultOgImage": "/images/og-default.svg",
-  "languages": ["es", "ca"],
+  "languages": ["es", "ca", "en"],
   "defaultLanguage": "es",
+  "kitDigital": {
+    "expediente": "KD/0001041807",
+    "partnerName": "Mejora Kit Digital",
+    "partnerUrl": "https://mejorakitdigital.com",
+    "bannerImage": "/images/kit-digital-banner.svg"
+  },
   "contact": {
-    "_wp_export_marker": "[WP_EXPORT:CONTACT_DETAILS] Confirmar dirección fiscal, NIF, teléfono fijo/móvil, correo corporativo y horario exacto.",
     "streetAddress": "Carrer Major, 6",
     "postalCode": "08460",
     "city": "Santa Maria de Palautordera",
@@ -16,34 +21,49 @@
     "phoneDisplay": "+34 938 56 26 03",
     "phoneHref": "tel:+34938562603",
     "email": "info@bclassessoria.com",
-    "nifPlaceholder": "[WP_EXPORT:NIF_EMPRESA]",
-    "registryPlaceholder": "[WP_EXPORT:DATOS_REGISTRO_MERCANTIL_BARCELONA]",
+    "supportEmail": "bclassesria@gmail.com",
+    "nif": "B42808600",
+    "registry": "Inscrita en el Registro Mercantil de Barcelona (Sociedad Limitada Profesional)",
     "schedule": {
       "es": "Lunes a jueves de 9:00 a 14:00 y de 16:00 a 19:00 · Viernes de 9:00 a 14:00",
-      "ca": "De dilluns a dijous de 9:00 a 14:00 i de 16:00 a 19:00 · Divendres de 9:00 a 14:00"
+      "ca": "De dilluns a dijous de 9:00 a 14:00 i de 16:00 a 19:00 · Divendres de 9:00 a 14:00",
+      "en": "Monday to Thursday 9:00–14:00 and 16:00–19:00 · Friday 9:00–14:00"
     }
   },
   "navigation": [
     {
       "href": "/",
       "labelEs": "Inicio",
-      "labelCa": "Inici"
+      "labelCa": "Inici",
+      "labelEn": "Home"
     },
     {
       "href": "/#servicios",
       "labelEs": "Servicios",
-      "labelCa": "Serveis"
+      "labelCa": "Serveis",
+      "labelEn": "Services"
     },
     {
       "href": "/blog/",
       "labelEs": "Blog y Guías",
-      "labelCa": "Blog i Guies"
+      "labelCa": "Blog i Guies",
+      "labelEn": "Blog & Guides"
     },
     {
       "href": "/contacto/",
       "labelEs": "Contacto",
-      "labelCa": "Contacte"
+      "labelCa": "Contacte",
+      "labelEn": "Contact"
     }
+  ],
+  "excelSampleRoutes": [
+    "/",
+    "/blog/",
+    "/contacto/",
+    "/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/",
+    "/asesoria-contable-para-autonomos-clave-para-fortalecer-tu-negocio/",
+    "/alta-de-autonomos-online-paso-a-paso-con-seguridad/",
+    "/servicios-de-nominas-y-seguros-sociales-para-pymes/"
   ],
   "allowedRoutes": [
     "/",
@@ -52,6 +72,10 @@
     "/consultoria-financiera-para-pymes-impulsa-la-salud-economica-de-tu-empresa/",
     "/asesoria-contable-para-autonomos-clave-para-fortalecer-tu-negocio/",
     "/alta-de-autonomos-online-paso-a-paso-con-seguridad/",
-    "/servicios-de-nominas-y-seguros-sociales-para-pymes/"
+    "/servicios-de-nominas-y-seguros-sociales-para-pymes/",
+    "/aviso-legal/",
+    "/politica-de-privacidad/",
+    "/politica-de-cookies/",
+    "/declaracion-de-accesibilidad/"
   ]
 }

@@ -306,6 +306,7 @@ function main() {
 
   for (const filePath of htmlFiles) {
     const route = filePathToRoute(filePath);
+    if (route === '/404.html' || route === '/404/') continue;
     const html = fs.readFileSync(filePath, 'utf-8');
     routeToHtml.set(route, html);
     routeToIds.set(route, extractIds(html));

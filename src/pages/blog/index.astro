@@ -7,16 +7,16 @@ const articles = (await getCollection('articles')).sort((a, b) =>
 );
 
 const categories = [
-  { slug: 'all', labelEs: 'Todas las categorías', labelCa: 'Totes les categories' },
-  { slug: 'finanzas', labelEs: 'Finanzas', labelCa: 'Finances' },
-  { slug: 'contabilidad', labelEs: 'Contabilidad', labelCa: 'Comptabilitat' },
-  { slug: 'autonomos', labelEs: 'Autónomos', labelCa: 'Autònoms' },
-  { slug: 'laboral', labelEs: 'Laboral', labelCa: 'Laboral' },
+  { slug: 'all', labelEs: 'Todas las categorías', labelCa: 'Totes les categories', labelEn: 'All categories' },
+  { slug: 'finanzas', labelEs: 'Finanzas', labelCa: 'Finances', labelEn: 'Finance' },
+  { slug: 'contabilidad', labelEs: 'Contabilidad', labelCa: 'Comptabilitat', labelEn: 'Accounting' },
+  { slug: 'autonomos', labelEs: 'Autónomos', labelCa: 'Autònoms', labelEn: 'Self-Employed' },
+  { slug: 'laboral', labelEs: 'Laboral', labelCa: 'Laboral', labelEn: 'Payroll & HR' },
 ];
 
 const breadcrumbs = [
-  { labelEs: 'Inicio', labelCa: 'Inici', href: '/' },
-  { labelEs: 'Blog y Guías', labelCa: 'Blog i Guies' },
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: 'Blog', labelCa: 'Blog', labelEn: 'Blog' },
 ];
 ---
 
@@ -26,16 +26,17 @@ const breadcrumbs = [
   canonicalPath="/blog/"
   breadcrumbs={breadcrumbs}
 >
-  <!-- [WP_EXPORT:BLOG_INDEX] Ajustar introducción del blog o añadir nuevas entradas limpias en src/content/articles/. -->
   <section aria-labelledby="blog-page-heading" class="mx-auto max-w-6xl px-4 py-12 sm:px-6 lg:px-8">
     <header class="max-w-3xl space-y-4">
       <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
         <span data-lang-block="es">Publicaciones y recursos</span>
         <span data-lang-block="ca" hidden>Publicacions i recursos</span>
+        <span data-lang-block="en" hidden>Publications & resources</span>
       </p>
       <h1 id="blog-page-heading" class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
         <span data-lang-block="es">Blog y guías de asesoría empresarial</span>
         <span data-lang-block="ca" hidden>Blog i guies d'assessoria empresarial</span>
+        <span data-lang-block="en" hidden>Business advisory blog & guides</span>
       </h1>
       <p class="text-base text-ink-700" data-lang-block="es">
         Contenido técnico claro y actualizado para pymes y trabajadores autónomos sobre fiscalidad, contabilidad, finanzas y gestión laboral.
@@ -43,18 +44,48 @@ const breadcrumbs = [
       <p class="text-base text-ink-700" data-lang-block="ca" hidden>
         Contingut tècnic clar i actualitzat per a pimes i treballadors autònoms sobre fiscalitat, comptabilitat, finances i gestió laboral.
       </p>
+      <p class="text-base text-ink-700" data-lang-block="en" hidden>
+        Clear, up-to-date practical guides for SMEs and self-employed professionals on Spanish tax, accounting, finance, and payroll.
+      </p>
     </header>
 
-    <!-- Category filters -->
-    <section aria-labelledby="blog-filter-heading" class="mt-8 rounded-xl border border-border-subtle bg-navy-50 p-4">
+    <!-- Search form + category filters (matches Excel 03.Muestra row 2: Enlaces, imágenes, formulario) -->
+    <section aria-labelledby="blog-filter-heading" class="mt-8 rounded-xl border border-border-subtle bg-navy-50 p-5">
       <h2 id="blog-filter-heading" class="text-sm font-bold text-navy-900">
-        <span data-lang-block="es">Filtrar artículos por categoría</span>
-        <span data-lang-block="ca" hidden>Filtrar articles per categoria</span>
+        <span data-lang-block="es">Buscar y filtrar artículos por categoría</span>
+        <span data-lang-block="ca" hidden>Cercar i filtrar articles per categoria</span>
+        <span data-lang-block="en" hidden>Search and filter articles by category</span>
       </h2>
+
+      <form id="blog-search-form" role="search" class="mt-3 flex flex-col gap-3 sm:flex-row sm:items-end">
+        <div class="flex-1">
+          <label for="blog-search-input" class="block text-xs font-bold text-navy-900">
+            <span data-lang-block="es">Buscar en el blog por tema o palabra clave</span>
+            <span data-lang-block="ca" hidden>Cercar al blog per tema o paraula clau</span>
+            <span data-lang-block="en" hidden>Search blog by topic or keyword</span>
+          </label>
+          <input
+            id="blog-search-input"
+            name="q"
+            type="search"
+            placeholder="Ej.: autónomos, nóminas, finanzas, contabilidad..."
+            class="mt-1 block w-full rounded-lg border border-slate-600 bg-white px-3.5 py-2 text-sm text-ink-900"
+          />
+        </div>
+        <button
+          type="submit"
+          class="cursor-pointer rounded-lg bg-teal-700 px-5 py-2.5 text-sm font-bold text-white transition hover:bg-teal-800"
+        >
+          <span data-lang-block="es">Buscar artículos</span>
+          <span data-lang-block="ca" hidden>Cercar articles</span>
+          <span data-lang-block="en" hidden>Search articles</span>
+        </button>
+      </form>
+
       <div
         role="group"
         aria-label="Filtros por categoría del blog"
-        class="mt-3 flex flex-wrap gap-2.5"
+        class="mt-4 flex flex-wrap gap-2.5"
       >
         {categories.map((cat, idx) => (
           <button
@@ -65,12 +96,15 @@ const breadcrumbs = [
           >
             <span data-lang-block="es">{cat.labelEs}</span>
             <span data-lang-block="ca" hidden>{cat.labelCa}</span>
+            <span data-lang-block="en" hidden>{cat.labelEn}</span>
           </button>
         ))}
       </div>
+
       <p id="blog-filter-status" aria-live="polite" class="mt-3 text-sm font-medium text-ink-700">
         <span data-lang-block="es">Mostrando {articles.length} artículos publicados.</span>
         <span data-lang-block="ca" hidden>Mostrant {articles.length} articles publicats.</span>
+        <span data-lang-block="en" hidden>Showing {articles.length} published articles.</span>
       </p>
     </section>
 
@@ -79,6 +113,7 @@ const breadcrumbs = [
       <h2 id="blog-articles-heading" class="sr-only">
         <span data-lang-block="es">Listado de artículos publicados</span>
         <span data-lang-block="ca" hidden>Llistat d'articles publicats</span>
+        <span data-lang-block="en" hidden>List of published articles</span>
       </h2>
 
       <div id="articles-grid" class="grid gap-8 md:grid-cols-2">
@@ -86,6 +121,7 @@ const breadcrumbs = [
           <article
             data-article-card
             data-category={article.data.categorySlug}
+            data-search-text={`${article.data.title} ${article.data.titleCa} ${article.data.titleEn} ${article.data.description} ${article.data.descriptionCa} ${article.data.descriptionEn} ${article.data.category} ${article.data.categoryEn}`.toLowerCase()}
             class="flex flex-col overflow-hidden rounded-xl border border-border-subtle bg-white shadow-xs transition hover:border-navy-700 hover:shadow-md"
           >
             <img
@@ -93,6 +129,7 @@ const breadcrumbs = [
               alt={article.data.imageAlt}
               data-alt-es={article.data.imageAlt}
               data-alt-ca={article.data.imageAltCa}
+              data-alt-en={article.data.imageAltEn}
               width="800"
               height="420"
               class="h-52 w-full object-cover"
@@ -103,14 +140,17 @@ const breadcrumbs = [
                   <span class="rounded-md bg-teal-100 px-2.5 py-1 font-bold text-teal-800">
                     <span data-lang-block="es">{article.data.category}</span>
                     <span data-lang-block="ca" hidden>{article.data.categoryCa}</span>
+                    <span data-lang-block="en" hidden>{article.data.categoryEn}</span>
                   </span>
                   <time datetime={article.data.publishedAt}>{article.data.publishedAt}</time>
-                  <span>· {article.data.readingMinutes} min</span>
+                  <span aria-hidden="true">·</span>
+                  <span>{article.data.readingMinutes} min</span>
                 </div>
 
                 <h3 class="mt-3 font-serif text-xl font-bold text-navy-900">
                   <span data-lang-block="es">{article.data.title}</span>
                   <span data-lang-block="ca" hidden>{article.data.titleCa}</span>
+                  <span data-lang-block="en" hidden>{article.data.titleEn}</span>
                 </h3>
 
                 <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="es">
@@ -118,6 +158,9 @@ const breadcrumbs = [
                 </p>
                 <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="ca" hidden>
                   {article.data.descriptionCa}
+                </p>
+                <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="en" hidden>
+                  {article.data.descriptionEn}
                 </p>
               </div>
 
@@ -128,6 +171,7 @@ const breadcrumbs = [
                 >
                   <span data-lang-block="es">Leer artículo: {article.data.title}</span>
                   <span data-lang-block="ca" hidden>Llegir article: {article.data.titleCa}</span>
+                  <span data-lang-block="en" hidden>Read article: {article.data.titleEn}</span>
                 </a>
               </div>
             </div>
@@ -160,33 +204,53 @@ const breadcrumbs = [
     var buttons = document.querySelectorAll('[data-filter-category]');
     var cards = document.querySelectorAll('[data-article-card]');
     var status = document.getElementById('blog-filter-status');
+    var searchForm = document.getElementById('blog-search-form');
+    var searchInput = document.getElementById('blog-search-input');
+    var selectedCategory = 'all';
 
     function updateStatus(count) {
       if (!status) return;
-      var lang = document.documentElement.getAttribute('data-lang') === 'ca' ? 'ca' : 'es';
-      var esHidden = lang === 'ca' ? ' hidden' : '';
-      var caHidden = lang === 'es' ? ' hidden' : '';
+      var lang = document.documentElement.getAttribute('data-lang') || 'es';
+      var esHidden = lang !== 'es' ? ' hidden' : '';
+      var caHidden = lang !== 'ca' ? ' hidden' : '';
+      var enHidden = lang !== 'en' ? ' hidden' : '';
       status.innerHTML =
         '<span data-lang-block="es"' + esHidden + '>Mostrando ' + count + (count === 1 ? ' artículo publicado.' : ' artículos publicados.') + '</span>' +
-        '<span data-lang-block="ca"' + caHidden + '>Mostrant ' + count + (count === 1 ? ' article publicat.' : ' articles publicats.') + '</span>';
+        '<span data-lang-block="ca"' + caHidden + '>Mostrant ' + count + (count === 1 ? ' article publicat.' : ' articles publicats.') + '</span>' +
+        '<span data-lang-block="en"' + enHidden + '>Showing ' + count + (count === 1 ? ' published article.' : ' published articles.') + '</span>';
+    }
+
+    function applyFilters() {
+      var q = searchInput ? searchInput.value.trim().toLowerCase() : '';
+      var visibleCount = 0;
+      cards.forEach(function (card) {
+        var catMatch = selectedCategory === 'all' || card.getAttribute('data-category') === selectedCategory;
+        var textMatch = !q || (card.getAttribute('data-search-text') || '').indexOf(q) !== -1;
+        var matches = catMatch && textMatch;
+        card.hidden = !matches;
+        if (matches) visibleCount += 1;
+      });
+      updateStatus(visibleCount);
     }
 
     buttons.forEach(function (button) {
       button.addEventListener('click', function () {
-        var selected = button.getAttribute('data-filter-category');
+        selectedCategory = button.getAttribute('data-filter-category') || 'all';
         buttons.forEach(function (btn) {
           btn.setAttribute('aria-pressed', btn === button ? 'true' : 'false');
         });
-
-        var visibleCount = 0;
-        cards.forEach(function (card) {
-          var matches = selected === 'all' || card.getAttribute('data-category') === selected;
-          card.hidden = !matches;
-          if (matches) visibleCount += 1;
-        });
-
-        updateStatus(visibleCount);
+        applyFilters();
       });
     });
+
+    if (searchForm) {
+      searchForm.addEventListener('submit', function (ev) {
+        ev.preventDefault();
+        applyFilters();
+      });
+    }
+    if (searchInput) {
+      searchInput.addEventListener('input', applyFilters);
+    }
   })();
 </script>

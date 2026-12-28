@@ -1,0 +1,51 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+
+const breadcrumbs = [
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: 'Página no encontrada', labelCa: 'Pàgina no trobada', labelEn: 'Page not found' },
+];
+---
+
+<BaseLayout
+  title="Página no encontrada (404) | BCL Assessoria"
+  description="La ruta solicitada no existe en BCL Assessorament i Gestió Integral, S.L.P. Accede al inicio, blog o formulario de contacto."
+  canonicalPath="/404/"
+  breadcrumbs={breadcrumbs}
+>
+  <section aria-labelledby="not-found-heading" class="mx-auto max-w-3xl px-4 py-20 text-center sm:px-6 lg:px-8">
+    <p class="text-sm font-extrabold tracking-widest text-teal-800 uppercase">Error 404</p>
+    <h1 id="not-found-heading" class="mt-3 font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
+      <span data-lang-block="es">Página no encontrada</span>
+      <span data-lang-block="ca" hidden>Pàgina no trobada</span>
+      <span data-lang-block="en" hidden>Page not found</span>
+    </h1>
+    <p class="mt-4 text-base text-ink-700" data-lang-block="es">
+      La página que buscas no existe o ha sido retirada. Puedes volver al inicio, consultar nuestras guías del blog o contactar con nuestro despacho.
+    </p>
+    <p class="mt-4 text-base text-ink-700" data-lang-block="ca" hidden>
+      La pàgina que cerques no existeix o ha estat retirada. Pots tornar a l'inici, consultar les guies del blog o contactar amb el nostre despatx.
+    </p>
+    <p class="mt-4 text-base text-ink-700" data-lang-block="en" hidden>
+      The page you are looking for does not exist or has been removed. Return to the homepage, browse our blog guides, or contact our office.
+    </p>
+    <div class="mt-8 flex flex-wrap justify-center gap-4">
+      <a
+        href="/"
+        class="inline-flex items-center justify-center rounded-lg bg-teal-700 px-6 py-3 text-sm font-bold text-white transition hover:bg-teal-800"
+      >
+        <span data-lang-block="es">Volver a la página de inicio</span>
+        <span data-lang-block="ca" hidden>Tornar a la pàgina d'inici</span>
+        <span data-lang-block="en" hidden>Return to homepage</span>
+      </a>
+      <a
+        href="/contacto/"
+        class="inline-flex items-center justify-center rounded-lg border-2 border-navy-900 px-6 py-3 text-sm font-bold text-navy-900 transition hover:bg-navy-50"
+      >
+        <span data-lang-block="es">Contactar con BCL Assessoria</span>
+        <span data-lang-block="ca" hidden>Contactar amb BCL Assessoria</span>
+        <span data-lang-block="en" hidden>Contact BCL Assessoria</span>
+      </a>
+    </div>
+  </section>
+</BaseLayout>

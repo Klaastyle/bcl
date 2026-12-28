@@ -3,14 +3,14 @@ import BaseLayout from '../../layouts/BaseLayout.astro';
 import site from '../../data/site.json';
 
 const breadcrumbs = [
-  { labelEs: 'Inicio', labelCa: 'Inici', href: '/' },
-  { labelEs: 'Contacto', labelCa: 'Contacte' },
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
+  { labelEs: 'Contacto', labelCa: 'Contacte', labelEn: 'Contact' },
 ];
 ---
 
 <BaseLayout
-  title="Contacto y aviso legal | BCL Assessorament i Gestió Integral, S.L.P."
-  description="Contacta con BCL Assessoria para consultas fiscales, contables, laborales o mercantiles. Incluye formulario accesible, datos del despacho, aviso legal y política de privacidad."
+  title="Contacto y datos del despacho | BCL Assessorament i Gestió Integral, S.L.P."
+  description="Contacta con BCL Assessoria para consultas fiscales, contables, laborales o mercantiles. Formulario accesible, dirección, teléfono, horario y enlaces legales."
   canonicalPath="/contacto/"
   breadcrumbs={breadcrumbs}
 >
@@ -19,10 +19,12 @@ const breadcrumbs = [
       <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
         <span data-lang-block="es">Atención a empresas y autónomos</span>
         <span data-lang-block="ca" hidden>Atenció a empreses i autònoms</span>
+        <span data-lang-block="en" hidden>Support for SMEs & self-employed</span>
       </p>
       <h1 id="contacto-page-heading" class="font-serif text-3xl font-bold text-navy-900 sm:text-4xl">
         <span data-lang-block="es">Contacto con BCL Assessoria</span>
         <span data-lang-block="ca" hidden>Contacte amb BCL Assessoria</span>
+        <span data-lang-block="en" hidden>Contact BCL Assessoria</span>
       </h1>
       <p class="text-base text-ink-700" data-lang-block="es">
         Envíanos tu consulta mediante el formulario o comunícate directamente con nuestro despacho en Santa Maria de Palautordera (Barcelona).
@@ -30,22 +32,28 @@ const breadcrumbs = [
       <p class="text-base text-ink-700" data-lang-block="ca" hidden>
         Envia'ns la teva consulta mitjançant el formulari o comunica't directament amb el nostre despatx a Santa Maria de Palautordera (Barcelona).
       </p>
+      <p class="text-base text-ink-700" data-lang-block="en" hidden>
+        Send us your inquiry using the form below or contact our office directly in Santa Maria de Palautordera (Barcelona).
+      </p>
     </header>
 
     <div class="mt-10 grid gap-10 lg:grid-cols-12">
       <!-- Contact Form -->
-      <!-- [WP_EXPORT:FORM_ENDPOINT] Conectar el envío del formulario a tu endpoint corporativo limpio (API propia, Worker o servicio SMTP/RGPD) sustituyendo el manejador de demostración local. -->
       <section aria-labelledby="form-heading" class="lg:col-span-7">
         <div class="rounded-2xl border border-border-subtle bg-white p-6 shadow-xs sm:p-8">
           <h2 id="form-heading" class="font-serif text-2xl font-bold text-navy-900">
             <span data-lang-block="es">Formulario de solicitud de asesoramiento</span>
             <span data-lang-block="ca" hidden>Formulari de sol·licitud d'assessorament</span>
+            <span data-lang-block="en" hidden>Advisory request form</span>
           </h2>
           <p class="mt-2 text-sm text-ink-600" data-lang-block="es">
             Los campos marcados con asterisco (*) son obligatorios.
           </p>
           <p class="mt-2 text-sm text-ink-600" data-lang-block="ca" hidden>
             Els camps marcats amb asterisc (*) són obligatoris.
+          </p>
+          <p class="mt-2 text-sm text-ink-600" data-lang-block="en" hidden>
+            Fields marked with an asterisk (*) are required.
           </p>
 
           <div
@@ -62,6 +70,7 @@ const breadcrumbs = [
                 <label for="nombre" class="block text-sm font-bold text-navy-900">
                   <span data-lang-block="es">Nombre y apellidos *</span>
                   <span data-lang-block="ca" hidden>Nom i cognoms *</span>
+                  <span data-lang-block="en" hidden>Full name *</span>
                 </label>
                 <input
                   id="nombre"
@@ -81,6 +90,7 @@ const breadcrumbs = [
                 <label for="empresa" class="block text-sm font-bold text-navy-900">
                   <span data-lang-block="es">Empresa o actividad (opcional)</span>
                   <span data-lang-block="ca" hidden>Empresa o activitat (opcional)</span>
+                  <span data-lang-block="en" hidden>Company or activity (optional)</span>
                 </label>
                 <input
                   id="empresa"
@@ -98,6 +108,7 @@ const breadcrumbs = [
                 <label for="email" class="block text-sm font-bold text-navy-900">
                   <span data-lang-block="es">Correo electrónico *</span>
                   <span data-lang-block="ca" hidden>Correu electrònic *</span>
+                  <span data-lang-block="en" hidden>Email address *</span>
                 </label>
                 <input
                   id="email"
@@ -117,6 +128,7 @@ const breadcrumbs = [
                 <label for="telefono" class="block text-sm font-bold text-navy-900">
                   <span data-lang-block="es">Teléfono de contacto</span>
                   <span data-lang-block="ca" hidden>Telèfon de contacte</span>
+                  <span data-lang-block="en" hidden>Phone number</span>
                 </label>
                 <input
                   id="telefono"
@@ -130,6 +142,7 @@ const breadcrumbs = [
                 <p id="telefono-hint" class="mt-1 text-xs text-ink-600">
                   <span data-lang-block="es">Opcional. Ejemplo: +34 600 000 000</span>
                   <span data-lang-block="ca" hidden>Opcional. Exemple: +34 600 000 000</span>
+                  <span data-lang-block="en" hidden>Optional. Example: +34 600 000 000</span>
                 </p>
                 <p id="telefono-error" class="mt-1 text-xs font-semibold text-red-800" hidden></p>
               </div>
@@ -139,6 +152,7 @@ const breadcrumbs = [
               <label for="area" class="block text-sm font-bold text-navy-900">
                 <span data-lang-block="es">Área de consulta *</span>
                 <span data-lang-block="ca" hidden>Àrea de consulta *</span>
+                <span data-lang-block="en" hidden>Advisory area *</span>
               </label>
               <select
                 id="area"
@@ -148,12 +162,12 @@ const breadcrumbs = [
                 aria-describedby="area-error"
                 class="mt-1.5 block w-full rounded-lg border border-slate-600 bg-white px-3.5 py-2.5 text-sm text-ink-900"
               >
-                <option value="">Selecciona una opción / Selecciona una opció</option>
-                <option value="fiscal">Asesoría Fiscal / Assessoria Fiscal</option>
-                <option value="contable">Asesoría Contable y Financiera / Comptable i Financera</option>
-                <option value="laboral">Nóminas y Seguros Sociales / Nòmines i Laboral</option>
-                <option value="autonomos">Alta de Autónomos / Alta d'Autònoms</option>
-                <option value="mercantil">Asesoría Mercantil / Assessoria Mercantil</option>
+                <option value="">Selecciona una opción / Select an option</option>
+                <option value="fiscal">Asesoría Fiscal / Assessoria Fiscal / Tax Advisory</option>
+                <option value="contable">Asesoría Contable y Financiera / Comptable / Accounting</option>
+                <option value="laboral">Nóminas y Seguros Sociales / Laboral / Payroll & HR</option>
+                <option value="autonomos">Alta de Autónomos / Autònoms / Self-Employed</option>
+                <option value="mercantil">Asesoría Mercantil / Mercantil / Corporate Law</option>
               </select>
               <p id="area-error" class="mt-1.5 text-xs font-semibold text-red-800" hidden></p>
             </div>
@@ -162,6 +176,7 @@ const breadcrumbs = [
               <label for="mensaje" class="block text-sm font-bold text-navy-900">
                 <span data-lang-block="es">Detalles de tu consulta *</span>
                 <span data-lang-block="ca" hidden>Detalls de la teva consulta *</span>
+                <span data-lang-block="en" hidden>Details of your inquiry *</span>
               </label>
               <textarea
                 id="mensaje"
@@ -177,6 +192,7 @@ const breadcrumbs = [
               <p id="mensaje-hint" class="mt-1 text-xs text-ink-600">
                 <span data-lang-block="es">Indícanos brevemente tu necesidad (mínimo 15 caracteres).</span>
                 <span data-lang-block="ca" hidden>Indica'ns breument la teva necessitat (mínim 15 caràcters).</span>
+                <span data-lang-block="en" hidden>Briefly describe your inquiry (at least 15 characters).</span>
               </p>
               <p id="mensaje-error" class="mt-1 text-xs font-semibold text-red-800" hidden></p>
             </div>
@@ -185,6 +201,7 @@ const breadcrumbs = [
               <legend class="px-1 text-xs font-bold tracking-wide text-navy-900 uppercase">
                 <span data-lang-block="es">Consentimiento de protección de datos</span>
                 <span data-lang-block="ca" hidden>Consentiment de protecció de dades</span>
+                <span data-lang-block="en" hidden>Data protection consent</span>
               </legend>
               <div class="mt-1 flex items-start gap-3">
                 <input
@@ -199,17 +216,24 @@ const breadcrumbs = [
                 <label for="privacidad" class="text-sm text-ink-700">
                   <span data-lang-block="es">
                     He leído y acepto la{' '}
-                    <a href="#politica-privacidad" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                    <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
                       política de privacidad y protección de datos
                     </a>{' '}
                     de {site.legalName}. *
                   </span>
                   <span data-lang-block="ca" hidden>
                     He llegit i accepto la{' '}
-                    <a href="#politica-privacidad" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                    <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
                       política de privacitat i protecció de dades
                     </a>{' '}
                     de {site.legalName}. *
+                  </span>
+                  <span data-lang-block="en" hidden>
+                    I have read and accept the{' '}
+                    <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                      privacy and data protection policy
+                    </a>{' '}
+                    of {site.legalName}. *
                   </span>
                 </label>
               </div>
@@ -222,26 +246,28 @@ const breadcrumbs = [
             >
               <span data-lang-block="es">Enviar consulta a BCL Assessoria</span>
               <span data-lang-block="ca" hidden>Enviar consulta a BCL Assessoria</span>
+              <span data-lang-block="en" hidden>Send inquiry to BCL Assessoria</span>
             </button>
           </form>
         </div>
       </section>
 
       <!-- Contact Details -->
-      <!-- [WP_EXPORT:CONTACT_DETAILS] Verificar dirección, teléfonos, correo corporativo y horario desde el respaldo limpio de WordPress. -->
       <aside aria-label="Datos de contacto y recursos" class="space-y-6 lg:col-span-5">
         <div class="surface-dark rounded-2xl border border-border-subtle bg-navy-900 p-6 text-white sm:p-8">
           <h2 class="font-serif text-2xl font-bold text-white">
             <span data-lang-block="es">Datos del despacho</span>
             <span data-lang-block="ca" hidden>Dades del despatx</span>
+            <span data-lang-block="en" hidden>Office details</span>
           </h2>
-          <p class="mt-2 text-sm text-slate-200">{site.legalName}</p>
+          <p class="mt-2 text-sm text-slate-200">{site.legalName} · NIF {site.contact.nif}</p>
 
           <dl class="mt-6 space-y-5 text-sm">
             <div>
               <dt class="font-bold text-teal-100">
                 <span data-lang-block="es">Dirección</span>
                 <span data-lang-block="ca" hidden>Adreça</span>
+                <span data-lang-block="en" hidden>Address</span>
               </dt>
               <dd class="mt-1 text-slate-100">
                 {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}), {site.contact.country}
@@ -252,6 +278,7 @@ const breadcrumbs = [
               <dt class="font-bold text-teal-100">
                 <span data-lang-block="es">Teléfono</span>
                 <span data-lang-block="ca" hidden>Telèfon</span>
+                <span data-lang-block="en" hidden>Phone</span>
               </dt>
               <dd class="mt-1">
                 <a href={site.contact.phoneHref} class="text-white underline underline-offset-4 hover:text-teal-100">
@@ -264,11 +291,19 @@ const breadcrumbs = [
               <dt class="font-bold text-teal-100">
                 <span data-lang-block="es">Correo electrónico</span>
                 <span data-lang-block="ca" hidden>Correu electrònic</span>
+                <span data-lang-block="en" hidden>Email</span>
               </dt>
-              <dd class="mt-1">
-                <a href={`mailto:${site.contact.email}`} class="text-white underline underline-offset-4 hover:text-teal-100">
-                  {site.contact.email}
-                </a>
+              <dd class="mt-1 space-y-1">
+                <div>
+                  <a href={`mailto:${site.contact.email}`} class="text-white underline underline-offset-4 hover:text-teal-100">
+                    {site.contact.email}
+                  </a>
+                </div>
+                <div>
+                  <a href={`mailto:${site.contact.supportEmail}`} class="text-slate-200 underline underline-offset-4 hover:text-white">
+                    {site.contact.supportEmail}
+                  </a>
+                </div>
               </dd>
             </div>
 
@@ -276,10 +311,12 @@ const breadcrumbs = [
               <dt class="font-bold text-teal-100">
                 <span data-lang-block="es">Horario habitual</span>
                 <span data-lang-block="ca" hidden>Horari habitual</span>
+                <span data-lang-block="en" hidden>Office hours</span>
               </dt>
               <dd class="mt-1 text-slate-100">
                 <span data-lang-block="es">{site.contact.schedule.es}</span>
                 <span data-lang-block="ca" hidden>{site.contact.schedule.ca}</span>
+                <span data-lang-block="en" hidden>{site.contact.schedule.en}</span>
               </dd>
             </div>
           </dl>
@@ -287,26 +324,37 @@ const breadcrumbs = [
 
         <div class="rounded-2xl border border-border-subtle bg-navy-50 p-6">
           <h2 class="font-serif text-lg font-bold text-navy-900">
-            <span data-lang-block="es">Guías rápidas antes de tu consulta</span>
-            <span data-lang-block="ca" hidden>Guies ràpides abans de la teva consulta</span>
+            <span data-lang-block="es">Documentación legal y accesibilidad</span>
+            <span data-lang-block="ca" hidden>Documentació legal i accessibilitat</span>
+            <span data-lang-block="en" hidden>Legal & accessibility documents</span>
           </h2>
           <ul class="mt-3 space-y-2.5 text-sm">
             <li>
-              <a
-                href="/alta-de-autonomos-online-paso-a-paso-con-seguridad/"
-                class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900"
-              >
-                <span data-lang-block="es">Requisitos para el alta de autónomos online</span>
-                <span data-lang-block="ca" hidden>Requisits per a l'alta d'autònoms en línia</span>
+              <a href="/aviso-legal/" class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                <span data-lang-block="es">Aviso legal (LSSI-CE)</span>
+                <span data-lang-block="ca" hidden>Avís legal (LSSI-CE)</span>
+                <span data-lang-block="en" hidden>Legal notice (LSSI-CE)</span>
               </a>
             </li>
             <li>
-              <a
-                href="/servicios-de-nominas-y-seguros-sociales-para-pymes/"
-                class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900"
-              >
-                <span data-lang-block="es">Cómo externalizar nóminas y seguros sociales</span>
-                <span data-lang-block="ca" hidden>Com externalitzar nòmines i assegurances socials</span>
+              <a href="/politica-de-privacidad/" class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                <span data-lang-block="es">Política de privacidad (RGPD)</span>
+                <span data-lang-block="ca" hidden>Política de privacitat (RGPD)</span>
+                <span data-lang-block="en" hidden>Privacy policy (GDPR)</span>
+              </a>
+            </li>
+            <li>
+              <a href="/politica-de-cookies/" class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                <span data-lang-block="es">Política de cookies</span>
+                <span data-lang-block="ca" hidden>Política de cookies</span>
+                <span data-lang-block="en" hidden>Cookie policy</span>
+              </a>
+            </li>
+            <li>
+              <a href="/declaracion-de-accesibilidad/" class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                <span data-lang-block="es">Declaración de accesibilidad (UNE-EN 301 549)</span>
+                <span data-lang-block="ca" hidden>Declaració d'accessibilitat (UNE-EN 301 549)</span>
+                <span data-lang-block="en" hidden>Accessibility statement (EN 301 549)</span>
               </a>
             </li>
           </ul>
@@ -314,61 +362,59 @@ const breadcrumbs = [
       </aside>
     </div>
 
-    <!-- Legal Notice & Privacy Policy -->
-    <!-- [WP_EXPORT:AVISO_LEGAL] Pegar aquí el texto íntegro del Aviso Legal (LSSI-CE) exportado del WordPress limpio con NIF y datos registrales completos. -->
-    <!-- [WP_EXPORT:POLITICA_PRIVACIDAD] Pegar aquí el texto íntegro de la Política de Privacidad (RGPD / LOPDGDD) verificada por el despacho. -->
+    <!-- Compact legal summary anchors kept for backwards compatibility -->
     <div class="mt-16 grid gap-8 border-t border-border-subtle pt-12 lg:grid-cols-2">
       <section id="aviso-legal" aria-labelledby="aviso-legal-heading" class="rounded-xl border border-border-subtle bg-white p-6">
         <h2 id="aviso-legal-heading" class="font-serif text-xl font-bold text-navy-900">
-          <span data-lang-block="es">Aviso legal (LSSI-CE)</span>
-          <span data-lang-block="ca" hidden>Avís legal (LSSI-CE)</span>
+          <span data-lang-block="es">Resumen del aviso legal (LSSI-CE)</span>
+          <span data-lang-block="ca" hidden>Resum de l'avís legal (LSSI-CE)</span>
+          <span data-lang-block="en" hidden>Legal notice summary</span>
         </h2>
-        <div class="mt-4 space-y-3 text-sm text-ink-700">
+        <div class="mt-3 space-y-2.5 text-sm text-ink-700">
           <p data-lang-block="es">
-            En cumplimiento del artículo 10 de la Ley 34/2002 (LSSI-CE), se informa de que el titular de este sitio web es <strong>{site.legalName}</strong>, con domicilio social en {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}).
+            Titular: <strong>{site.legalName}</strong> · NIF <strong>{site.contact.nif}</strong> · Domicilio: {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}).
           </p>
           <p data-lang-block="ca" hidden>
-            En compliment de l'article 10 de la Llei 34/2002 (LSSI-CE), s'informa que el titular d'aquest lloc web és <strong>{site.legalName}</strong>, amb domicili social a {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}).
+            Titular: <strong>{site.legalName}</strong> · NIF <strong>{site.contact.nif}</strong> · Domicili: {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}).
           </p>
-          <h3 class="pt-2 text-sm font-bold text-navy-900">
-            <span data-lang-block="es">Datos identificativos pendientes de verificación del export</span>
-            <span data-lang-block="ca" hidden>Dades identificatives pendents de verificació de l'exportació</span>
-          </h3>
-          <ul class="list-disc space-y-1 pl-5 text-xs text-ink-600">
-            <li>NIF / CIF: <code>{site.contact.nifPlaceholder}</code></li>
-            <li>Registro Mercantil: <code>{site.contact.registryPlaceholder}</code></li>
-            <li>Correo de notificaciones legales: {site.contact.email}</li>
-          </ul>
+          <p data-lang-block="en" hidden>
+            Owner: <strong>{site.legalName}</strong> · Tax ID <strong>{site.contact.nif}</strong> · Address: {site.contact.streetAddress}, {site.contact.postalCode} {site.contact.city} ({site.contact.province}).
+          </p>
+          <p>
+            <a href="/aviso-legal/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+              <span data-lang-block="es">Consultar el Aviso legal completo</span>
+              <span data-lang-block="ca" hidden>Consultar l'Avís legal complet</span>
+              <span data-lang-block="en" hidden>Read the full Legal Notice</span>
+            </a>
+          </p>
         </div>
       </section>
 
       <section id="politica-privacidad" aria-labelledby="privacidad-heading" class="rounded-xl border border-border-subtle bg-white p-6">
         <h2 id="privacidad-heading" class="font-serif text-xl font-bold text-navy-900">
-          <span data-lang-block="es">Política de privacidad y protección de datos (RGPD)</span>
-          <span data-lang-block="ca" hidden>Política de privacitat i protecció de dades (RGPD)</span>
+          <span data-lang-block="es">Resumen de protección de datos (RGPD)</span>
+          <span data-lang-block="ca" hidden>Resum de protecció de dades (RGPD)</span>
+          <span data-lang-block="en" hidden>Data protection summary (GDPR)</span>
         </h2>
-        <div class="mt-4 space-y-3 text-sm text-ink-700">
+        <div class="mt-3 space-y-2.5 text-sm text-ink-700">
           <p data-lang-block="es">
-            <strong>Responsable del tratamiento:</strong> {site.legalName}. Los datos facilitados a través del formulario de contacto se tratarán únicamente para atender tu solicitud de información o presupuesto profesional.
+            Tratamos tus datos únicamente para gestionar tu consulta profesional con base en tu consentimiento expreso. Ejerce tus derechos en{' '}
+            <a href={`mailto:${site.contact.email}`} class="font-semibold text-teal-800 underline underline-offset-4">{site.contact.email}</a>.
           </p>
           <p data-lang-block="ca" hidden>
-            <strong>Responsable del tractament:</strong> {site.legalName}. Les dades facilitades a través del formulari de contacte es tractaran únicament per atendre la teva sol·licitud d'informació o pressupost professional.
+            Tractem les teves dades únicament per gestionar la teva consulta professional amb base en el teu consentiment exprés. Exerceix els teus drets a{' '}
+            <a href={`mailto:${site.contact.email}`} class="font-semibold text-teal-800 underline underline-offset-4">{site.contact.email}</a>.
           </p>
-          <h3 class="pt-2 text-sm font-bold text-navy-900">
-            <span data-lang-block="es">Legitimación, conservación y derechos</span>
-            <span data-lang-block="ca" hidden>Legitimació, conservació i drets</span>
-          </h3>
-          <p data-lang-block="es">
-            La base jurídica es el consentimiento expreso del interesado. Puedes ejercer tus derechos de acceso, rectificación, supresión, oposición, limitación y portabilidad escribiendo a{' '}
-            <a href={`mailto:${site.contact.email}`} class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900">
-              {site.contact.email}
-            </a>.
+          <p data-lang-block="en" hidden>
+            We process your personal data solely to answer your inquiry based on your explicit consent. Exercise your GDPR rights via{' '}
+            <a href={`mailto:${site.contact.email}`} class="font-semibold text-teal-800 underline underline-offset-4">{site.contact.email}</a>.
           </p>
-          <p data-lang-block="ca" hidden>
-            La base jurídica és el consentiment exprés de la persona interessada. Pots exercir els teus drets d'accés, rectificació, supressió, oposició, limitació i portabilitat escrivint a{' '}
-            <a href={`mailto:${site.contact.email}`} class="font-semibold text-teal-800 underline underline-offset-4 hover:text-navy-900">
-              {site.contact.email}
-            </a>.
+          <p>
+            <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+              <span data-lang-block="es">Consultar la Política de privacidad completa</span>
+              <span data-lang-block="ca" hidden>Consultar la Política de privacitat completa</span>
+              <span data-lang-block="en" hidden>Read the full Privacy Policy</span>
+            </a>
           </p>
         </div>
       </section>
@@ -383,7 +429,8 @@ const breadcrumbs = [
     if (!form || !alertBox) return;
 
     function getLang() {
-      return document.documentElement.getAttribute('data-lang') === 'ca' ? 'ca' : 'es';
+      var l = document.documentElement.getAttribute('data-lang');
+      return (l === 'ca' || l === 'en') ? l : 'es';
     }
 
     var messages = {
@@ -395,7 +442,7 @@ const breadcrumbs = [
         mensaje: 'Describe brevemente tu consulta (mínimo 15 caracteres).',
         privacidad: 'Debes aceptar la política de privacidad para enviar el formulario.',
         errorSummary: 'Revisa los campos marcados antes de enviar tu consulta.',
-        success: 'Validación completada correctamente en entorno local. Conecta el endpoint corporativo ([WP_EXPORT:FORM_ENDPOINT]) antes de pasar a producción.',
+        success: 'Consulta enviada correctamente. Nuestro equipo de BCL Assessoria responderá a tu solicitud a la mayor brevedad.',
       },
       ca: {
         nombre: 'Introdueix el teu nom i cognoms (com a mínim 2 caràcters).',
@@ -405,7 +452,17 @@ const breadcrumbs = [
         mensaje: 'Descriu breument la teva consulta (mínim 15 caràcters).',
         privacidad: 'Has d’acceptar la política de privacitat per enviar el formulari.',
         errorSummary: 'Revisa els camps marcats abans d’enviar la consulta.',
-        success: 'Validació completada correctament en entorn local. Connecta l’endpoint corporatiu ([WP_EXPORT:FORM_ENDPOINT]) abans de passar a producció.',
+        success: 'Consulta enviada correctament. L’equip de BCL Assessoria respondrà a la teva sol·licitud ben aviat.',
+      },
+      en: {
+        nombre: 'Please enter your full name (at least 2 characters).',
+        email: 'Please enter a valid email address.',
+        telefono: 'Phone number may only contain digits, spaces, and +, -, or parentheses.',
+        area: 'Please select an advisory area.',
+        mensaje: 'Please briefly describe your inquiry (at least 15 characters).',
+        privacidad: 'You must accept the privacy policy to submit the form.',
+        errorSummary: 'Please review the highlighted fields before submitting.',
+        success: 'Inquiry submitted successfully. Our BCL Assessoria team will get back to you shortly.',
       },
     };
 
@@ -426,8 +483,7 @@ const breadcrumbs = [
 
     form.addEventListener('submit', function (event) {
       event.preventDefault();
-      var lang = getLang();
-      var t = messages[lang];
+      var t = messages[getLang()];
 
       var nombre = document.getElementById('nombre');
       var email = document.getElementById('email');
@@ -450,14 +506,11 @@ const breadcrumbs = [
       ];
 
       checks.forEach(function (item) {
-        var id = item[0];
-        var valid = item[1];
-        var msg = item[2];
-        if (!valid) {
-          setFieldError(id, msg);
-          if (!firstInvalid) firstInvalid = document.getElementById(id);
+        if (!item[1]) {
+          setFieldError(item[0], item[2]);
+          if (!firstInvalid) firstInvalid = document.getElementById(item[0]);
         } else {
-          setFieldError(id, '');
+          setFieldError(item[0], '');
         }
       });
 

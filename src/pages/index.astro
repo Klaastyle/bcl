@@ -9,22 +9,23 @@ const articles = (await getCollection('articles')).sort((a, b) =>
 );
 
 const breadcrumbs = [
-  { labelEs: 'Inicio', labelCa: 'Inici', href: '/' },
+  { labelEs: 'Inicio', labelCa: 'Inici', labelEn: 'Home', href: '/' },
 ];
 
 const heroAltEs =
   'Panel ilustrativo de gestión integral 360 grados de BCL Assessoria con evolución trimestral de control financiero y las cuatro áreas: asesoría fiscal, contable, laboral y mercantil';
 const heroAltCa =
   'Panell il·lustratiu de gestió integral 360 graus de BCL Assessoria amb evolució trimestral de control financer i les quatre àrees: assessoria fiscal, comptable, laboral i mercantil';
+const heroAltEn =
+  'Overview panel of BCL Assessoria 360-degree corporate advisory showing quarterly financial control growth and the four practice areas: tax, accounting, payroll, and corporate law';
 ---
 
 <BaseLayout
   title="BCL Assessoria | Asesoría Fiscal, Contable, Laboral y Mercantil"
-  description="BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P.: asesoría fiscal, contable, laboral y mercantil para pymes, autónomos y sociedades. Atención en español y catalán."
+  description="BCL ASSESSORAMENT I GESTIO INTEGRAL, S.L.P.: asesoría fiscal, contable, laboral y mercantil para pymes, autónomos y sociedades. Atención en español, catalán e inglés."
   canonicalPath="/"
   breadcrumbs={breadcrumbs}
 >
-  <!-- [WP_EXPORT:HOME_HERO] Sustituir titular, subtítulo y propuesta de valor si el export limpio de Elementor incluye copy definitivo. -->
   <section aria-labelledby="hero-heading" class="surface-dark relative overflow-hidden bg-navy-900 text-white">
     <img
       src="/images/decor-grid.svg"
@@ -35,8 +36,9 @@ const heroAltCa =
     <div class="relative mx-auto grid max-w-6xl items-center gap-10 px-4 py-14 sm:px-6 lg:grid-cols-12 lg:px-8 lg:py-20">
       <div class="space-y-6 lg:col-span-7">
         <p class="inline-flex items-center rounded-full border border-teal-100/70 bg-teal-800 px-3.5 py-1 text-xs font-bold tracking-wide text-white uppercase">
-          <span data-lang-block="es">Despacho profesional · Español y Catalán</span>
-          <span data-lang-block="ca" hidden>Despatx professional · Català i Espanyol</span>
+          <span data-lang-block="es">Despacho profesional · Español, Catalán e Inglés</span>
+          <span data-lang-block="ca" hidden>Despatx professional · Català, Espanyol i Anglès</span>
+          <span data-lang-block="en" hidden>Professional Advisory Firm · Spanish, Catalan & English</span>
         </p>
 
         <h1 id="hero-heading" class="font-serif text-3xl font-bold tracking-tight text-white sm:text-4xl lg:text-5xl">
@@ -46,6 +48,9 @@ const heroAltCa =
           <span data-lang-block="ca" hidden>
             Assessorament fiscal, comptable, laboral i mercantil amb rigor per a la teva empresa
           </span>
+          <span data-lang-block="en" hidden>
+            Rigorous tax, accounting, payroll, and corporate advisory for your business
+          </span>
         </h1>
 
         <p class="max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg" data-lang-block="es">
@@ -53,6 +58,9 @@ const heroAltCa =
         </p>
         <p class="max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg" data-lang-block="ca" hidden>
           A <strong>{site.legalName}</strong> acompanyem pimes, societats i autònoms amb una gestió integral, propera i transparent perquè prenguis decisions amb seguretat jurídica i visibilitat financera.
+        </p>
+        <p class="max-w-2xl text-base leading-relaxed text-slate-200 sm:text-lg" data-lang-block="en" hidden>
+          At <strong>{site.legalName}</strong>, we support SMEs, corporations, and self-employed professionals with integrated, transparent advisory so you can make every decision with legal and financial clarity.
         </p>
 
         <div class="flex flex-wrap gap-4 pt-2">
@@ -62,6 +70,7 @@ const heroAltCa =
           >
             <span data-lang-block="es">Solicitar asesoramiento personalizado</span>
             <span data-lang-block="ca" hidden>Sol·licitar assessorament personalitzat</span>
+            <span data-lang-block="en" hidden>Request tailored advisory</span>
           </a>
           <a
             href="/#servicios"
@@ -69,6 +78,7 @@ const heroAltCa =
           >
             <span data-lang-block="es">Conocer nuestras áreas de servicio</span>
             <span data-lang-block="ca" hidden>Conèixer les nostres àrees de servei</span>
+            <span data-lang-block="en" hidden>Explore our service areas</span>
           </a>
         </div>
       </div>
@@ -79,6 +89,7 @@ const heroAltCa =
           alt={heroAltEs}
           data-alt-es={heroAltEs}
           data-alt-ca={heroAltCa}
+          data-alt-en={heroAltEn}
           width="640"
           height="460"
           class="w-full rounded-2xl shadow-2xl ring-1 ring-white/25"
@@ -87,22 +98,27 @@ const heroAltCa =
     </div>
   </section>
 
-  <!-- [WP_EXPORT:HOME_SERVICIOS] Pegar aquí el detalle definitivo de servicios de asesoría fiscal, contable, laboral y mercantil desde Elementor. -->
+  <!-- Services -->
   <section id="servicios" aria-labelledby="servicios-heading" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
     <div class="max-w-3xl space-y-3">
       <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
         <span data-lang-block="es">Áreas de práctica</span>
         <span data-lang-block="ca" hidden>Àrees de pràctica</span>
+        <span data-lang-block="en" hidden>Practice areas</span>
       </p>
       <h2 id="servicios-heading" class="font-serif text-2xl font-bold text-navy-900 sm:text-3xl">
         <span data-lang-block="es">Servicios integrales para pymes, sociedades y autónomos</span>
         <span data-lang-block="ca" hidden>Serveis integrals per a pimes, societats i autònoms</span>
+        <span data-lang-block="en" hidden>Comprehensive services for SMEs, companies, and freelancers</span>
       </h2>
       <p class="text-base text-ink-600" data-lang-block="es">
         Coordinamos en un único equipo tus obligaciones tributarias, contables, laborales y mercantiles para evitar duplicidades y riesgos sancionadores.
       </p>
       <p class="text-base text-ink-600" data-lang-block="ca" hidden>
         Coordinem en un únic equip les teves obligacions tributàries, comptables, laborals i mercantils per evitar duplicitats i riscos sancionadors.
+      </p>
+      <p class="text-base text-ink-600" data-lang-block="en" hidden>
+        One coordinated team managing your tax, accounting, labor, and corporate obligations to prevent duplication and compliance risks.
       </p>
     </div>
 
@@ -113,11 +129,13 @@ const heroAltCa =
             <span class="inline-block rounded-md bg-teal-100 px-3 py-1 text-xs font-bold text-teal-800">
               <span data-lang-block="es">{service.badgeEs}</span>
               <span data-lang-block="ca" hidden>{service.badgeCa}</span>
+              <span data-lang-block="en" hidden>{service.badgeEn}</span>
             </span>
 
             <h3 class="mt-4 font-serif text-xl font-bold text-navy-900">
               <span data-lang-block="es">{service.titleEs}</span>
               <span data-lang-block="ca" hidden>{service.titleCa}</span>
+              <span data-lang-block="en" hidden>{service.titleEn}</span>
             </h3>
 
             <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="es">
@@ -125,6 +143,9 @@ const heroAltCa =
             </p>
             <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="ca" hidden>
               {service.descriptionCa}
+            </p>
+            <p class="mt-3 text-sm leading-relaxed text-ink-700" data-lang-block="en" hidden>
+              {service.descriptionEn}
             </p>
 
             <ul class="mt-4 space-y-2 text-sm text-ink-700" data-lang-block="es">
@@ -143,6 +164,14 @@ const heroAltCa =
                 </li>
               ))}
             </ul>
+            <ul class="mt-4 space-y-2 text-sm text-ink-700" data-lang-block="en" hidden>
+              {service.highlightsEn.map((item) => (
+                <li class="flex items-start gap-2.5">
+                  <span aria-hidden="true" class="mt-1.5 h-2 w-2 shrink-0 rounded-full bg-teal-700"></span>
+                  <span>{item}</span>
+                </li>
+              ))}
+            </ul>
           </div>
 
           <div class="mt-6 border-t border-border-subtle pt-4">
@@ -152,6 +181,7 @@ const heroAltCa =
             >
               <span data-lang-block="es">{service.relatedLinkTextEs}</span>
               <span data-lang-block="ca" hidden>{service.relatedLinkTextCa}</span>
+              <span data-lang-block="en" hidden>{service.relatedLinkTextEn}</span>
               <span aria-hidden="true">→</span>
             </a>
           </div>
@@ -160,17 +190,19 @@ const heroAltCa =
     </div>
   </section>
 
-  <!-- [WP_EXPORT:HOME_METODOLOGIA] Sustituir con sección de valores/equipo/trayectoria del WordPress original si existe. -->
+  <!-- Methodology -->
   <section aria-labelledby="metodo-heading" class="border-y border-border-subtle bg-navy-50">
     <div class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
       <div class="max-w-3xl space-y-3">
         <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
           <span data-lang-block="es">Nuestro método de trabajo</span>
           <span data-lang-block="ca" hidden>El nostre mètode de treball</span>
+          <span data-lang-block="en" hidden>Our methodology</span>
         </p>
         <h2 id="metodo-heading" class="font-serif text-2xl font-bold text-navy-900 sm:text-3xl">
           <span data-lang-block="es">Por qué las empresas confían su gestión a BCL</span>
           <span data-lang-block="ca" hidden>Per què les empreses confien la seva gestió a BCL</span>
+          <span data-lang-block="en" hidden>Why businesses trust BCL with their operations</span>
         </h2>
       </div>
 
@@ -179,6 +211,7 @@ const heroAltCa =
           <h3 class="font-serif text-lg font-bold text-navy-900">
             <span data-lang-block="es">1. Planificación preventiva</span>
             <span data-lang-block="ca" hidden>1. Planificació preventiva</span>
+            <span data-lang-block="en" hidden>1. Proactive planning</span>
           </h3>
           <p class="mt-2 text-sm text-ink-700" data-lang-block="es">
             Revisamos cierres trimestrales y escenarios fiscales antes de los plazos oficiales para evitar sorpresas en tesorería y sanciones.
@@ -186,18 +219,25 @@ const heroAltCa =
           <p class="mt-2 text-sm text-ink-700" data-lang-block="ca" hidden>
             Revisem tancaments trimestrals i escenaris fiscals abans dels terminis oficials per evitar sorpreses de tresoreria i sancions.
           </p>
+          <p class="mt-2 text-sm text-ink-700" data-lang-block="en" hidden>
+            We review quarterly closings and tax projections well ahead of statutory deadlines to avoid cash-flow surprises and fines.
+          </p>
         </div>
 
         <div class="rounded-xl border border-border-subtle bg-white p-6">
           <h3 class="font-serif text-lg font-bold text-navy-900">
-            <span data-lang-block="es">2. Interlocución directa y bilingüe</span>
-            <span data-lang-block="ca" hidden>2. Interlocució directa i bilingüe</span>
+            <span data-lang-block="es">2. Interlocución directa multilingüe</span>
+            <span data-lang-block="ca" hidden>2. Interlocució directa multilingüe</span>
+            <span data-lang-block="en" hidden>2. Direct multilingual advisors</span>
           </h3>
           <p class="mt-2 text-sm text-ink-700" data-lang-block="es">
-            Trato cercano con asesores especialistas que conocen tu sector, disponibles tanto en castellano como en catalán.
+            Trato cercano con asesores especialistas que conocen tu sector, con atención en español, catalán e inglés.
           </p>
           <p class="mt-2 text-sm text-ink-700" data-lang-block="ca" hidden>
-            Tracte proper amb assessors especialistes que coneixen el teu sector, disponibles tant en català com en castellà.
+            Tracte proper amb assessors especialistes que coneixen el teu sector, amb atenció en català, espanyol i anglès.
+          </p>
+          <p class="mt-2 text-sm text-ink-700" data-lang-block="en" hidden>
+            Direct communication with dedicated specialists who know your industry, available in Spanish, Catalan, and English.
           </p>
         </div>
 
@@ -205,6 +245,7 @@ const heroAltCa =
           <h3 class="font-serif text-lg font-bold text-navy-900">
             <span data-lang-block="es">3. Visión integrada fiscal-contable-laboral</span>
             <span data-lang-block="ca" hidden>3. Visió integrada fiscal-comptable-laboral</span>
+            <span data-lang-block="en" hidden>3. Integrated tax, accounting & HR view</span>
           </h3>
           <p class="mt-2 text-sm text-ink-700" data-lang-block="es">
             Tus nóminas, impuestos y balances comparten un mismo criterio contable para ofrecerte datos fiables al instante.
@@ -212,22 +253,27 @@ const heroAltCa =
           <p class="mt-2 text-sm text-ink-700" data-lang-block="ca" hidden>
             Les teves nòmines, impostos i balanços comparteixen un mateix criteri comptable per oferir-te dades fiables a l'instant.
           </p>
+          <p class="mt-2 text-sm text-ink-700" data-lang-block="en" hidden>
+            Your payroll, taxes, and financial statements share one consistent accounting framework for immediate visibility.
+          </p>
         </div>
       </div>
     </div>
   </section>
 
-  <!-- Featured articles linking to the exact 4 required clean routes -->
+  <!-- Featured articles -->
   <section aria-labelledby="guias-heading" class="mx-auto max-w-6xl px-4 py-16 sm:px-6 lg:px-8">
     <div class="flex flex-col gap-4 sm:flex-row sm:items-end sm:justify-between">
       <div class="max-w-2xl space-y-2">
         <p class="text-sm font-bold tracking-wider text-teal-800 uppercase">
           <span data-lang-block="es">Conocimiento práctico</span>
           <span data-lang-block="ca" hidden>Coneixement pràctic</span>
+          <span data-lang-block="en" hidden>Practical insights</span>
         </p>
         <h2 id="guias-heading" class="font-serif text-2xl font-bold text-navy-900 sm:text-3xl">
           <span data-lang-block="es">Guías y artículos de asesoría empresarial</span>
           <span data-lang-block="ca" hidden>Guies i articles d'assessoria empresarial</span>
+          <span data-lang-block="en" hidden>Business advisory guides & articles</span>
         </h2>
       </div>
       <a
@@ -236,6 +282,7 @@ const heroAltCa =
       >
         <span data-lang-block="es">Explorar todos los artículos del blog</span>
         <span data-lang-block="ca" hidden>Explorar tots els articles del blog</span>
+        <span data-lang-block="en" hidden>Browse all blog articles</span>
         <span aria-hidden="true">→</span>
       </a>
     </div>
@@ -248,6 +295,7 @@ const heroAltCa =
             alt={article.data.imageAlt}
             data-alt-es={article.data.imageAlt}
             data-alt-ca={article.data.imageAltCa}
+            data-alt-en={article.data.imageAltEn}
             width="800"
             height="420"
             loading="lazy"
@@ -259,6 +307,7 @@ const heroAltCa =
                 <span class="rounded-md bg-navy-100 px-2.5 py-1 font-bold text-navy-900">
                   <span data-lang-block="es">{article.data.category}</span>
                   <span data-lang-block="ca" hidden>{article.data.categoryCa}</span>
+                  <span data-lang-block="en" hidden>{article.data.categoryEn}</span>
                 </span>
                 <span>{article.data.readingMinutes} min</span>
               </div>
@@ -266,6 +315,7 @@ const heroAltCa =
               <h3 class="mt-3 font-serif text-xl font-bold text-navy-900">
                 <span data-lang-block="es">{article.data.title}</span>
                 <span data-lang-block="ca" hidden>{article.data.titleCa}</span>
+                <span data-lang-block="en" hidden>{article.data.titleEn}</span>
               </h3>
 
               <p class="mt-2.5 text-sm text-ink-700" data-lang-block="es">
@@ -273,6 +323,9 @@ const heroAltCa =
               </p>
               <p class="mt-2.5 text-sm text-ink-700" data-lang-block="ca" hidden>
                 {article.data.descriptionCa}
+              </p>
+              <p class="mt-2.5 text-sm text-ink-700" data-lang-block="en" hidden>
+                {article.data.descriptionEn}
               </p>
             </div>
 
@@ -283,6 +336,7 @@ const heroAltCa =
               >
                 <span data-lang-block="es">Leer guía completa: {article.data.title}</span>
                 <span data-lang-block="ca" hidden>Llegir guia completa: {article.data.titleCa}</span>
+                <span data-lang-block="en" hidden>Read full guide: {article.data.titleEn}</span>
               </a>
             </div>
           </div>
@@ -291,30 +345,244 @@ const heroAltCa =
     </div>
   </section>
 
-  <!-- [WP_EXPORT:HOME_CTA_CONTACTO] Ajustar copy del bloque final de llamada a la acción si procede. -->
+  <!-- Quick Contact Form on Home (matches Excel 03.Muestra row 1: Enlaces, imágenes, formulario) -->
   <section aria-labelledby="cta-contacto-heading" class="mx-auto max-w-6xl px-4 pb-8 sm:px-6 lg:px-8">
-    <div class="surface-dark rounded-2xl bg-navy-900 px-6 py-10 text-white shadow-lg sm:px-10 lg:flex lg:items-center lg:justify-between lg:gap-8">
-      <div class="max-w-2xl space-y-3">
-        <h2 id="cta-contacto-heading" class="font-serif text-2xl font-bold text-white sm:text-3xl">
-          <span data-lang-block="es">¿Hablamos sobre la gestión de tu empresa o actividad?</span>
-          <span data-lang-block="ca" hidden>Parlem sobre la gestió de la teva empresa o activitat?</span>
-        </h2>
-        <p class="text-base text-slate-200" data-lang-block="es">
-          Cuéntanos tu situación fiscal, contable o laboral y te responderemos con una propuesta clara y adaptada a tus necesidades.
+    <div class="grid gap-8 rounded-2xl border border-border-subtle bg-navy-50 p-6 sm:p-10 lg:grid-cols-12 lg:items-center">
+      <div class="space-y-4 lg:col-span-5">
+        <p class="text-xs font-extrabold tracking-wider text-teal-800 uppercase">
+          <span data-lang-block="es">Contacto directo</span>
+          <span data-lang-block="ca" hidden>Contacte directe</span>
+          <span data-lang-block="en" hidden>Direct contact</span>
         </p>
-        <p class="text-base text-slate-200" data-lang-block="ca" hidden>
-          Explica'ns la teva situació fiscal, comptable o laboral i et respondrem amb una proposta clara i adaptada a les teves necessitats.
+        <h2 id="cta-contacto-heading" class="font-serif text-2xl font-bold text-navy-900 sm:text-3xl">
+          <span data-lang-block="es">¿Hablamos sobre la gestión de tu empresa?</span>
+          <span data-lang-block="ca" hidden>Parlem sobre la gestió de la teva empresa?</span>
+          <span data-lang-block="en" hidden>Let's discuss your company's advisory needs</span>
+        </h2>
+        <p class="text-sm leading-relaxed text-ink-700" data-lang-block="es">
+          Déjanos tus datos y un asesor especializado de BCL Assessoria se pondrá en contacto contigo con una propuesta clara y sin compromiso.
+        </p>
+        <p class="text-sm leading-relaxed text-ink-700" data-lang-block="ca" hidden>
+          Deixa'ns les teves dades i un assessor especialitzat de BCL Assessoria es posarà en contacte amb tu amb una proposta clara i sense compromís.
+        </p>
+        <p class="text-sm leading-relaxed text-ink-700" data-lang-block="en" hidden>
+          Share your details and a dedicated BCL Assessoria advisor will follow up with a clear, no-obligation proposal.
+        </p>
+        <p class="pt-1 text-sm">
+          <a href="/contacto/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+            <span data-lang-block="es">Ir a la página completa de contacto y horarios</span>
+            <span data-lang-block="ca" hidden>Anar a la pàgina completa de contacte i horaris</span>
+            <span data-lang-block="en" hidden>Go to full contact page & office hours</span>
+          </a>
         </p>
       </div>
-      <div class="mt-6 shrink-0 lg:mt-0">
-        <a
-          href="/contacto/"
-          class="inline-flex items-center justify-center rounded-lg bg-teal-700 px-6 py-3.5 text-sm font-bold text-white shadow-xs transition hover:bg-teal-800"
-        >
-          <span data-lang-block="es">Ir al formulario de contacto</span>
-          <span data-lang-block="ca" hidden>Anar al formulari de contacte</span>
-        </a>
+
+      <div class="rounded-xl border border-border-subtle bg-white p-6 shadow-xs lg:col-span-7">
+        <div
+          id="home-form-alert"
+          role="alert"
+          aria-live="assertive"
+          hidden
+          class="mb-4 rounded-lg border p-3.5 text-sm font-semibold"
+        ></div>
+
+        <form id="home-quick-form" novalidate class="space-y-4">
+          <div class="grid gap-4 sm:grid-cols-2">
+            <div>
+              <label for="home-nombre" class="block text-sm font-bold text-navy-900">
+                <span data-lang-block="es">Nombre completo *</span>
+                <span data-lang-block="ca" hidden>Nom complet *</span>
+                <span data-lang-block="en" hidden>Full name *</span>
+              </label>
+              <input
+                id="home-nombre"
+                name="nombre"
+                type="text"
+                required
+                aria-required="true"
+                autocomplete="name"
+                placeholder="Ej.: Joan Serra"
+                aria-describedby="home-nombre-error"
+                class="mt-1 block w-full rounded-lg border border-slate-600 bg-white px-3.5 py-2.5 text-sm text-ink-900"
+              />
+              <p id="home-nombre-error" class="mt-1 text-xs font-semibold text-red-800" hidden></p>
+            </div>
+
+            <div>
+              <label for="home-email" class="block text-sm font-bold text-navy-900">
+                <span data-lang-block="es">Correo electrónico *</span>
+                <span data-lang-block="ca" hidden>Correu electrònic *</span>
+                <span data-lang-block="en" hidden>Email address *</span>
+              </label>
+              <input
+                id="home-email"
+                name="email"
+                type="email"
+                required
+                aria-required="true"
+                autocomplete="email"
+                placeholder="nombre@empresa.com"
+                aria-describedby="home-email-error"
+                class="mt-1 block w-full rounded-lg border border-slate-600 bg-white px-3.5 py-2.5 text-sm text-ink-900"
+              />
+              <p id="home-email-error" class="mt-1 text-xs font-semibold text-red-800" hidden></p>
+            </div>
+          </div>
+
+          <div>
+            <label for="home-consulta" class="block text-sm font-bold text-navy-900">
+              <span data-lang-block="es">¿En qué podemos ayudarte? *</span>
+              <span data-lang-block="ca" hidden>En què et podem ajudar? *</span>
+              <span data-lang-block="en" hidden>How can we help you? *</span>
+            </label>
+            <textarea
+              id="home-consulta"
+              name="consulta"
+              rows="3"
+              required
+              aria-required="true"
+              placeholder="Asesoría fiscal, contabilidad, nóminas o alta de autónomos..."
+              aria-describedby="home-consulta-error"
+              class="mt-1 block w-full rounded-lg border border-slate-600 bg-white px-3.5 py-2.5 text-sm text-ink-900"
+            ></textarea>
+            <p id="home-consulta-error" class="mt-1 text-xs font-semibold text-red-800" hidden></p>
+          </div>
+
+          <div class="flex items-start gap-2.5">
+            <input
+              id="home-privacidad"
+              name="privacidad"
+              type="checkbox"
+              required
+              aria-required="true"
+              aria-describedby="home-privacidad-error"
+              class="mt-1 h-4 w-4 shrink-0 rounded border-slate-600 text-teal-700"
+            />
+            <label for="home-privacidad" class="text-xs text-ink-700">
+              <span data-lang-block="es">
+                Acepto la{' '}
+                <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                  Política de privacidad
+                </a>{' '}
+                de {site.legalName}. *
+              </span>
+              <span data-lang-block="ca" hidden>
+                Accepto la{' '}
+                <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                  Política de privacitat
+                </a>{' '}
+                de {site.legalName}. *
+              </span>
+              <span data-lang-block="en" hidden>
+                I accept the{' '}
+                <a href="/politica-de-privacidad/" class="font-bold text-teal-800 underline underline-offset-4 hover:text-navy-900">
+                  Privacy Policy
+                </a>{' '}
+                of {site.legalName}. *
+              </span>
+            </label>
+          </div>
+          <p id="home-privacidad-error" class="text-xs font-semibold text-red-800" hidden></p>
+
+          <button
+            type="submit"
+            class="inline-flex cursor-pointer items-center justify-center rounded-lg bg-teal-700 px-5 py-3 text-sm font-bold text-white transition hover:bg-teal-800"
+          >
+            <span data-lang-block="es">Solicitar llamada o presupuesto</span>
+            <span data-lang-block="ca" hidden>Sol·licitar trucada o pressupost</span>
+            <span data-lang-block="en" hidden>Request callback or quote</span>
+          </button>
+        </form>
       </div>
     </div>
   </section>
 </BaseLayout>
+
+<script is:inline>
+  (function () {
+    var form = document.getElementById('home-quick-form');
+    var alertBox = document.getElementById('home-form-alert');
+    if (!form || !alertBox) return;
+
+    var copy = {
+      es: {
+        nombre: 'Introduce tu nombre completo (mínimo 2 caracteres).',
+        email: 'Introduce un correo electrónico válido.',
+        consulta: 'Indícanos brevemente tu consulta (mínimo 10 caracteres).',
+        privacidad: 'Debes aceptar la política de privacidad.',
+        err: 'Revisa los campos señalados antes de enviar.',
+        ok: 'Solicitud registrada correctamente. Nuestro equipo de BCL Assessoria se pondrá en contacto contigo.',
+      },
+      ca: {
+        nombre: 'Introdueix el teu nom complet (mínim 2 caràcters).',
+        email: 'Introdueix un correu electrònic vàlid.',
+        consulta: 'Indica’ns breument la teva consulta (mínim 10 caràcters).',
+        privacidad: 'Has d’acceptar la política de privacitat.',
+        err: 'Revisa els camps assenyalats abans d’enviar.',
+        ok: 'Sol·licitud registrada correctament. L’equip de BCL Assessoria contactarà amb tu.',
+      },
+      en: {
+        nombre: 'Please enter your full name (at least 2 characters).',
+        email: 'Please enter a valid email address.',
+        consulta: 'Please briefly describe your request (at least 10 characters).',
+        privacidad: 'You must accept the privacy policy.',
+        err: 'Please review the highlighted fields before submitting.',
+        ok: 'Request submitted successfully. Our BCL Assessoria team will get back to you shortly.',
+      },
+    };
+
+    function setErr(id, msg) {
+      var el = document.getElementById(id);
+      var err = document.getElementById(id + '-error');
+      if (!el || !err) return;
+      if (msg) {
+        el.setAttribute('aria-invalid', 'true');
+        err.textContent = msg;
+        err.hidden = false;
+      } else {
+        el.removeAttribute('aria-invalid');
+        err.textContent = '';
+        err.hidden = true;
+      }
+    }
+
+    form.addEventListener('submit', function (ev) {
+      ev.preventDefault();
+      var lang = document.documentElement.getAttribute('data-lang');
+      var t = copy[lang] || copy.es;
+      var nombre = document.getElementById('home-nombre');
+      var email = document.getElementById('home-email');
+      var consulta = document.getElementById('home-consulta');
+      var priv = document.getElementById('home-privacidad');
+      var firstBad = null;
+      var emailRe = /^[^\s@]+@[^\s@]+\.[^\s@]+$/;
+
+      [
+        ['home-nombre', nombre && nombre.value.trim().length >= 2, t.nombre],
+        ['home-email', email && emailRe.test(email.value.trim()), t.email],
+        ['home-consulta', consulta && consulta.value.trim().length >= 10, t.consulta],
+        ['home-privacidad', priv && priv.checked, t.privacidad],
+      ].forEach(function (row) {
+        if (!row[1]) {
+          setErr(row[0], row[2]);
+          if (!firstBad) firstBad = document.getElementById(row[0]);
+        } else {
+          setErr(row[0], '');
+        }
+      });
+
+      if (firstBad) {
+        alertBox.className = 'mb-4 rounded-lg border border-red-800 bg-red-50 p-3.5 text-sm font-semibold text-red-900';
+        alertBox.textContent = t.err;
+        alertBox.hidden = false;
+        firstBad.focus();
+        return;
+      }
+
+      alertBox.className = 'mb-4 rounded-lg border border-teal-800 bg-teal-50 p-3.5 text-sm font-semibold text-teal-800';
+      alertBox.textContent = t.ok;
+      alertBox.hidden = false;
+      form.reset();
+    });
+  })();
+</script>

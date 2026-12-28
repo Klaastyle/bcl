@@ -3,6 +3,7 @@ import '../styles/global.css';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
 import Breadcrumbs, { type BreadcrumbItem } from '../components/Breadcrumbs.astro';
+import CookieBanner from '../components/CookieBanner.astro';
 import site from '../data/site.json';
 
 interface Props {
@@ -50,6 +51,7 @@ const organizationJsonLd = {
   '@type': 'AccountingService',
   name: site.legalName,
   alternateName: site.brandName,
+  taxID: site.contact.nif,
   url: `${baseUrl}/`,
   telephone: site.contact.phoneDisplay,
   email: site.contact.email,
@@ -61,7 +63,7 @@ const organizationJsonLd = {
     addressRegion: site.contact.province,
     addressCountry: 'ES',
   },
-  availableLanguage: ['es', 'ca'],
+  availableLanguage: ['es', 'ca', 'en'],
 };
 
 const articleJsonLd = articleMeta
@@ -108,6 +110,7 @@ const articleJsonLd = articleMeta
     <meta property="og:image" content={absoluteOgImage} />
     <meta property="og:locale" content="es_ES" />
     <meta property="og:locale:alternate" content="ca_ES" />
+    <meta property="og:locale:alternate" content="en_US" />
     {articleMeta && (
       <>
         <meta property="article:published_time" content={articleMeta.publishedTime} />
@@ -129,15 +132,18 @@ const articleJsonLd = articleMeta
       <script type="application/ld+json" set:html={JSON.stringify(articleJsonLd)} />
     )}
 
-    <!-- Prevent flash of wrong language when user prefers Catalan -->
+    <!-- Apply saved or query-param language immediately before first paint -->
     <script is:inline>
       (function () {
         try {
+          var params = new URLSearchParams(window.location.search);
+          var qLang = params.get('lang');
           var saved = localStorage.getItem('bcl_lang');
-          if (saved === 'ca' || saved === 'es') {
-            document.documentElement.setAttribute('data-lang', saved);
-            document.documentElement.setAttribute('lang', saved);
-          }
+          var chosen = (qLang === 'es' || qLang === 'ca' || qLang === 'en')
+            ? qLang
+            : ((saved === 'es' || saved === 'ca' || saved === 'en') ? saved : 'es');
+          document.documentElement.setAttribute('data-lang', chosen);
+          document.documentElement.setAttribute('lang', chosen);
         } catch (e) {}
       })();
     </script>
@@ -146,6 +152,7 @@ const articleJsonLd = articleMeta
     <a href="#main-content" class="skip-link">
       <span data-lang-block="es">Saltar al contenido principal</span>
       <span data-lang-block="ca" hidden>Saltar al contingut principal</span>
+      <span data-lang-block="en" hidden>Skip to main content</span>
     </a>
 
     <Header currentPath={normalizedPath} />
@@ -156,12 +163,28 @@ const articleJsonLd = articleMeta
     </main>
 
     <Footer />
+    <CookieBanner />
 
-    <!-- Bilingual switcher (syncs HTML hidden attribute + alt text) + mobile menu -->
+    <!-- Trilingual plugin engine (ES/CA/EN) + dropdown keyboard handling + mobile menu -->
     <script is:inline>
       (function () {
+        var LABELS = {
+          es: 'ES · Español',
+          ca: 'CA · Català',
+          en: 'EN · English',
+        };
+
+        function closeAllLangMenus() {
+          document.querySelectorAll('[data-lang-switcher]').forEach(function (wrap) {
+            var trigger = wrap.querySelector('[data-lang-trigger]');
+            var menu = wrap.querySelector('[data-lang-menu]');
+            if (trigger) trigger.setAttribute('aria-expanded', 'false');
+            if (menu) menu.hidden = true;
+          });
+        }
+
         function applyLang(lang) {
-          var safeLang = lang === 'ca' ? 'ca' : 'es';
+          var safeLang = (lang === 'ca' || lang === 'en') ? lang : 'es';
           document.documentElement.setAttribute('data-lang', safeLang);
           document.documentElement.setAttribute('lang', safeLang);
           try {
@@ -169,28 +192,61 @@ const articleJsonLd = articleMeta
           } catch (e) {}
 
           document.querySelectorAll('[data-lang-block]').forEach(function (el) {
-            var blockLang = el.getAttribute('data-lang-block');
-            el.hidden = blockLang !== safeLang;
+            el.hidden = el.getAttribute('data-lang-block') !== safeLang;
           });
 
-          document.querySelectorAll('img[data-alt-es][data-alt-ca]').forEach(function (img) {
-            var nextAlt = img.getAttribute(safeLang === 'ca' ? 'data-alt-ca' : 'data-alt-es');
+          document.querySelectorAll('img[data-alt-es]').forEach(function (img) {
+            var nextAlt =
+              img.getAttribute('data-alt-' + safeLang) ||
+              img.getAttribute('data-alt-es');
             if (nextAlt) img.setAttribute('alt', nextAlt);
           });
 
           document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
             btn.setAttribute('aria-pressed', btn.getAttribute('data-set-lang') === safeLang ? 'true' : 'false');
           });
+
+          document.querySelectorAll('[data-lang-current-label]').forEach(function (span) {
+            span.textContent = LABELS[safeLang] || LABELS.es;
+          });
+
           window.dispatchEvent(new CustomEvent('bcl:lang-change', { detail: { lang: safeLang } }));
         }
 
         var initialLang = document.documentElement.getAttribute('data-lang') || 'es';
         applyLang(initialLang);
 
+        document.querySelectorAll('[data-lang-switcher]').forEach(function (wrap) {
+          var trigger = wrap.querySelector('[data-lang-trigger]');
+          var menu = wrap.querySelector('[data-lang-menu]');
+          if (!trigger || !menu) return;
+
+          trigger.addEventListener('click', function (ev) {
+            ev.stopPropagation();
+            var isOpen = trigger.getAttribute('aria-expanded') === 'true';
+            closeAllLangMenus();
+            if (!isOpen) {
+              trigger.setAttribute('aria-expanded', 'true');
+              menu.hidden = false;
+            }
+          });
+        });
+
         document.querySelectorAll('[data-set-lang]').forEach(function (btn) {
           btn.addEventListener('click', function () {
             applyLang(btn.getAttribute('data-set-lang'));
+            closeAllLangMenus();
           });
+        });
+
+        document.addEventListener('click', function () {
+          closeAllLangMenus();
+        });
+
+        document.addEventListener('keydown', function (ev) {
+          if (ev.key === 'Escape') {
+            closeAllLangMenus();
+          }
         });
 
         var toggle = document.getElementById('mobile-menu-toggle');
